@@ -1,0 +1,5 @@
+Compared 400 cells across 80 rows x 5 engines.
+  Exact match:        400
+  Formatting-only diff (same SLP1 candidates + match markers, different rendering/order): 0
+  SUBSTANTIVE diff (different candidates and/or match markers): 0
+

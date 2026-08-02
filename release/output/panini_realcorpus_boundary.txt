@@ -1,0 +1,6 @@
+Panini Engine — real-corpus boundary-type breakdown (reconstructed)
+============================================================
+Single-Rule (n=110): 45/110 (40.9%)
+Cascading   (n=61): 53/61 (86.9%)
+No-Sandhi   (n=68): 35/68 (51.5%)
+Overall     (n=239): 133/239 (55.6%)

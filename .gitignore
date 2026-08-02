@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+paper/submission/*.aux
+paper/submission/*.bbl
+paper/submission/*.blg
+paper/submission/*.log
+paper/submission/*.out

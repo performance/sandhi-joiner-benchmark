@@ -1,0 +1,167 @@
+Empirical Evaluation Results on Large Sanskrit Corpora
+======================================================
+Datasets and ground-truth split sequences were imported from the previous sandhi paper (located in reproduce/01_splitting_pairs/data/datasets).
+Results evaluate five baseline joiner models:
+- Ours (Multi-Variant): 16-variant search across all four grammatical optionality axes.
+- Ours (Deterministic): Forward joiner under default optionality parameters.
+- Samsaadhanii: Evaluated with the multi-variant candidate matching wrapper (returning all candidates).
+- Sanskrit Heritage (Local): Programmatic wrapper invoking the local OCaml 'sandhier' compiler via subprocess in deterministic external mode.
+- Vidyut: Custom rule interpreter executing rules.csv rules sequentially.
+- sanskrit_parser: LexicalSandhiAnalyzer joining padas sequentially.
+
+======================================================
+Global Coverage Summary:
+======================================================
+- test.jsonl (Synthetic):
+  * our_multi   : 4955/4955 (100.0%)
+  * our_det     : 4950/4955 (99.9%)
+  * samsaadhanii: 4846/4955 (97.8%)
+  * heritage    : 2945/4955 (59.4%)
+  * vidyut      : 2785/4955 (56.2%)
+  * sp          : 2220/4955 (44.8%)
+
+- real_corpus_aitareya.jsonl:
+  * our_multi   : 1031/1031 (100.0%)
+  * our_det     : 762/1031 (73.9%)
+  * samsaadhanii: 973/1031 (94.4%)
+  * heritage    : 466/1031 (45.2%)
+  * vidyut      : 393/1031 (38.1%)
+  * sp          : 315/1031 (30.6%)
+
+- real_corpus_hitopadesha.jsonl:
+  * our_multi   : 2113/2113 (100.0%)
+  * our_det     : 1860/2113 (88.0%)
+  * samsaadhanii: 2039/2113 (96.5%)
+  * heritage    : 1199/2113 (56.7%)
+  * vidyut      : 1149/2113 (54.4%)
+  * sp          : 754/2113 (35.7%)
+
+- real_corpus_caraka.jsonl:
+  * our_multi   : 5745/5745 (100.0%)
+  * our_det     : 4923/5745 (85.7%)
+  * samsaadhanii: 5584/5745 (97.2%)
+  * heritage    : 3035/5745 (52.8%)
+  * vidyut      : 3148/5745 (54.8%)
+  * sp          : 1511/5745 (26.3%)
+
+- real_corpus_bhagavata.jsonl:
+  * our_multi   : 7496/7496 (100.0%)
+  * our_det     : 6342/7496 (84.6%)
+  * samsaadhanii: 7301/7496 (97.4%)
+  * heritage    : 3577/7496 (47.7%)
+  * vidyut      : 3066/7496 (40.9%)
+  * sp          : 2399/7496 (32.0%)
+
+======================================================
+Length-Grouped Breakdown (n):
+======================================================
+
+--- real_corpus_aitareya.jsonl ---
+| n | Engine | Coverage | Accuracy |
+|---|---|---|---|
+| 2 | our_multi    | 66/66     | 100.0% |
+| 2 | our_det      | 59/66     | 89.4% |
+| 2 | samsaadhanii | 64/66     | 97.0% |
+| 2 | heritage     | 65/66     | 98.5% |
+| 2 | vidyut       | 63/66     | 95.5% |
+| 2 | sp           | 24/66     | 36.4% |
+| 3 | our_multi    | 98/98     | 100.0% |
+| 3 | our_det      | 95/98     | 96.9% |
+| 3 | samsaadhanii | 95/98     | 96.9% |
+| 3 | heritage     | 92/98     | 93.9% |
+| 3 | vidyut       | 90/98     | 91.8% |
+| 3 | sp           | 80/98     | 81.6% |
+| 4 | our_multi    | 77/77     | 100.0% |
+| 4 | our_det      | 68/77     | 88.3% |
+| 4 | samsaadhanii | 75/77     | 97.4% |
+| 4 | heritage     | 64/77     | 83.1% |
+| 4 | vidyut       | 60/77     | 77.9% |
+| 4 | sp           | 46/77     | 59.7% |
+| 5 | our_multi    | 65/65     | 100.0% |
+| 5 | our_det      | 50/65     | 76.9% |
+| 5 | samsaadhanii | 63/65     | 96.9% |
+| 5 | heritage     | 35/65     | 53.8% |
+| 5 | vidyut       | 29/65     | 44.6% |
+| 5 | sp           | 24/65     | 36.9% |
+| 6 | our_multi    | 89/89     | 100.0% |
+| 6 | our_det      | 80/89     | 89.9% |
+| 6 | samsaadhanii | 89/89     | 100.0% |
+| 6 | heritage     | 44/89     | 49.4% |
+| 6 | vidyut       | 35/89     | 39.3% |
+| 6 | sp           | 61/89     | 68.5% |
+| 8 | our_multi    | 58/58     | 100.0% |
+| 8 | our_det      | 38/58     | 65.5% |
+| 8 | samsaadhanii | 55/58     | 94.8% |
+| 8 | heritage     | 14/58     | 24.1% |
+| 8 | vidyut       | 17/58     | 29.3% |
+| 8 | sp           | 14/58     | 24.1% |
+| 10| our_multi    | 55/55     | 100.0% |
+| 10| our_det      | 37/55     | 67.3% |
+| 10| samsaadhanii | 50/55     | 90.9% |
+| 10| heritage     | 17/55     | 30.9% |
+| 10| vidyut       | 11/55     | 20.0% |
+| 10| sp           | 10/55     | 18.2% |
+| 15| our_multi    | 34/34     | 100.0% |
+| 15| our_det      | 20/34     | 58.8% |
+| 15| samsaadhanii | 31/34     | 91.2% |
+| 15| heritage     | 8/34      | 23.5% |
+| 15| vidyut       | 6/34      | 17.6% |
+| 15| sp           | 1/34      | 2.9% |
+| 20| our_multi    | 14/14     | 100.0% |
+| 20| our_det      | 6/14      | 42.9% |
+| 20| samsaadhanii | 12/14     | 85.7% |
+| 20| heritage     | 2/14      | 14.3% |
+| 20| vidyut       | 1/14      | 7.1% |
+| 20| sp           | 0/14      | 0.0% |
+
+--- real_corpus_bhagavata.jsonl ---
+| n | Engine | Coverage | Accuracy |
+|---|---|---|---|
+| 2 | our_multi    | 325/325   | 100.0% |
+| 2 | our_det      | 325/325   | 100.0% |
+| 2 | samsaadhanii | 325/325   | 100.0% |
+| 2 | heritage     | 63/325    | 19.4% |
+| 2 | vidyut       | 35/325    | 10.8% |
+| 2 | sp           | 313/325   | 96.3% |
+| 3 | our_multi    | 109/109   | 100.0% |
+| 3 | our_det      | 109/109   | 100.0% |
+| 3 | samsaadhanii | 109/109   | 100.0% |
+| 3 | heritage     | 28/109    | 25.7% |
+| 3 | vidyut       | 23/109    | 21.1% |
+| 3 | sp           | 90/109    | 82.6% |
+| 5 | our_multi    | 518/518   | 100.0% |
+| 5 | our_det      | 452/518   | 87.3% |
+| 5 | samsaadhanii | 503/518   | 97.1% |
+| 5 | heritage     | 288/518   | 55.6% |
+| 5 | vidyut       | 294/518   | 56.8% |
+| 5 | sp           | 204/518   | 39.4% |
+| 7 | our_multi    | 1991/1991 | 100.0% |
+| 7 | our_det      | 1659/1991 | 83.3% |
+| 7 | samsaadhanii | 1939/1991 | 97.4% |
+| 7 | heritage     | 1002/1991 | 50.3% |
+| 7 | vidyut       | 876/1991  | 44.0% |
+| 7 | sp           | 633/1991  | 31.8% |
+| 10| our_multi    | 420/420   | 100.0% |
+| 10| our_det      | 348/420   | 82.9% |
+| 10| samsaadhanii | 403/420   | 96.0% |
+| 10| heritage     | 187/420   | 44.5% |
+| 10| vidyut       | 127/420   | 30.2% |
+| 10| sp           | 69/420    | 16.4% |
+| 12| our_multi    | 209/209   | 100.0% |
+| 12| our_det      | 157/209   | 75.1% |
+| 12| samsaadhanii | 204/209   | 97.6% |
+| 12| heritage     | 73/209    | 34.9% |
+| 12| vidyut       | 56/209    | 26.8% |
+| 12| sp           | 16/209    | 7.7% |
+| 15| our_multi    | 10/10     | 100.0% |
+| 15| our_det      | 4/10      | 40.0% |
+| 15| samsaadhanii | 9/10      | 90.0% |
+| 15| heritage     | 3/10      | 30.0% |
+| 15| vidyut       | 1/10      | 10.0% |
+| 15| sp           | 0/10      | 0.0% |
+| 18| our_multi    | 1/1       | 100.0% |
+| 18| our_det      | 1/1       | 100.0% |
+| 18| samsaadhanii | 1/1       | 100.0% |
+| 18| heritage     | 1/1       | 100.0% |
+| 18| vidyut       | 0/1       | 0.0% |
+| 18| sp           | 0/1       | 0.0% |

@@ -1,0 +1,612 @@
+word_pair,category,gold,candidate,engines,auto_classification,attested,notes
+A + CAdayati,rule_based_internal,AcCAdayati,A CAdayati,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory 'tuk' augment is missing after long vowel 'A' (A) when it is an upasarga/AN by 'ANmANoSca' (6.1.74).
+A + CAdayati,rule_based_internal,AcCAdayati,ACAdayati,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 'tuk' augment is missing by 'ANmANoSca' (6.1.74).
+A + carya,rule_based_internal,AScarya,Acarya,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; the compulsory nipAtana form is 'AScarya' by 'AScaryamanitye' (6.1.147).
+A + pada,rule_based_internal,Aspada,Apada,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; the compulsory nipAtana form is 'Aspada' by 'AspadaM pratizWAyAm' (6.1.146).
+AviH + kftam,rule_based_external,Avizkftam,AviH kftam,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga in 'Avis' before 'kf' must undergo compulsory retroflexion to 'z' by 'isusoH sAmarTyataH' (8.3.44) and 'idudupadhasya cApratyayasya' (8.3.41).
+AviH + kftam,rule_based_external,Avizkftam,AviHkftam,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory retroflexion of visarga to 'z' ('z') is missing.
+AviH + kftam,rule_based_external,Avizkftam,AviiH kftam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling and unapplied visarga sandhi.
+AviH + kftam,rule_based_external,Avizkftam,AviiZkftam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling.
+AviH + kftam,rule_based_external,Avizkftam,Aviizkftam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling.
+Ayu + stomaH,rule_based_external,AyuzwomaH,AyustomaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of both sibilant 's' and dental 't' is compulsory by 'AdeSapratyayayoH' (8.3.59) and 'zwunA zwuH' (8.4.41) to form 'AyuzwomaH'.
+BIru + sTAnam,rule_based_external,BIruzWAnam,BIrusTAnam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; retroflexion of 's' and 'th' (sT) to 'z' and 'W' (zW) is compulsory by 'AdeSapratyayayoH' (8.3.59) and 'zwunA zwuH' (8.4.41).
+BIru + sTAnam,rule_based_external,BIruzWAnam,BIruswAnam,sanskrit_parser,needs_review,N,"Incorrect; retroflexion is missing, and the aspirated 'th' is incorrectly devoiced/deretroflexed to 't' ('w')."
+BO + yam,rule_based_internal,BAvyam,BOyam,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'bho' + 'ya' must undergo compulsory 'av' (vAntAdeSa) substitution by 'vanto yi pratyaye' (6.1.79) to form 'BAvya' (BAvyam).
+Bagoy + hasati,rule_based_external,Bago hasati,Bagoyhasati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; the 'y' from 'ay' substitution of 'bhagos' must drop before voiced 'h' by 'BoBagoaGoboorpUrvatya yo'Si' (8.3.17) and 'lopaH SAkalyasya' (8.3.19).
+BaraRi + senaH,rule_based_internal,BaraRizeRaH,BaraRisenaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; 's' retroflexion after 'i' is compulsory by 'AdeSapratyayayoH' (8.3.59), with subsequent compulsory 'n' retroflexion by 'razAByAM no RaH samAnapade' (8.4.1)."
+Be + ya,rule_based_internal,Bayya,Beya,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'bhe' + 'ya' undergoes 'ay' substitution and compulsory doubling of 'y' by 'kzayyayyO SakyArTe' (6.1.81) to form 'bayya'.
+Bo + anam,rule_based_internal,Bavanam,BaHanam,sanskrit_parser,needs_review,N,Incorrect; invalid visarga substitution.
+Bo + anam,rule_based_internal,Bavanam,Bo'nam,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,N,"Incorrect; pUrvarUpa is only for padAnta 'e/o' before short 'a' (6.1.109). Inside a word (apada), 'av' substitution is compulsory by 'eco'yavAyAvaH' (6.1.78)."
+Bo + anam,rule_based_internal,Bavanam,Boanam,LUT-based,no_sandhi_applied,N,Incorrect; 'av' substitution is compulsory by 'eco'yavAyAvaH' (6.1.78).
+Bo + anam,rule_based_internal,Bavanam,Bonam,sanskrit_parser,needs_review,N,Incorrect; invalid vowel contraction.
+Bor + atra,rule_based_external,Bo atra,BoHatra,sanskrit_parser,needs_review,N,Incorrect; visarga must undergo 'y' substitution and drop before aS vowels by 'bhobhago...' (8.3.17).
+Bor + atra,rule_based_external,Bo atra,Bor atra,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'r' must drop before 'a' under the bhobhago... rule.
+Bor + atra,rule_based_external,Bo atra,Boratra,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; final 'r' must drop before 'a' under the bhobhago... rule.
+Boy + idam,rule_based_external,Bo idam,Boyidam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'y' from 'bhos' must drop before 'i' by 'bhobhago...' (8.3.17) and 'lopaH SAkalyasya' (8.3.19).
+CindyA + us,rule_based_internal,CindyuH,CindyAus,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'A' + 'us' must undergo compulsory pararUpa-like 'us'-sandhi to form 'chindyuh' (CindyuH) by 'AtaH' (6.1.96).
+CindyA + us,rule_based_internal,CindyuH,Cindyos,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'A' + 'us' does not result in guRa/vfdDi 'o'.
+DanuH + Palam,rule_based_external,DanuzPalam,DanuHPalam,"Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; visarga in 'dhanus' before 'phala' must undergo compulsory retroflexion to 'z' by 'isusoH sAmarTyataH' (8.3.44).
+DanuH + Palam,rule_based_external,DanuzPalam,DanuiH Palam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling.
+DanuH + Palam,rule_based_external,DanuzPalam,DanuiVPalam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling.
+DanuH + Palam,rule_based_external,DanuzPalam,DanuizPalam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with vowel doubling.
+DanuH + Palam,rule_based_external,DanuzPalam,qanuH Palam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'q' ('q') instead of 'dh' ('D'), and unapplied sandhi."
+DanuH + Palam,rule_based_external,DanuzPalam,qanuHPalam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'q' instead of 'dh', and unapplied sandhi."
+Gawat + iti,rule_based_internal,Gawiti,Gawaditi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'Gawat' + 'iti' undergoes compulsory elision of the 'wi' (at) syllable of the first word by 'SakanDvAdizu pararUpaM vAcyam' (6.1.94 vArttika) to form 'Gawiti'.
+Gawat + iti,rule_based_internal,Gawiti,Gawatiti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation without 'wi' elision.
+Jawat + iti,rule_based_internal,Jawiti,Jawaditi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'jhavat' + 'iti' must undergo compulsory 'wi' elision by 'SakanDvAdizu pararUpaM vAcyam' to form 'jhaviti'.
+Jawat + iti,rule_based_internal,Jawiti,Jawatiti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation without 'wi' elision.
+Pale + icCA,rule_based_external,PalayicCA,Pala,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form.
+Pale + icCA,rule_based_external,PalayicCA,Pala  icCA,Samsaadhanii,needs_review,Y - orthographic,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) with a double space (assuming non-pragfhya locative singular 'phale').
+Pale + icCA,rule_based_external,PalayicCA,Pala icCA,sanskrit_parser,needs_review,Y - orthographic,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) with a single space.
+Pale + icCA,rule_based_external,PalayicCA,PalaicCA,"LUT-based, sanskrit_parser",needs_review,Y,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) written together.
+Pale + icCA,rule_based_external,PalayicCA,PaleicCA,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, sandhi is compulsory."
+SArikA + vanam,rule_based_external,SArikAvaRam,SArikAvanam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' ('R') is compulsory in this compound by 'vanam puragA-miSraka-siDrakA-SArikA-Sara-palASa-plakzezu' (8.4.4) to form 'SArikAvaRam'.
+SArikA + vanam,rule_based_external,SArikAvaRam,zArikAvanam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' (z) instead of 'S' (S), and unapplied retroflexion."
+SUrpa + naKA,rule_based_external,SUrpaRaKA,SUrpanaKA,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' is compulsory by 'pUrvapadAt saMjYAyAmagaH' (8.4.3) to form 'SUrpaRaKA'.
+SUrpa + naKA,rule_based_external,SUrpaRaKA,zUrpanaKA,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and unapplied retroflexion."
+SaM + kA,rule_based_internal,SaNkA,SaMkA,LUT-based,no_sandhi_applied,N,Incorrect; 'm' before velar 'k' must undergo compulsory parasavarRa to 'N' ('N') within a word (apada) by 'anuSvArasya yayi parasavarRaH' (8.4.58).
+SaM + kA,rule_based_internal,SaNkA,zaM kA,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', with an incorrect space and unapplied parasavarRa."
+SaM + kA,rule_based_internal,SaNkA,zaMkA,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and unapplied parasavarRa."
+SaM + kA,rule_based_internal,SaNkA,zaNkA,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z' instead of 'S'.
+SaM + kA,rule_based_internal,SaNkA,zamkA,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied parasavarRa.
+Saka + anDuH,rule_based_external,SakanDuH,SakAnDuH,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; 'Saka' + 'andhu' must undergo compulsory pararUpa sandhi (no long vowel) by 'SakanDvAdizu pararUpaM vAcyam' (6.1.94 vArttika).
+Saka + anDuH,rule_based_external,SakanDuH,zakAnquH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z'/'q' and incorrect long 'A'.
+Saka + anDuH,rule_based_external,SakanDuH,zakaanquH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z'/'q' and literal concatenation.
+Samu + astu,rule_based_external,Samvastu,zamuastu,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and unapplied yaR sandhi."
+Samu + astu,rule_based_external,Samvastu,zamvastu,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z' instead of 'S'.
+Sara + vanam,rule_based_external,SaravaRam,Saravanam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; retroflexion of 'n' to 'R' ('R') is compulsory by 'vanam puragA-miSraka-siDrakA-SArikA-Sara-palASa-plakzezu' (8.4.4) to form 'SaravaRam'.
+Sara + vanam,rule_based_external,SaravaRam,zaravanam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and unapplied retroflexion."
+SivAya + om,rule_based_internal,SivAyom,SivAyOm,"Sanskrit Heritage, LUT-based",needs_review,N,"Incorrect; 'SivAya' + 'om' undergoes pararUpa to 'SivAyom' by 'omANoSca' (6.1.95), so vfdDi 'o' -> 'au' ('O') is blocked."
+SivAya + om,rule_based_internal,SivAyom,zivAyOm,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and incorrect vfdDi."
+SivAya + om,rule_based_internal,SivAyom,zivAyaom,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied sandhi.
+aBI + su,rule_based_internal,aBI zu,aBIsu,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory after 'I' by 'stOtisvadyomevazeca...' (8.3.65) or general 'AdeSapratyayayoH' (8.3.59).
+aBi + sasAda,rule_based_internal,aBizasAda,aBisasAda,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory after 'i' by 'sadiraprateritaH' (8.3.110).
+aBi + sunoti,rule_based_internal,aBizuRoti,aBisunoti,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' and 'n' is compulsory by 'suYaH' (8.3.65) or 'AdeSapratyayayoH' (8.3.59).
+aBi + syAt,rule_based_internal,aBizyAt,aBisyAt,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory after 'i' by 'AdeSapratyayayoH' (8.3.59).
+aBi + udaya,rule_based_internal,aByudaya,aBiudaya,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory by 'iko yaRaci' (6.1.77).
+aBinis + stAnaH,rule_based_internal,aBinizwAnaH,aBiniH  stAnaH,Samsaadhanii,needs_review,N,"Incorrect; internally, retroflexion of sibilant and dental is compulsory inside a word/compound."
+aBinis + stAnaH,rule_based_internal,aBinizwAnaH,aBiniHstAnaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; unapplied retroflexion.
+aBinis + stAnaH,rule_based_internal,aBinizwAnaH,aBinisstAnaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; unapplied retroflexion.
+aDas + padam,rule_based_external,aDaspadam,aDaH  padam,Samsaadhanii,needs_review,N,Incorrect; visarga in 'adhas' before 'pAda' must undergo compulsory sibilant 's' by 'so'padAdO' (8.3.38).
+aDas + padam,rule_based_external,aDaspadam,aDaHpadam,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; compulsory sibilant conversion of visarga is missing.
+aDas + padam,rule_based_external,aDaspadam,aqaH padam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'q' ('q') instead of 'dh' ('D'), and unapplied sandhi."
+aDas + padam,rule_based_external,aDaspadam,aqaHpadam,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied sandhi.
+aNguli + saNga,rule_based_external,aNgulizaNga,aNgulisaNga,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory by 'aNgulyAdinAM ca' (8.3.80) to form 'aNgulizaNgaH'.
+adya + arSyAt,rule_based_internal,adyarSyAt,adyArSyAt,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; 'adya' + 'arSyAt' undergoes pararUpa-like elision of 'A' before 'f' or vA-guRa to 'adyarSyAt'.
+adya + arSyAt,rule_based_internal,adyarSyAt,adyArzyAt,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and incorrect long 'A'."
+adya + arSyAt,rule_based_internal,adyarSyAt,adyaarzyAt,sanskrit_parser,needs_review,N,Incorrect; literal concatenation with corrupt spelling.
+agne + as,rule_based_internal,agneH,agne's,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; 'agne' + 'as' is a declensional derivation (agni + Nas/Nasi) resulting in 'agneH' by 'gaseraca' (6.1.110), not pUrvarUpa."
+agne + as,rule_based_internal,agneH,agneas,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, incorrect declensional form."
+agne + as,rule_based_internal,agneH,agnes,sanskrit_parser,needs_review,N,Incorrect; final 's' must become visarga 'H' at the padAnta.
+agni + O,rule_based_internal,agnI,agniO,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, pUrvasavarRa-dIrGa is compulsory."
+agni + O,rule_based_internal,agnI,agnyO,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; normal yaR sandhi is blocked by the compulsory pUrvasavarRa-dIrGa in praTamA/dvitIyA dual by 'prathamayor pUrvasavarRaH' (6.1.102).
+agni + sTaH,rule_based_external,agnizWaH,agnisTaH,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; retroflexion of 's' and 'th' (sT) to 'z' and 'W' (zW) is compulsory.
+agni + sTaH,rule_based_external,agnizWaH,agniswaH,sanskrit_parser,needs_review,N,"Incorrect; retroflexion is missing, and 'th' is incorrectly converted to 't' ('w')."
+agni + stut,rule_based_external,agnizwut,agnistut,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' and 't' (st) to 'z' and 'w' (zw) is compulsory by 'AdeSapratyayayoH' (8.3.59) and 'zwunA zwuH' (8.4.41).
+agnicit + Sete,rule_based_external,agnicicCete,agnicicSete,Samsaadhanii,needs_review,Y,Valid; optional conversion of 'S' ('S') to 'ch' ('C') by 'SaSCo'ti' (8.4.63) is skipped.
+agnicit + Sete,rule_based_external,agnicicCete,agnicidzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and incorrect voicing.
+agnicit + Sete,rule_based_external,agnicicCete,agnicitzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied Scutva.
+agnis + te,rule_based_external,agnizwe,agniH  te,Samsaadhanii,needs_review,N,Incorrect; visarga before 't' must undergo compulsory sibilant conversion to 's'.
+agnis + te,rule_based_external,agnizwe,agniHte,sanskrit_parser,needs_review,N,Incorrect; compulsory sibilant conversion of visarga is missing.
+agnis + te,rule_based_external,agnizwe,agniste,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Valid; the standard classical Sanskrit form of 'agniH' + 'te' is 'agniste'. The gold 'agnizwe' represents a Vedic-specific retroflexion rule.
+aja + tunda,rule_based_external,ajastunda,ajatunda,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory addition of 's' by nipAtana 'ajAtunda' is missing.
+akza + UhinI,rule_based_external,akzOhiRI,akzaUhinI,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, vfdDi is compulsory."
+akza + UhinI,rule_based_external,akzOhiRI,akzohinI,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; guRa is blocked by the compulsory special vfdDi 'akzAduhiRyAmupasaNKyAnam'.
+akzadar + SaH,rule_based_internal,akzadarSaH,akzadaHSaH,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; 'r' before sibilant 'S' must not become visarga inside a word/compound.
+akzadar + SaH,rule_based_internal,akzadarSaH,akzadaHzaH,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'z' instead of 'S', and incorrect visarga."
+akzadar + SaH,rule_based_internal,akzadarSaH,akzadarzaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z' instead of 'S'.
+antar + ayanam,rule_based_external,antarayaRam,antaHayanam,sanskrit_parser,needs_review,N,Incorrect; 'r' of 'antar' must not become visarga here.
+antar + ayanam,rule_based_external,antarayaRam,antarayanam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' ('R') is compulsory by 'razAByAM no RaH samAnapade' (8.4.1) because of the 'r' in 'antar'.
+antar + ayanam,rule_based_external,antarayaRam,anto'yanam,sanskrit_parser,needs_review,N,Incorrect; 'r' of 'antar' is an avyaya and does not undergo 'o' conversion.
+antar + ayanam,rule_based_external,antarayaRam,antoyanam,sanskrit_parser,needs_review,N,Incorrect; 'r' of 'antar' is an avyaya.
+antar + hanyate,rule_based_external,antarhaRyate,antaHhanyate,sanskrit_parser,needs_review,N,"Incorrect; 'r' of 'antar' must not become visarga here, and 'n' retroflexion is missing."
+antar + hanyate,rule_based_external,antarhaRyate,antarhanyate,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory by 'antarRa-deSe' or general 'razAByAM...' because of 'r' in 'antar' across 'h'.
+antar + hanyate,rule_based_external,antarhaRyate,anto hanyate,sanskrit_parser,needs_review,N,Incorrect; 'r' of 'antar' is an avyaya and does not undergo 'o' conversion.
+antar + hanyate,rule_based_external,antarhaRyate,antohanyate,sanskrit_parser,needs_review,N,Incorrect; 'r' of 'antar' is an avyaya.
+anu + ayaH,rule_based_internal,anvayaH,anuayaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, yaR sandhi is compulsory."
+anu + syandate,rule_based_internal,anuzyandate,anusyandate,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory after 'u' in 'anu' by 'AdeSapratyayayoH' (8.3.59).
+ap + kirate,rule_based_internal,apaskirate,abkirate,sanskrit_parser,needs_review,N,Incorrect; voiced 'b' before voiceless 'k' is blocked; also the compulsory insertion of 's' (suw) for 'apa/apaH' before 'kf' to form 'apaskirate' (by 'apaH kiratau ca' 6.1.141) is missing.
+ap + kirate,rule_based_internal,apaskirate,apkirate,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) by 'apaH kiratau ca' (6.1.141) is missing.
+apa + karaH,rule_based_internal,apaskaraH,apakaraH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' by 'apaskarau ca' (6.1.148) is missing.
+apara + parAH,rule_based_internal,aparasparAH,aparaparAH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) for 'apara' by nipAtana 'aparasparAH' (6.1.144) indicating continuous action is missing.
+atra + ekaH,rule_based_external,atrEkaH,atraekaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. VfdDi sandhi is compulsory by 'vfdDireci' (6.1.88) to form 'atrEkaH'.
+ava + karaH,rule_based_internal,avaskaraH,avakaraH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) for 'ava' + 'kara' by nipAtana 'apaskarAvaskarO' (6.1.148) is missing.
+ava + sTaByAste,rule_based_internal,avazwaByAste,avasTaByAste,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' and 'th' to 'W' after upasarga 'ava' is compulsory by 'ava lambanAvidUryayoH' (8.3.68) or related rules.
+ayA + us,rule_based_internal,ayuH,ayAus,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory pararUpa substitution by 'usyapadAntAt' (6.1.96) to form 'ayuH' is missing.
+ayA + us,rule_based_internal,ayuH,ayos,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; 'A' + 'us' must undergo compulsory pararUpa by 'usyapadAntAt' (6.1.96), not guRa 'o'."
+ayaH + kAraH,rule_based_external,ayaskAraH,ayaH  kAraH,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' in 'ayaskAra' as it is part of the 'kaskAdi' group by 'kaskAdizu ca' (8.3.48).
+ayaH + kAraH,rule_based_external,ayaskAraH,ayaH kAraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+ayaH + kAraH,rule_based_external,ayaskAraH,ayaHkAraH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+ayaH + kAraH,rule_based_external,ayaskAraH,ayaZkAraH,Samsaadhanii,needs_review,N,Incorrect; optional jihvAmUlIya (Z) is overridden by the compulsory 's' substitution for 'ayaskAra' in 'kaskAdizu ca' (8.3.48).
+ayaH + pAtram,rule_based_external,ayaspAtram,ayaH  pAtram,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+ayaH + pAtram,rule_based_external,ayaspAtram,ayaH pAtram,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+ayaH + pAtram,rule_based_external,ayaspAtram,ayaHpAtram,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+ayaH + pAtram,rule_based_external,ayaspAtram,ayaVpAtram,Samsaadhanii,needs_review,N,Incorrect; optional upaDmAnIya (V) is overridden by compulsory 's' for 'ayaspAtram' via 'kaskAdizu ca' (8.3.48).
+badarI + vanam,rule_based_external,badarIvaRam,badarIvanam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' ('R') is compulsory by 'vanam puragA-miSraka...' (8.4.4).
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuSreyasyi  ARNe,Samsaadhanii,needs_review,N,Incorrect; corrupt morphological parsing and unapplied yaR and vfdDi.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuSreyasyi  AqNe,Samsaadhanii,needs_review,N,Incorrect; corrupt morphological parsing.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuSreyasyyARNe,"Samsaadhanii, LUT-based",needs_review,N,Incorrect; 'N' ('N') in 'Ne' is an it-letter and should be dropped. The correct form is 'bahuSreyasyE'.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuSreyasyyAqNe,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuSreyasyyAwNe,Sanskrit Heritage,needs_review,N,Incorrect; 'Aw' and 'Ne' are grammatical markers (anubandhas) and must be processed into 'ai' to form 'bahuSreyasyE'.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyIARRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied sandhi.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyIAqRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyIAwRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyyARRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyyAqRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+bahuSreyasyI + Aw + Ne,rule_based_internal,bahuSreyasyE,bahuzreyasyyAwRe,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+bimba + ozWaH,rule_based_external,bimbozWaH,bimbOzWaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,"Valid; vfdDi 'au' ('O') is optionally applied by 'otvozWayoH samAse vA' (vArttika), alongside pararUpa 'o'."
+bimba + ozWaH,rule_based_external,bimbozWaH,bimbaozWaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, sandhi is compulsory."
+brahmA + fziH,rule_based_external,brahmafziH,brahmAfziH,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'A' must either undergo guRa to 'ar' or be shortened to 'a' by 'ftyakaH' (6.1.128).
+brahmA + fziH,rule_based_external,brahmafziH,brahmarziH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; guRa sandhi 'ar' is optionally applied by 'AdguRaH' (6.1.87) when prakftiBAva is not applied.
+ce + Cidyate,rule_based_internal,cecCidyate,ceCidyate,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'tuk' augment (resulting in 'c') is compulsory after an apadAnta long vowel before 'ch' by 'dIrGAt' (6.1.75) to form 'cecchidyate'.
+daDy + atra,rule_based_external,dadDyatra,daDyatra,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,Y,"Valid; consonant doubling (dvitva) by 'anaci ca' (8.4.47) is optional, making 'dadhyatra' (daDyatra) a correct form without doubling."
+daDy + atra,rule_based_external,dadDyatra,daqyatra,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'q' (q) instead of 'D' (dh).
+deva + ESvaryam,rule_based_external,devESvaryam,devaESvaryam,sanskrit_parser,no_sandhi_applied,N,Incorrect; vfdDi sandhi is compulsory by 'vfdDireci' (6.1.88).
+deva + OdAryam,rule_based_external,devOdAryam,devaOdAryam,sanskrit_parser,no_sandhi_applied,N,Incorrect; vfdDi sandhi is compulsory by 'vfdDireci' (6.1.88).
+deva + fziH,rule_based_external,devarziH,deva  fziH,Samsaadhanii,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory by 'AdguRaH' (6.1.87) to form 'devarziH' (unless prakftiBAva is optionally applied by 'ftyakaH' which requires no space).
+deva + fziH,rule_based_external,devarziH,deva fziH,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory by 'AdguRaH' (6.1.87).
+deva + fziH,rule_based_external,devarziH,devafziH,sanskrit_parser,no_sandhi_applied,Y,"Valid; prakftiBAva (with shortening of the preceding vowel, though already short 'a') is optionally allowed by 'ftyakaH' (6.1.128)."
+deva + indraH,rule_based_external,devendraH,devaindraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory by 'AdguRaH' (6.1.87).
+div + kAmaH,rule_based_internal,dyukAmaH,divkAmaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; 'div' undergoes 'u' substitution before certain consonants by 'div ut' (6.1.131), becoming 'dyu'."
+divaH + pAtu,rule_based_external,divaspAtu,divaH  pAtu,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must undergo 's' conversion by 'kaskAdizu ca' (8.3.48) or related nipAtana.
+divaH + pAtu,rule_based_external,divaspAtu,divaH pAtu,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must undergo 's' conversion by 'kaskAdizu ca' (8.3.48) or related nipAtana.
+divaH + pAtu,rule_based_external,divaspAtu,divaHpAtu,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga must undergo 's' conversion by 'kaskAdizu ca' (8.3.48) or related nipAtana.
+divaH + pAtu,rule_based_external,divaspAtu,divaVpAtu,Samsaadhanii,needs_review,N,Incorrect; optional upaDmAnIya is blocked by compulsory 's' substitution.
+dus + waH,rule_based_internal,duzwaH,duHwaH,sanskrit_parser,needs_review,N,Incorrect; retroflexion of visarga/'s' to 'z' ('z') is compulsory before 'w' by 'zwunA zwuH' (8.4.41).
+dviH + karoti,rule_based_external,dvizkaroti,dviH karoti,sanskrit_parser,no_sandhi_applied,N,Incorrect; retroflexion of visarga to 'z' is compulsory by 'isusoH sAmarTyataH' (8.3.44).
+dviH + karoti,rule_based_external,dvizkaroti,dviHkaroti,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of visarga to 'z' is compulsory by 'isusoH sAmarTyataH' (8.3.44).
+dviH + karoti,rule_based_external,dvizkaroti,dviiH karoti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling and unapplied retroflexion.
+dviH + karoti,rule_based_external,dvizkaroti,dviiZkaroti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+dviH + karoti,rule_based_external,dvizkaroti,dviizkaroti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+ezaH + dadAti,rule_based_external,eza dadAti,eSaHdadAti,sanskrit_parser,needs_review,N,Incorrect; visarga must drop by 'etattadoH sulopo...' (6.1.132).
+ezaH + dadAti,rule_based_external,eza dadAti,eSo dadAti,sanskrit_parser,needs_review,N,Incorrect; 'o' conversion is blocked; visarga must drop by 'etattadoH sulopo...' (6.1.132).
+ezaH + dadAti,rule_based_external,eza dadAti,eSodadAti,sanskrit_parser,needs_review,N,Incorrect; 'o' conversion is blocked; visarga must drop by 'etattadoH sulopo...' (6.1.132).
+ezaH + dadAti,rule_based_external,eza dadAti,ezaHdadAti,LUT-based,no_sandhi_applied,N,Incorrect; visarga must drop by 'etattadoH sulopo...' (6.1.132).
+ezaH + dadAti,rule_based_external,eza dadAti,ezodadAti,Sanskrit Heritage,needs_review,N,Incorrect; visarga must drop by 'etattadoH sulopo...' (6.1.132).
+giri + ISaH,rule_based_external,girISaH,girIzaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z' instead of 'S'.
+giri + ISaH,rule_based_external,girISaH,giriIzaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied savarRa-dIrGa.
+go + agram,rule_based_external,gavAgram,gaHagram,sanskrit_parser,needs_review,N,Incorrect; invalid visarga substitution.
+go + agram,rule_based_external,gavAgram,go agram,Samsaadhanii,no_sandhi_applied,Y,Valid; prakftiBAva is optionally applied by 'sarvatra viBAzA goH' (6.1.122).
+go + agram,rule_based_external,gavAgram,go'gram,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Valid; pUrvarUpa is optionally applied by 'eNaH padAntAdati' (6.1.109).
+go + agram,rule_based_external,gavAgram,goagram,LUT-based,no_sandhi_applied,N,Incorrect; literal concatenation without spacing/prakftiBAva.
+go + agram,rule_based_external,gavAgram,gogram,sanskrit_parser,needs_review,N,Incorrect; invalid vowel contraction.
+go + am,rule_based_internal,gAm,gaHam,sanskrit_parser,needs_review,N,Incorrect; invalid derivation.
+go + am,rule_based_internal,gAm,gavAm,Samsaadhanii,needs_review,N,"Incorrect; 'gavAm' is the genitive plural, not accusative singular ('gAm')."
+go + am,rule_based_internal,gAm,go am,Samsaadhanii,no_sandhi_applied,N,Incorrect; compulsory sandhi to form 'gAm' by 'Oto'mSaSoH' (6.1.93).
+go + am,rule_based_internal,gAm,go'm,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,N,Incorrect; compulsory sandhi.
+go + am,rule_based_internal,gAm,goam,LUT-based,no_sandhi_applied,N,Incorrect; compulsory sandhi.
+go + am,rule_based_internal,gAm,gom,sanskrit_parser,needs_review,N,Incorrect; compulsory sandhi.
+go + as,rule_based_internal,gAH,gaHas,sanskrit_parser,needs_review,N,Incorrect; invalid derivation.
+go + as,rule_based_internal,gAH,gavAs,Samsaadhanii,needs_review,N,Incorrect; invalid derivation.
+go + as,rule_based_internal,gAH,go as,Samsaadhanii,no_sandhi_applied,N,Incorrect; compulsory substitution to form 'gAH' by 'Oto'mSaSoH' (6.1.93).
+go + as,rule_based_internal,gAH,go's,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,N,Incorrect; pUrvarUpa does not apply to this declensional suffix.
+go + as,rule_based_internal,gAH,goas,LUT-based,no_sandhi_applied,N,Incorrect; literal concatenation.
+go + as,rule_based_internal,gAH,gos,sanskrit_parser,needs_review,N,Incorrect; invalid vowel contraction.
+go + indraH,rule_based_external,gavendraH,ga,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form.
+go + indraH,rule_based_external,gavendraH,ga indraH,sanskrit_parser,needs_review,N,Incorrect; 'avaN' substitution and guRa are compulsory by 'indre ca' (6.1.124).
+go + indraH,rule_based_external,gavendraH,gaHindraH,sanskrit_parser,needs_review,N,Incorrect; invalid substitution.
+go + indraH,rule_based_external,gavendraH,gaindraH,sanskrit_parser,needs_review,N,Incorrect; invalid substitution.
+go + indraH,rule_based_external,gavendraH,goindraH,LUT-based,no_sandhi_applied,N,Incorrect; literal concatenation. 'avaN' substitution is compulsory by 'indre ca' (6.1.124).
+go + pada,rule_based_external,gozpada,gaH pada,sanskrit_parser,needs_review,N,Incorrect; compulsory nipAtana to 'gozpada' with 'z' by 'gozpadaM sevitA...' (6.1.145) is missing.
+go + pada,rule_based_external,gozpada,gaHpada,sanskrit_parser,needs_review,N,Incorrect; same as above.
+go + pada,rule_based_external,gozpada,gopada,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; compulsory nipAtana to 'gozpada' with 'z' is missing.
+go + stomam,rule_based_external,gozwomam,gaHstomam,sanskrit_parser,needs_review,N,Incorrect; retroflexion is compulsory after 'iR' vowel 'o' by 'AdeSapratyayayoH' (8.3.59) and 'zwunA zwuH' (8.4.41).
+go + stomam,rule_based_external,gozwomam,gasstomam,sanskrit_parser,needs_review,N,Incorrect; same as above.
+go + stomam,rule_based_external,gozwomam,gostomam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; same as above.
+go + yUtiH,rule_based_external,gavyUtiH,gaHyUtiH,sanskrit_parser,needs_review,N,Incorrect; compulsory 'av' substitution by 'aDvaparimARe ca' (6.1.80) to form 'gavyUtiH'.
+go + yUtiH,rule_based_external,gavyUtiH,go yUtiH,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+go + yUtiH,rule_based_external,gavyUtiH,goyUtiH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+go + yam,rule_based_internal,gavyam,gaHyam,sanskrit_parser,needs_review,N,Incorrect; compulsory 'av' substitution by 'vAnto yi pratyaye' (6.1.79).
+go + yam,rule_based_internal,gavyam,go yam,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+go + yam,rule_based_internal,gavyam,goyam,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+graha + ita,rule_based_internal,gfhIta,grahaita,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'graha' undergoes samprasAraRa (ra -> f) in this form by 'grahijyAvayi...' (6.1.16) to form 'gfhIta'.
+graha + ita,rule_based_internal,gfhIta,graheta,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; same as above.
+hari + candra,rule_based_external,hariScandra,haricandra,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 'S' (or 's' -> 'S') in 'hariScandra' by specific nipAtana is missing.
+hari + senaH,rule_based_internal,harizeRaH,harisenaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; 's' retroflexion after 'i' is compulsory by 'AdeSapratyayayoH' (8.3.59), followed by 'n' retroflexion by 'razAByAM no RaH samAnapade' (8.4.1)."
+hima + AlayaH,rule_based_external,himAlayaH,himaAlayaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRa-dIrGa sandhi is compulsory by 'akaH savarRe dIrGaH' (6.1.101).
+hotf + fkAraH,rule_based_external,hotFkAraH,hotf  fkAraH,Samsaadhanii,no_sandhi_applied,Y,Valid; prakftiBAva is optionally applied by 'ftyakaH' (6.1.128) allowing a double space.
+hotf + fkAraH,rule_based_external,hotFkAraH,hotf fkAraH,sanskrit_parser,no_sandhi_applied,Y,Valid; prakftiBAva is optionally applied by 'ftyakaH' (6.1.128).
+hotf + fkAraH,rule_based_external,hotFkAraH,hotffkAraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation of two short 'f's is invalid.
+hotf + fkAraH,rule_based_external,hotFkAraH,hotfkAraH,Samsaadhanii,needs_review,N,Incorrect; literal concatenation of two short 'f's is invalid.
+ikzu + vAhanam,rule_based_external,ikzuvAhaRam,ikzuvAhanam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' ('R') is compulsory by 'razAByAM no RaH samAnapade' (8.4.1) because of the 'z' ('z') in 'ikzu'.
+iqAyAH + patiH,rule_based_external,iqAyAspatiH,iqAyAH  patiH,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' by specific nipAtana for iqAyAspati.
+iqAyAH + patiH,rule_based_external,iqAyAspatiH,iqAyAH patiH,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+iqAyAH + patiH,rule_based_external,iqAyAspatiH,iqAyAHpatiH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+iqAyAH + patiH,rule_based_external,iqAyAspatiH,iqAyAVpatiH,Samsaadhanii,needs_review,N,Incorrect; same as above.
+jalA + sAw,rule_based_internal,jalAzAw,jalAsAw,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion to 'z' is compulsory in this word.
+je + ya,rule_based_internal,jayya,jeya,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'je' + 'ya' undergoes 'ay' substitution and compulsory doubling of 'y' by 'kzayyayyO SakyArTe' (6.1.81) to form 'jayya'.
+kA + om,rule_based_internal,kom,kAom,sanskrit_parser,no_sandhi_applied,N,Incorrect; pararUpa sandhi is compulsory.
+kA + om,rule_based_internal,kom,kOm,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; vfdDi 'au' is blocked by compulsory pararUpa 'o' via 'omANoSca' (6.1.95).
+kAn + kAn,rule_based_external,kA~skAn,kAMskAn,Samsaadhanii,needs_review,Y,Valid; the anusvAra form 'kAMskAn' is optionally valid alongside the anunAsika 'kA~skAn' by 'kAn Amreqite' (8.3.12) and 'atrAnunAsikaH pUrvasya tu vA' (8.3.2).
+kAn + kAn,rule_based_external,kA~skAn,kAnkAn,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 'ru' (and subsequent 's') substitution by 'kAn Amreqite' (8.3.12) is missing.
+kAra + kara,rule_based_external,kAraskara,kArakara,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) for the tree name 'kAraskara' by nipAtana 'kAraskaro vfkze' (6.1.156) is missing.
+kaH + kaH,rule_based_internal,kaskaH,kaH kaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must undergo compulsory 's' conversion by 'kaskAdizu ca' (8.3.48).
+kaH + kaH,rule_based_internal,kaskaH,kaHkaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+kaTam + hnute,rule_based_external,kaTanhnute,kaTaM hnute,Samsaadhanii,needs_review,Y,Valid; anusvAra is retained as the parasavarRa substitution is optional by 'vA padAntasya' (8.4.59).
+kaTam + hnute,rule_based_external,kaTanhnute,kaTaMhnute,"Sanskrit Heritage, LUT-based",needs_review,Y,Valid; same as above but written without space.
+kaTam + hnute,rule_based_external,kaTanhnute,kawaM hnute,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'w' (w) instead of 'T' (th).
+kaTam + hnute,rule_based_external,kaTanhnute,kawaMhnute,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+kaTam + hnute,rule_based_external,kaTanhnute,kawamhnute,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+kadA + oQA,rule_based_internal,kadoQA,kadAoQA,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. Sandhi is compulsory.
+kadA + oQA,rule_based_internal,kadoQA,kadOQA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; vfdDi 'au' is blocked by compulsory pararUpa 'o' in this specific compound.
+kar + tavyam,rule_based_internal,kartavyam,kaHtavyam,sanskrit_parser,needs_review,N,Incorrect; 'r' does not become visarga before 't' within a word.
+kar + tavyam,rule_based_internal,kartavyam,kartavyam,"Samsaadhanii, sanskrit_parser",no_sandhi_applied,Y,Valid; proper internal structure.
+kar + tavyam,rule_based_internal,kartavyam,kastavyam,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; 'r' does not become 's'.
+kartf + I,rule_based_internal,kartrI,kartfI,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory by 'iko yaRaci' (6.1.77).
+kas + asicat,rule_based_external,ko'sicat,kaH  asicat,Samsaadhanii,needs_review,N,Incorrect; 's' (visarga) must undergo 'u' substitution and subsequent guRa/pUrvarUpa by 'ato roraplutAdaplute' (6.1.113) to form 'ko'sicat'.
+kas + asicat,rule_based_external,ko'sicat,kaHasicat,sanskrit_parser,needs_review,N,Incorrect; 's' (visarga) must undergo 'u' substitution and subsequent guRa/pUrvarUpa by 'ato roraplutAdaplute' (6.1.113) to form 'ko'sicat'.
+kas + cit,rule_based_external,kaScit,kaHcit,sanskrit_parser,needs_review,N,Incorrect; visarga must undergo 'S' ('S') substitution before 'c' by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+kay + Aste,rule_based_external,ka Aste,kayAste,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'ay' substitution for 'e' followed by dropping of 'y' is compulsory by 'lopaH SAkalyasya' (8.3.19).
+kazAya + pAnaH,rule_based_external,kazAyapARaH,kaSAyapAnaH,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'S' (S) instead of 'z' (z), and unapplied retroflexion of 'n' to 'R'."
+kazAya + pAnaH,rule_based_external,kazAyapARaH,kazAyapAnaH,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' ('R') is compulsory by 'razAByAM no RaH samAnapade' (8.4.1) because of the 'z' in the compound.
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRaHqqiH,sanskrit_parser,needs_review,N,Incorrect; invalid visarga and corrupt spelling.
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRarDDiH,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,Y,"Valid; dropping of one 'dh' ('D') by 'halo yamAM yami lopaH' (8.4.64) is optional, making 'kfzRardDiH' (with double 'D') a correct form."
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRarqqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRarqqqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRo qqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and incorrect guRa.
+kfzRar + DDiH,rule_based_internal,kfzRarDiH,kfzRoqqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and incorrect guRa.
+kre + ya,rule_based_internal,krayya,kreya,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'kre' + 'ya' undergoes 'ay' substitution and compulsory doubling of 'y' by 'kzayyayyO SakyArTe' (6.1.81) to form 'krayya'.
+ku + tumburu,rule_based_external,kustumburu,kutumburu,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) by nipAtana 'kustumburURi jAtiH' (6.1.143) is missing.
+kula + awA,rule_based_external,kulawA,kulAwA,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; compulsory pararUpa sandhi (instead of savarRa-dIrGa) by 'SakanDvAdizu pararUpaM vAcyam' (6.1.94 vArttika) to form 'kulawA' is missing.
+kula + awA,rule_based_external,kulawA,kulaawA,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory pararUpa sandhi by 'SakanDvAdizu pararUpaM vAcyam' is missing.
+kumArI + O,rule_based_internal,kumAryO,kumArIO,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. YaR sandhi is compulsory.
+kumArI + O,rule_based_internal,kumAryO,kumAri  O,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with short 'i'.
+kumArI + atra,rule_based_external,kumAri atra,kumArIatra,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. YaR sandhi is compulsory.
+kumArI + atra,rule_based_external,kumAri atra,kumAryatra,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; normal yaR sandhi 'kumAryatra' is a valid alternative to the optional prakftiBAva/hrasva by 'iko'savarRe SAkalyasya hrasvaSca' (6.1.127).
+kze + ya,rule_based_internal,kzayya,kzeya,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; undergoes 'ay' substitution and compulsory doubling of 'y' by 'kzayyayyO SakyArTe' (6.1.81) to form 'kzayya'.
+lakzmI + CAyA,rule_based_external,lakzmIcCAyA,lakzmI CAyA,sanskrit_parser,no_sandhi_applied,Y,"Valid; 'tuk' augment (resulting in 'c') after a padAnta long vowel is optional by 'padAntAdvA' (6.1.76), allowing 'lakzmI CAyA' without it."
+lakzmI + CAyA,rule_based_external,lakzmIcCAyA,lakzmICAyA,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Valid; same as above but written together without a space.
+liQ + QaH,rule_based_internal,lIQaH,liQQaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory lengthening of the vowel by 'Qralope pUrvasya dIrGo'RaH' (6.3.111) is missing.
+liQ + QaH,rule_based_internal,lIQaH,liqQaH,"Samsaadhanii, sanskrit_parser",needs_review,N,"Incorrect; same as above, plus corrupt spelling."
+lo + yam,rule_based_internal,lavyam,laHyam,sanskrit_parser,needs_review,N,Incorrect; compulsory 'av' substitution by 'vAnto yi pratyaye' (6.1.79).
+lo + yam,rule_based_internal,lavyam,lo yam,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+lo + yam,rule_based_internal,lavyam,loyam,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+loko + ayam,rule_based_external,loko'yam,lokaHayam,sanskrit_parser,needs_review,N,Incorrect; 's' (visarga) must undergo 'u' substitution and subsequent guRa/pUrvarUpa by 'ato roraplutAdaplute' (6.1.113).
+loko + ayam,rule_based_external,loko'yam,lokoayam,LUT-based,no_sandhi_applied,N,Incorrect; pUrvarUpa sandhi (eliding 'a') is compulsory by 'eNaH padAntAdati' (6.1.109).
+mA + Cidat,rule_based_external,mAcCidat,mA Cidat,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory 'tuk' augment (resulting in 'c') after 'mAN' before 'ch' by 'ANmANoSca' (6.1.74) is missing.
+mA + Cidat,rule_based_external,mAcCidat,mACidat,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+mARqo + yaH,rule_based_internal,mARqavyaH,mARqaHyaH,sanskrit_parser,needs_review,N,Incorrect; compulsory 'av' substitution by 'vAnto yi pratyaye' (6.1.79) to form 'mARqavya'.
+mARqo + yaH,rule_based_internal,mARqavyaH,mARqo yaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+mARqo + yaH,rule_based_internal,mARqavyaH,mARqoyaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+mAtf + AjYA,rule_based_external,mAtrAjYA,mAtfAjYA,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory by 'iko yaRaci' (6.1.77).
+mAtf + svasA,rule_based_external,mAtfzvasA,mAtfsvasA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' is compulsory in the compound 'mAtfzvasA'.
+mAtur + svasA,rule_based_external,mAtuHzvasA,mAtuHsvasA,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; retroflexion of 's' to 'z' is compulsory.
+mAtur + svasA,rule_based_external,mAtuHzvasA,mAtursvasA,"Samsaadhanii, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' is compulsory.
+ma + kara,rule_based_internal,maskara,makara,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) by nipAtana 'maskaramaskariRO veRuparivrAjakayoH' (6.1.154) is missing.
+maDu + atra,rule_based_external,maDvatra,maquatra,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'q' (q) instead of 'D' (dh) and unapplied yaR sandhi.
+maDu + atra,rule_based_external,maDvatra,maqvatra,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'q' instead of 'D'.
+maDu + sTAnam,rule_based_external,maDuzWAnam,maDusTAnam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; retroflexion of 's' and 'th' (sT) to 'z' and 'W' (zW) is compulsory.
+maDu + sTAnam,rule_based_external,maDuzWAnam,maquswAnam,sanskrit_parser,needs_review,N,"Incorrect; corrupt spelling with 'q' and 'w', and missing retroflexion."
+mahAn + asi,rule_based_external,mahA~ asi,mahAnasi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,"Valid; in standard classical Sanskrit, 'mahAn' + 'asi' concatenates to 'mahAnasi' without dropping the 'n' or nasalizing the previous vowel."
+mahAn + indra,rule_based_external,mahA~ indra,mahAnindra,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,"Valid; standard classical concatenation to 'mahAnindra' is valid, while the gold represents a specific/Vedic nasalization rule."
+mahaH + pari,rule_based_external,mahaspari,mahaH  pari,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' in the specific compound 'mahaspari' by 'kaskAdizu ca' (8.3.48) or similar nipAtana.
+mahaH + pari,rule_based_external,mahaspari,mahaH pari,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+mahaH + pari,rule_based_external,mahaspari,mahaHpari,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+mahaH + pari,rule_based_external,mahaspari,mahaVpari,Samsaadhanii,needs_review,N,Incorrect; same as above; upaDmAnIya is blocked.
+manas + IzA,rule_based_external,manIzA,mana,Sanskrit Heritage,needs_review,N,Incorrect; incomplete form.
+manas + IzA,rule_based_external,manIzA,mana ISA,sanskrit_parser,needs_review,N,Incorrect; compulsory pararUpa sandhi (eliding 'as' wi) by 'SakanDvAdizu...' is missing.
+manas + IzA,rule_based_external,manIzA,manaHISA,sanskrit_parser,needs_review,N,Incorrect; same as above.
+manas + IzA,rule_based_external,manIzA,manaISA,sanskrit_parser,needs_review,N,Incorrect; same as above.
+manas + IzA,rule_based_external,manIzA,manaIzA,LUT-based,needs_review,N,"Incorrect; same as above, and corrupt spelling with 'z' instead of 'S'."
+nE + akaH,rule_based_internal,nAyakaH,nA,Sanskrit Heritage,needs_review,N,Incorrect; incomplete form.
+nE + akaH,rule_based_internal,nAyakaH,nA  akaH,Samsaadhanii,needs_review,N,Incorrect; compulsory 'Ay' substitution by 'eco'yavAyAvaH' (6.1.78).
+nE + akaH,rule_based_internal,nAyakaH,nA akaH,sanskrit_parser,needs_review,N,Incorrect; compulsory 'Ay' substitution.
+nE + akaH,rule_based_internal,nAyakaH,nAakaH,"LUT-based, sanskrit_parser",needs_review,N,Incorrect; compulsory 'Ay' substitution.
+nE + akaH,rule_based_internal,nAyakaH,nEakaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. 'Ay' substitution is compulsory.
+nFn + pAhi,rule_based_external,nFMH pAhi,nFMHpAhi,Samsaadhanii,needs_review,Y,Valid; the anusvAra form is a valid alternative to the anunAsika form by 'atrAnunAsikaH pUrvasya tu vA' (8.3.2) and 'anusvArasya yayi...'.
+nFn + pAhi,rule_based_external,nFMH pAhi,nFMVpAhi,Samsaadhanii,needs_review,Y,Valid; visarga optionally becomes upaDmAnIya (V) before 'p'.
+nFn + pAhi,rule_based_external,nFMH pAhi,nFnpAhi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'ru' substitution (and subsequent visarga/upaDmAnIya) for 'n' in 'nfn' before 'p' is compulsory by 'nfn pe' (8.3.10).
+nFn + pAhi,rule_based_external,nFMH pAhi,nF~HpAhi,Samsaadhanii,needs_review,Y,Valid; anunAsika form written without space.
+nFn + pAhi,rule_based_external,nFMH pAhi,nF~VpAhi,Samsaadhanii,needs_review,Y,Valid; anunAsika form with optional upaDmAnIya.
+nO + yam,rule_based_internal,nAvyam,nOyam,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 'Av' substitution by 'vAnto yi pratyaye' (6.1.79).
+nadI + atra,rule_based_external,nadyatra,nadIatra,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory by 'iko yaRaci' (6.1.77).
+nadI + atra,rule_based_external,nadyatra,nadi  atra,Samsaadhanii,needs_review,Y,Valid; prakftiBAva with shortening is optionally allowed by 'iko'savarRe SAkalyasya hrasvaSca' (6.1.127).
+namaH + karttA,rule_based_external,namaskarttA,namaH karttA,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must become 's' in 'namaskAra/namaskartA' by 'namaspurasorgatyhoH' (8.3.40).
+namaH + karttA,rule_based_external,namaskarttA,namaHkarttA,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+ne + anam,rule_based_internal,nayanam,ne'nam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; 'ay' substitution is compulsory within a word, pUrvarUpa does not apply."
+ne + anam,rule_based_internal,nayanam,neanam,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'ay' substitution is compulsory.
+ne + anam,rule_based_internal,nayanam,nenam,sanskrit_parser,needs_review,N,Incorrect; invalid vowel contraction.
+ni + asIdat,rule_based_internal,nyazIdat,niasIdat,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory.
+ni + asIdat,rule_based_internal,nyazIdat,nyasIdat,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory for the root 'sad' after 'ni' (despite the 'aw' augment) by specific rules.
+ni + snAtaH,rule_based_internal,nizRAtaH,nisnAtaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion after 'i' and subsequent 'n' retroflexion are compulsory.
+nis + sPurati,rule_based_internal,nizzPurati,niH  sPurati,Samsaadhanii,needs_review,Y,Valid; visarga before a sibilant can optionally remain visarga by 'vA Sari' (8.3.36).
+nis + sPurati,rule_based_internal,nizzPurati,niHsPurati,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,"Valid; same as above, written together."
+nis + sPurati,rule_based_internal,nizzPurati,nissPurati,sanskrit_parser,no_sandhi_applied,N,"Incorrect; visarga must either remain visarga or assimilate to the following sibilant ('z'), not 's'."
+nis + tapatiH,rule_based_internal,nizwapatiH,niH  tapatiH,Samsaadhanii,needs_review,N,Incorrect; visarga before 't' in 'nis' must undergo retroflexion to 'z' by 'isusoH sAmarTyataH' (8.3.44) and 'zwunA zwuH'.
+nis + tapatiH,rule_based_internal,nizwapatiH,niHtapatiH,sanskrit_parser,needs_review,N,Incorrect; same as above.
+nis + tapatiH,rule_based_internal,nizwapatiH,nistapatiH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+pAra + kara,rule_based_external,pAraskara,pArakara,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) for the specific noun 'pAraskara' by nipAtana 'pAraskara-praBftIni' (6.1.157) is missing.
+pO + akaH,rule_based_internal,pAvakaH,pA  akaH,Samsaadhanii,needs_review,N,Incorrect; compulsory 'Av' substitution by 'eco'yavAyAvaH' (6.1.78).
+pO + akaH,rule_based_internal,pAvakaH,pA akaH,sanskrit_parser,needs_review,N,Incorrect; compulsory 'Av' substitution.
+pO + akaH,rule_based_internal,pAvakaH,pAakaH,sanskrit_parser,needs_review,N,Incorrect; compulsory 'Av' substitution.
+pO + akaH,rule_based_internal,pAvakaH,pOakaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pUrva + ahanaH,rule_based_external,pUrvAhaRaH,pUrvAhanaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'n' retroflexion to 'R' ('R') in 'ahan' is compulsory after 'pUrva' by 'ahno'dantAt...' (8.4.7).
+pUrva + ahanaH,rule_based_external,pUrvAhaRaH,pUrvaahanaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation and missing retroflexion.
+pUz + nA,rule_based_internal,pUzRA,pURnA,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+pUz + nA,rule_based_internal,pUzRA,pUqnA,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+pUz + nA,rule_based_internal,pUzRA,pUznA,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory retroflexion of 'n' to 'R' after 'z' ('z') by 'zwunA zwuH' (8.4.41).
+paca + anti,rule_based_internal,pacanti,pacAnti,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; savarRa-dIrGa is blocked by the compulsory pararUpa sandhi 'ato guRe' (6.1.97) for verbs.
+paca + anti,rule_based_internal,pacanti,pacaanti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+paca + e,rule_based_internal,pace,pacE,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; vfdDi is blocked by compulsory pararUpa 'ato guRe' (6.1.97).
+paca + e,rule_based_internal,pace,pacae,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+para + upakAraH,rule_based_external,paropakAraH,paraupakAraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory by 'AdguRaH' (6.1.87).
+pari + kartA,rule_based_internal,parizkartA,parikartA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) and its retroflexion to 'z' ('z') after 'pari' by 'pari nivi bhyah...' or related rules.
+pari + kftam,rule_based_internal,parizkftam,parikftam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory suw and retroflexion.
+pari + mAnam,rule_based_internal,parimARam,parimAnam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' is compulsory by 'upasargAdasamAse'pi RopadeSasya' (8.4.14).
+pari + namati,rule_based_internal,pariRamati,parinamati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pari + sevate,rule_based_internal,parizevate,parisevate,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory by 'upasargAt sunoti...' (8.3.65).
+pari + skanda,rule_based_internal,parizkanda,pariskanda,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory.
+pari + skantA,rule_based_internal,parizkantA,pariskantA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory.
+pari + staBnAti,rule_based_internal,parizwaBnAti,paristaBnAti,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' and 't' to 'w' is compulsory.
+pawatpawat + A,rule_based_internal,pawatpawA,pawatpawadA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; corrupt formation; compulsory 'wi' elision for onomatopoeic words is missing.
+pawatpawat + A,rule_based_internal,pawatpawA,pawatpawatA,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+pawatpawat + iti,rule_based_internal,pawatpaweti,pawatpawaditi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; compulsory 'wi' elision by 'nAmreqitasyAntyasya tu vA' (6.1.99) is missing.
+pawatpawat + iti,rule_based_internal,pawatpaweti,pawatpawatiti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+payAn + si,rule_based_internal,payAMsi,payAnsi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' must become anusvAra before 's' by 'naScApadAntasya jhali' (8.3.24).
+payAn + si,rule_based_internal,payAMsi,payAntsi,Samsaadhanii,needs_review,N,"Incorrect; 't' augment (dhut) is optional, but anusvAra is compulsory."
+payaH + karati,rule_based_external,payaskarati,payaH  karati,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' in 'payaskAra/payaskarati' by 'kaskAdizu ca' (8.3.48).
+payaH + karati,rule_based_external,payaskarati,payaH karati,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+payaH + karati,rule_based_external,payaskarati,payaHkarati,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+payaH + karati,rule_based_external,payaskarati,payaZkarati,Samsaadhanii,needs_review,N,Incorrect; upaDmAnIya is overridden by compulsory 's'.
+payaH + pASam,rule_based_external,payaspASam,payaH  pASam,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' by 'kaskAdizu ca' (8.3.48).
+payaH + pASam,rule_based_external,payaspASam,payaH pAzam,sanskrit_parser,needs_review,N,"Incorrect; same as above, plus corrupt spelling."
+payaH + pASam,rule_based_external,payaspASam,payaHpASam,"Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; visarga must become 's'.
+payaH + pASam,rule_based_external,payaspASam,payaHpAzam,sanskrit_parser,needs_review,N,Incorrect; visarga must become 's' and corrupt spelling.
+payaH + pASam,rule_based_external,payaspASam,payaVpASam,Samsaadhanii,needs_review,N,Incorrect; upaDmAnIya is overridden by compulsory 's'.
+payar + su,rule_based_internal,payaHsu,payarsu,"Samsaadhanii, sanskrit_parser",no_sandhi_applied,N,"Incorrect; 'r' (actually visarga from 's' in 'payas') before 's' must optionally remain visarga or assimilate, not remain 'r'."
+pez + tA,rule_based_internal,pezwA,pewtA,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling and unapplied retroflexion.
+pez + tA,rule_based_internal,pezwA,peztA,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 't' to 'w' ('w') is compulsory after 'z' ('z') by 'zwunA zwuH' (8.4.41).
+pftanA + sAham,rule_based_internal,pftanAzAham,pftanAsAham,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' ('z') is compulsory in this compound by specific nipAtana or Vedic rule.
+prAN + Sete,rule_based_internal,prANk Sete,prANKSete,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+prAN + Sete,rule_based_internal,prANk Sete,prANSete,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,Y,"Valid; the 'k' (kuk) augment is optional by 'NaRoH kuk wuk Sari' (8.3.28), making 'prAN Sete' correct."
+prAN + Sete,rule_based_internal,prANk Sete,prARzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+pra + IkzaRam,rule_based_internal,prekzaRam,praIkzaRam,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory.
+pra + UQaH,rule_based_internal,prOQaH,praUQaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + UQaH,rule_based_internal,prOQaH,proQaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; vfdDi ('O') is compulsory for 'pra' + 'Uha/UQa' by 'prAdUhoQoqyezyEzyezu' (6.1.89 vArttika), blocking regular guRa."
+pra + an,rule_based_internal,prAR,prAn,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'n' retroflexion is compulsory by 'pranirantaH Saramakzu...' or 'razAByAm...'.
+pra + an,rule_based_internal,prAR,praan,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + aniti,rule_based_internal,prARiti,prAniti,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'n' retroflexion is compulsory.
+pra + aniti,rule_based_internal,prARiti,praaniti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + ejate,rule_based_internal,prejate,prEjate,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; vfdDi is blocked by compulsory pararUpa sandhi by 'eNi pararUpam' (6.1.94).
+pra + ejate,rule_based_internal,prejate,praejate,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + ezaH,rule_based_internal,prEzaH,prESaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S'.
+pra + ezaH,rule_based_internal,prEzaH,praeSaH,sanskrit_parser,needs_review,N,Incorrect; literal concatenation and corrupt spelling.
+pra + ezaH,rule_based_internal,prEzaH,prezaH,Samsaadhanii,needs_review,N,Incorrect; pararUpa/guRa is blocked by compulsory vfdDi ('E') by 'prAdUhoQoqyezyEzyezu' (6.1.89 vArttika).
+pra + fcCati,rule_based_internal,prArcCati,pra fcCati,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + fcCati,rule_based_internal,prArcCati,prafcCati,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+pra + fcCati,rule_based_internal,prArcCati,prarcCati,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; guRa ('ar') is blocked by compulsory vfdDi ('Ar') for upasarga 'pra' followed by root 'fcCati' by 'upasargAd fti DAtO' (6.1.91).
+pra + hanvaH,rule_based_internal,prahaRvaH,prahanvaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' is compulsory by 'nergaqanada...' or general rules.
+pra + hanyate,rule_based_internal,prahaRyate,prahanyate,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + hinutaH,rule_based_internal,prahiRutaH,prahinutaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + iNKanam,rule_based_internal,preNKaRam,praiRKanam,sanskrit_parser,needs_review,N,Incorrect; guRa sandhi is missing.
+pra + iNKanam,rule_based_internal,preNKaRam,preNKanam,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; 'n' retroflexion to 'R' is compulsory.
+pra + iNKanam,rule_based_internal,preNKaRam,preRKanam,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'R' and missing retroflexion of the final 'n'.
+pra + kopanam,rule_based_internal,prakopaRam,prakopanam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + naH,rule_based_internal,praRaH,pranaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + nikzaRam,rule_based_internal,praRikzaRam,pranikzaRam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + nipacati,rule_based_internal,praRipacati,pranipacati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + nipatati,rule_based_internal,praRipatati,pranipatati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+pra + sTa,rule_based_internal,prazWa,prasTa,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; retroflexion of 's' to 'z' and 'th' to 'W' is compulsory.
+pra + sTa,rule_based_internal,prazWa,praswa,sanskrit_parser,needs_review,N,Incorrect; 's' must become 'z' before 'W' ('w').
+pra + utsAhaH,rule_based_internal,protsAhaH,prautsAhaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi is compulsory.
+pra + yApanam,rule_based_internal,prayApaRam,prayApanam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+prati + ekaH,rule_based_external,pratyekaH,pratiekaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory.
+prati + kIrRam,rule_based_internal,pratiskIrRam,pratikIrRam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; compulsory insertion of 's' (suw) for 'kF' after 'prati' by nipAtana.
+prati + kIrRam,rule_based_internal,pratiskIrRam,pratikIrfam,sanskrit_parser,needs_review,N,Incorrect; missing suw and corrupt spelling.
+prati + kaSaH,rule_based_internal,pratizkaSaH,pratikaSaH,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; compulsory 'z' (zuw/suw) insertion by nipAtana.
+prati + kaSaH,rule_based_internal,pratizkaSaH,pratikazaH,sanskrit_parser,needs_review,N,Incorrect; missing 'z' insertion and corrupt spelling.
+prati + snAtaH,rule_based_internal,pratizRAtaH,pratisnAtaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' and 'n' retroflexion to 'R' are compulsory.
+pratyaN + AtmA,rule_based_external,pratyaNNAtmA,pratyaNAtmA,LUT-based,no_sandhi_applied,N,Incorrect; doubling of 'N' (Nmuw) is compulsory after a short vowel before a vowel by 'Namo hrasvAdaci NamuRnityam' (8.3.32).
+pratyaN + AtmA,rule_based_external,pratyaNNAtmA,pratyaRAtmA,sanskrit_parser,needs_review,N,"Incorrect; same as above, plus corrupt spelling."
+pratyaN + AtmA,rule_based_external,pratyaNNAtmA,pratyaRRAtmA,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+pravapa + Ani,rule_based_internal,pravapARi,pravapAni,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'n' retroflexion is compulsory due to 'r' in 'pra' by 'razAByAm...' (8.4.1).
+pravapa + Ani,rule_based_internal,pravapARi,pravapaAni,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+prazWa + UhaH,rule_based_external,prazWOhaH,prazWaUhaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+prazWa + UhaH,rule_based_external,prazWOhaH,prazWohaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; regular guRa is blocked by vfdDi ('O') for this specific compound by nipAtana or vArttika.
+pum + kAmA,rule_based_internal,puMskAmA,puM kAmA,sanskrit_parser,needs_review,N,Incorrect; insertion of 's' is compulsory.
+pum + kAmA,rule_based_internal,puMskAmA,puMkAmA,"LUT-based, sanskrit_parser",needs_review,N,Incorrect; same as above.
+pum + kAmA,rule_based_internal,puMskAmA,puMskAmA,Samsaadhanii,needs_review,Y,Valid; standard correct form.
+pum + kAmA,rule_based_internal,puMskAmA,puNkAmA,"Sanskrit Heritage, sanskrit_parser",needs_review,N,Incorrect; insertion of 's' is compulsory.
+pum + kAmA,rule_based_internal,puMskAmA,pumkAmA,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+pum + kAmA,rule_based_internal,puMskAmA,pu~skAmA,Samsaadhanii,needs_review,Y,Valid; anunAsika is a valid alternative to anusvAra here.
+punar + ramate,rule_based_external,punA ramate,punaHramate,sanskrit_parser,needs_review,N,Incorrect; visarga/'r' must be dropped before 'r' by 'ro ri' (8.3.14) and the preceding vowel lengthened.
+punar + ramate,rule_based_external,punA ramate,punarramate,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+punar + ramate,rule_based_external,punA ramate,punarrramate,sanskrit_parser,needs_review,N,Incorrect; same as above.
+punar + ramate,rule_based_external,punA ramate,puno ramate,sanskrit_parser,needs_review,N,"Incorrect; same as above, 'u' substitution does not apply here."
+punar + ramate,rule_based_external,punA ramate,punoramate,sanskrit_parser,needs_review,N,Incorrect; same as above.
+puruzar.hasati,rule_based_external,puruzo hasati,puruzar.hasati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'r' must undergo 'u' substitution and subsequent guRa/pUrvarUpa by 'haSi ca' (6.1.114).
+rAme + na,rule_based_internal,rAmeRa,rAmena,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+rakzA + naH,rule_based_internal,rakzARaH,rakzAnaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+sAra + aNgaH,rule_based_external,sAraNgaH,sArANgaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; savarRa-dIrGa is blocked by compulsory pararUpa sandhi for 'sAraNga' (animal/bird) by 'SakanDvAdizu pararUpaM vAcyam'.
+sAra + aNgaH,rule_based_external,sAraNgaH,sAraaNgaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+sIma + antaH,rule_based_external,sImantaH,sImAntaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; savarRa-dIrGa is blocked by compulsory pararUpa for 'sImanta' (hair parting) by 'SakanDvAdizu pararUpaM vAcyam'.
+sIma + antaH,rule_based_external,sImantaH,sImaantaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+sTUla + otuH,rule_based_external,sTUlotuH,sTUlOtuH,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,Y,Valid; vfdDi is an optional alternative to pararUpa by 'otvozWayoH samAse vA' (6.1.94 vArttika).
+sTUla + otuH,rule_based_external,sTUlotuH,swUlOtuH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'w' instead of 'T'.
+sTUla + otuH,rule_based_external,sTUlotuH,swUlaotuH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,sa,Sanskrit Heritage,needs_review,N,Incorrect; incomplete form.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,sa  eza dASaraTI rAmaH,Samsaadhanii,needs_review,Y,"Valid; standard dropping of visarga for 'sa' by 'etattadoH sulopo...' (6.1.132), without the poetic 'vfdDi' for meter."
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,sa eSa dAzarawI rAmaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,saHeSa dAzarawI rAmaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,saHeza dASaraTI rAmaH,LUT-based,needs_review,N,Incorrect; visarga must be dropped before a vowel.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,saeSa dAzarawI rAmaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+saH + eza dASaraTI rAmaH,rule_based_external,sEza dASaraTI rAmaH,sayeza dASaraTI rAmaH,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling / invalid 'y' insertion.
+saKi + as,rule_based_internal,saKyuH,saKias,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+saKi + as,rule_based_internal,saKyuH,saKyas,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; 'as' must become 'us' after 'sakhi' in genitive/ablative singular by 'KyatyAt parasya' (6.1.112).
+sam + akarot,rule_based_internal,samaskarot,samakarot,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 's' (suw) augment.
+sam + karttA,rule_based_internal,saMskarttA,saM  karttA,Samsaadhanii,needs_review,N,Incorrect; compulsory 's' (suw) augment.
+sam + karttA,rule_based_internal,saMskarttA,saM karttA,sanskrit_parser,needs_review,N,Incorrect; compulsory 's' (suw) augment.
+sam + karttA,rule_based_internal,saMskarttA,saMkarttA,"LUT-based, sanskrit_parser",needs_review,N,Incorrect; compulsory 's' (suw) augment.
+sam + karttA,rule_based_internal,saMskarttA,saNkarttA,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,N,Incorrect; compulsory 's' (suw) augment.
+sam + karttA,rule_based_internal,saMskarttA,samkarttA,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory 's' (suw) augment.
+sam + rAw,rule_based_internal,samrAw,saM rAw,sanskrit_parser,needs_review,N,Incorrect; 'm' remains 'm' and does not become anusvAra before 'rAj' by 'mo rAji samaH kvau' (8.3.25).
+sam + rAw,rule_based_internal,samrAw,saMrAw,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; same as above.
+sam + skartA,rule_based_internal,saMsskarttA,saM  skartA,Samsaadhanii,needs_review,N,Incorrect; missing concatenation.
+sam + skartA,rule_based_internal,saMsskarttA,saM skartA,sanskrit_parser,needs_review,N,Incorrect; missing concatenation.
+sam + skartA,rule_based_internal,saMsskarttA,saMskartA,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; 'saMskartA' is the standard form (single 's' in normal writing).
+sam + skartA,rule_based_internal,saMsskarttA,samskartA,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'm' must become anusvAra.
+san + SamBuH,rule_based_external,saYcCamBuH,saY CamBuH,sanskrit_parser,needs_review,Y,Valid; 'saY SamBuH' or 'saY CamBuH' without the optional 'tuk' (c) augment is valid.
+san + SamBuH,rule_based_external,saYcCamBuH,saYCamBuH,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Valid; same as above, written together."
+san + SamBuH,rule_based_external,saYcCamBuH,saYSamBuH,"Samsaadhanii, LUT-based, sanskrit_parser",needs_review,Y,"Valid; the change of 'S' to 'ch' is optional by 'SaSCo'wi' (8.4.63), making 'saYSamBuH' valid."
+san + SamBuH,rule_based_external,saYcCamBuH,saYcSamBuH,Samsaadhanii,needs_review,N,Incorrect; 'tuk' (c) only appears if 'S' becomes 'ch'.
+san + SamBuH,rule_based_external,saYcCamBuH,san SamBuH,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'n' must change to 'Y' by 'stoH ScunA ScuH' (8.4.40).
+san + SamBuH,rule_based_external,saYcCamBuH,sanSamBuH,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+san + saH,rule_based_internal,santsaH,sansaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,"Valid; the 't' (tuk) augment by 'si tuk' (8.3.31) is optional, making 'sansaH' a correct form."
+sarpiH + karoti,rule_based_external,sarpizkaroti,sarpiH karoti,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga must become 'z' by 'isusoH sAmarTyataH' (8.3.44).
+sarpiH + karoti,rule_based_external,sarpizkaroti,sarpiHkaroti,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+sarpiH + karoti,rule_based_external,sarpizkaroti,sarpiiH karoti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+sarpiH + karoti,rule_based_external,sarpizkaroti,sarpiiZkaroti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling and upaDmAnIya is overridden by 'z'.
+sarpiH + karoti,rule_based_external,sarpizkaroti,sarpiizkaroti,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiH pAzam,sanskrit_parser,needs_review,N,Incorrect; visarga must become 'z' and corrupt spelling.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiHpASam,"Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; visarga must become 'z'.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiHpAzam,sanskrit_parser,needs_review,N,Incorrect; visarga must become 'z' and corrupt spelling.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiiH pASam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiiVpASam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+sarpiH + pASam,rule_based_external,sarpizpASam,sarpiizpASam,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+sarpiH + su,rule_based_internal,sarpiHzu,sarpiH  su,Samsaadhanii,no_sandhi_applied,Y,Valid; visarga optionally remains before a sibilant by 'vA Sari' (8.3.36).
+sarpiH + su,rule_based_internal,sarpiHzu,sarpiHsu,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Valid; same as above.
+sarpiH + su,rule_based_internal,sarpiHzu,sarpissu,"Samsaadhanii, sanskrit_parser",needs_review,N,"Incorrect; if assimilating, it must assimilate to 'z' (sarpizzu) due to the preceding 'i', not 's'."
+sarpis + taram,rule_based_external,sarpizwaram,sarpiH  taram,Samsaadhanii,needs_review,N,Incorrect; visarga must become 'z' before 't' (which then becomes 'w'/'w') by 'zwunA zwuH'.
+sarpis + taram,rule_based_external,sarpizwaram,sarpiHtaram,sanskrit_parser,needs_review,N,Incorrect; same as above.
+sarpis + taram,rule_based_external,sarpizwaram,sarpistaram,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; retroflexion to 'z' and 'w' is compulsory.
+sat + cit,rule_based_external,saccit,sadcit,sanskrit_parser,needs_review,N,Incorrect; 'd' must assimilate to 'c' by 'stoH ScunA ScuH' (8.4.40).
+sat + cit,rule_based_external,saccit,satcit,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+sevate + aham,rule_based_external,sevate'ham,sevateaham,sanskrit_parser,no_sandhi_applied,N,Incorrect; pUrvarUpa sandhi (eliding 'a') is compulsory by 'eNaH padAntAdati' (6.1.109).
+su + candraH,rule_based_external,suScandra:,sucandraH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; missing compulsory augment by nipAtana.
+su + sAma,rule_based_external,suzAma,susAma,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' ('z') is compulsory after 'u'.
+su + sUtiH,rule_based_internal,suzUtiH,susUtiH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion is compulsory.
+surA + pAnam,rule_based_external,surApARam,surApAnam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion is compulsory.
+sva + CandaH,rule_based_external,svacCandaH,svaCandaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'tuk' augment (resulting in 'c') is compulsory after a short vowel before 'ch' by 'che ca' (6.1.73).
+sva + IraH,rule_based_external,svEraH,svaIraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+sva + IraH,rule_based_external,svEraH,sveraH,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; guRa is blocked by compulsory vfdDi ('E') for 'sva' + 'Ir' by 'svAdIrehiRoH' (6.1.89 vArttika).
+svarga + kAminO,rule_based_external,svargakAmiRO,svargakAminO,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' is compulsory.
+syaH + te,rule_based_internal,sya te,syaHte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga must be dropped by 'etattadoH sulopo...' (6.1.132).
+syaH + te,rule_based_internal,sya te,syaste,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,N,Incorrect; same as above.
+tO + ekadA,rule_based_external,tAvekadA,tA  ekadA,Samsaadhanii,needs_review,N,"Incorrect; 'Av' substitution is compulsory, dropping of 'v' does not happen."
+tO + ekadA,rule_based_external,tAvekadA,tA ekadA,sanskrit_parser,needs_review,N,Incorrect; same as above.
+tO + ekadA,rule_based_external,tAvekadA,tAekadA,sanskrit_parser,needs_review,N,Incorrect; same as above.
+tO + ekadA,rule_based_external,tAvekadA,tOekadA,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+taRqula + odanam,rule_based_external,taRqulOdanam,taRqulaodanam,sanskrit_parser,no_sandhi_applied,N,Incorrect; vfdDi sandhi is compulsory.
+tamasaH + pAram,rule_based_external,tamasaspAram,tamasaH  pAram,Samsaadhanii,no_sandhi_applied,N,Incorrect; visarga must become 's' in 'tamasaspAram' by 'kaskAdizu ca' (8.3.48).
+tamasaH + pAram,rule_based_external,tamasaspAram,tamasaH pAram,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+tamasaH + pAram,rule_based_external,tamasaspAram,tamasaHpAram,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+tamasaH + pAram,rule_based_external,tamasaspAram,tamasaVpAram,Samsaadhanii,needs_review,N,Incorrect; upaDmAnIya is overridden by compulsory 's'.
+tasmE + etat,rule_based_external,tasmAyetat,tasmA,Sanskrit Heritage,needs_review,N,Incorrect; incomplete form.
+tasmE + etat,rule_based_external,tasmAyetat,tasmA  etat,Samsaadhanii,needs_review,N,Incorrect; compulsory 'Ay' substitution.
+tasmE + etat,rule_based_external,tasmAyetat,tasmA etat,sanskrit_parser,needs_review,N,Incorrect; compulsory 'Ay' substitution.
+tasmE + etat,rule_based_external,tasmAyetat,tasmAetat,"LUT-based, sanskrit_parser",needs_review,N,Incorrect; compulsory 'Ay' substitution.
+tasmE + etat,rule_based_external,tasmAyetat,tasmEetat,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+tasmin + tarO,rule_based_external,tasmiMstarO,tasmintarO,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'ru' substitution and 's' insertion are compulsory by 'naSCavyapraSAn' (8.3.7).
+tasmin + tarO,rule_based_external,tasmiMstarO,tasmi~starO,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; anunAsika form is valid.
+tasmin + tvA,rule_based_external,tasmi~s tvA,tasmiMstvA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; anusvAra form is standard.
+tasmin + tvA,rule_based_external,tasmi~s tvA,tasmintvA,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'ru' substitution and 's' insertion are compulsory by 'naSCavyapraSAn' (8.3.7).
+tat + SivaH,rule_based_external,tacSivaH,tacCivaH,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,Y,Valid; 't' becomes 'c' and 'S' becomes 'ch' by 'SaSCo'wi' (8.4.63).
+tat + SivaH,rule_based_external,tacSivaH,tacSivaH,Samsaadhanii,needs_review,Y,"Valid; optional not to change 'S' to 'ch', just 't' to 'c'."
+tat + SivaH,rule_based_external,tacSivaH,tadzivaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and unapplied assimilation.
+tat + SivaH,rule_based_external,tacSivaH,tatzivaH,sanskrit_parser,needs_review,N,Incorrect; same as above.
+tat + lInaH,rule_based_external,tallInaH,tadlInaH,sanskrit_parser,needs_review,N,Incorrect; 'd' must assimilate to 'l' by 'torli' (8.4.60).
+tat + lInaH,rule_based_external,tallInaH,tatlInaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+tat + wIkA,rule_based_external,tawwIkA,tadwIkA,sanskrit_parser,needs_review,N,Incorrect; 'd' must assimilate to 'w' by 'zwunA zwuH'.
+tat + wIkA,rule_based_external,tawwIkA,taqwIkA,sanskrit_parser,needs_review,N,"Incorrect; 'd' must assimilate to 'w', not 'q' ('q')."
+tat + wIkA,rule_based_external,tawwIkA,tatwIkA,sanskrit_parser,no_sandhi_applied,N,Incorrect; 't' must assimilate to 'w'.
+tava + xkAraH,rule_based_external,tavalkAraH,tava  xkAraH,Samsaadhanii,no_sandhi_applied,N,Incorrect; guRa sandhi ('al' substitution for 'lf') is compulsory by 'uraR raparaH' (1.1.51).
+tava + xkAraH,rule_based_external,tavalkAraH,tavaxkAraH,"Sanskrit Heritage, sanskrit_parser",no_sandhi_applied,N,Incorrect; same as above.
+tiraH + karoti,rule_based_external,tiraskaroti,tiraH karoti,"Samsaadhanii, sanskrit_parser",no_sandhi_applied,Y,Valid; 's' substitution is optional for 'tiras' by 'tiraso'nyatarasyAm' (8.3.42).
+tiraH + karoti,rule_based_external,tiraskaroti,tiraHkaroti,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Valid; same as above.
+tvaM + karozi,rule_based_external,tvaNkarozi,tvaM karoSi,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S' ('S') instead of 'z' ('z').
+tvaM + karozi,rule_based_external,tvaNkarozi,tvaMkaroSi,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S'.
+tvaM + karozi,rule_based_external,tvaNkarozi,tvaMkarozi,LUT-based,no_sandhi_applied,Y,Valid; anusvAra is correct.
+tvaM + karozi,rule_based_external,tvaNkarozi,tvaNkaroSi,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S'.
+tvaM + karozi,rule_based_external,tvaNkarozi,tvamkaroSi,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S' and unapplied parasavarRa/anusvAra.
+u + sitaH,rule_based_internal,uzitaH,usitaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion is compulsory.
+ud + qInaH,rule_based_internal,uqqInaH,udqInaH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'd' must assimilate to 'q' by 'zwunA zwuH' (8.4.41).
+ud + sTAnam,rule_based_internal,utTAnam,udsTAnam,LUT-based,no_sandhi_applied,N,Incorrect; 's' must be replaced by 'th' ('T') by 'udastaMBoH pUrvasya' (8.4.61).
+ud + sTAnam,rule_based_internal,utTAnam,udswAnam,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and missing substitution.
+ud + sTAnam,rule_based_internal,utTAnam,utsTAnam,"Samsaadhanii, Sanskrit Heritage",needs_review,N,Incorrect; 's' must be replaced.
+ud + sTAnam,rule_based_internal,utTAnam,utswAnam,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and missing substitution.
+upa + AcAryaH,rule_based_internal,upAcAryaH,upaAcAryaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRa-dIrGa is compulsory.
+upa + eDate,rule_based_internal,upEDate,upEqate,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and missing vfdDi ('E').
+upa + eDate,rule_based_internal,upEDate,upaeqate,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and literal concatenation.
+upa + eti,rule_based_internal,upEti,upaeti,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation. VfdDi is compulsory by 'etyeDatyUWsu' (6.1.89).
+upa + fcCati,rule_based_internal,upArcCati,upa fcCati,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+upa + fcCati,rule_based_internal,upArcCati,upafcCati,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+upa + fcCati,rule_based_internal,upArcCati,uparcCati,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; guRa is blocked by compulsory vfdDi by 'upasargAd fti DAtO'.
+upa + indraH,rule_based_internal,upendraH,upaindraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+upa + kAram,rule_based_internal,upaskAram,upakAram,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 's' (suw) augment.
+upa + kftam,rule_based_internal,upaskftam,upakftam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 's' (suw) augment.
+upa + ozati,rule_based_internal,upozati,upOSati,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'S' and incorrect vfdDi.
+upa + ozati,rule_based_internal,upozati,upOzati,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; vfdDi is blocked by compulsory pararUpa.
+upa + ozati,rule_based_internal,upozati,upaoSati,sanskrit_parser,needs_review,N,Incorrect; literal concatenation and corrupt spelling.
+upanAhI + O,rule_based_internal,upanAhyO,upanAhIO,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR sandhi is compulsory.
+upanAhI + O,rule_based_internal,upanAhyO,upanAhi  O,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with short 'i'.
+vAg + hariH,rule_based_external,vAgGariH,vAghariH,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Valid; optional conversion of 'h' to the corresponding voiced aspirate ('gh' / 'G') by 'jhayo ho'nyatarasyAm' (8.4.62).
+vAk + mayam,rule_based_external,vANmayam,vAgmayam,"Samsaadhanii, sanskrit_parser",needs_review,N,Incorrect; 'k' must optionally/compulsorily become 'N' ('N') before a nasal.
+vAk + mayam,rule_based_external,vANmayam,vAkmayam,sanskrit_parser,no_sandhi_applied,N,Incorrect; same as above.
+vAk + nayati,rule_based_external,vANnayati,vANnayati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; standard form. 'k' becomes 'N' before 'n'.
+vAk + nayati,rule_based_external,vANnayati,vAgnayati,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; conversion to nasal is optional (by 'yaro'nunAsike'nunAsiko vA' 8.4.45) when not a suffix. So 'vAgnayati' is valid.
+vAk + nayati,rule_based_external,vANnayati,vAknayati,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'k' must at least become voiced 'g' before 'n'.
+vAyu + O,rule_based_internal,vAyU,vAyuO,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+vAyu + O,rule_based_internal,vAyU,vAyvO,"Samsaadhanii, Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; savarRa-dIrGa/pUrvasavarRa is compulsory for noun declension dual.
+vAyu + su,rule_based_internal,vAyuzu,vAyusu,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion is compulsory.
+vaDU + AjYA,rule_based_external,vaDvAjYA,vaDu  AjYA,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling with short 'u'.
+vaDU + AjYA,rule_based_external,vaDvAjYA,vaqUAjYA,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and literal concatenation.
+vaDU + AjYA,rule_based_external,vaDvAjYA,vaqvAjYA,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'q'.
+vanam + gacCati,rule_based_external,vanaM gacCati,vanaNgacCati,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Valid; parasavarRa is optional at the end of a word by 'vA padAntasya' (8.4.59).
+vanam + gacCati,rule_based_external,vanaM gacCati,vanamgacCati,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'm' must change to anusvAra before a consonant.
+vfD + DiH,rule_based_internal,vfdDiH,vfDDiH,"Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; first 'dh' must become 'd' by 'JalAM jaS JaSi' (8.4.53).
+vfD + DiH,rule_based_internal,vfdDiH,vfDqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfD + DiH,rule_based_internal,vfdDiH,vfQqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfD + DiH,rule_based_internal,vfdDiH,vfdqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfD + DiH,rule_based_internal,vfdDiH,vfqqiH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfkza + O,rule_based_internal,vfkzO,vfkzaO,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+vfkza + am,rule_based_internal,vfkzam,vfkzAm,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; 'ami pUrvaH' (6.1.107) applies for accusative singular, yielding 'vfkzam'."
+vfkza + am,rule_based_internal,vfkzam,vfkzaam,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+vfkza + an,rule_based_internal,vfkzAn,vfkzaan,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+vfkza + as,rule_based_internal,vfkzAH,vfkzAs,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; 'vfkzAs' is the correct intermediate padAnta form before visarga substitution.
+vfkza + as,rule_based_internal,vfkzAH,vfkzaas,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.
+vfkzaH + Sete,rule_based_external,vfkzaSSete,vfkzaH  Sete,Samsaadhanii,no_sandhi_applied,Y,Valid; visarga optionally remains before a sibilant by 'vA Sari' (8.3.36).
+vfkzaH + Sete,rule_based_external,vfkzaSSete,vfkzaHSete,"Sanskrit Heritage, LUT-based",no_sandhi_applied,Y,Valid; same as above.
+vfkzaH + Sete,rule_based_external,vfkzaSSete,vfkzaHzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling with 'z'.
+vfkzaH + Sete,rule_based_external,vfkzaSSete,vfkzazzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfkzaH + tarati,rule_based_external,vfkzastarati,vfkzaHtarati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga must become 's' before 't' by 'visarjanIyasya saH' (8.3.34).
+vfkzar + tarati,rule_based_external,vfkzastarati,vfkzaHtarati,sanskrit_parser,needs_review,N,Incorrect; same as above.
+vfkzar + tarati,rule_based_external,vfkzastarati,vfkzartarati,"Samsaadhanii, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'r' must become visarga and then 's'.
+vfkzas + Sete,rule_based_external,vfkzaSSete,vfkzaHSete,"Sanskrit Heritage, LUT-based",needs_review,Y,Valid; visarga is optionally retained by 'vA Sari'.
+vfkzas + Sete,rule_based_external,vfkzaSSete,vfkzaHzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfkzas + Sete,rule_based_external,vfkzaSSete,vfkzazzete,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+vfkzas + wIkate,rule_based_external,vfkzazwIkate,vfkzaHwIkate,sanskrit_parser,needs_review,N,Incorrect; visarga must become 'z' before 'w' by 'visarjanIyasya saH' and 'zwunA zwuH'.
+vfkzas + zaRqe,rule_based_external,vfkzazzaRqe,vfkzaHzaRqe,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Valid; visarga optionally remains before a sibilant by 'vA Sari' (8.3.36).
+vftra + hanaH,rule_based_internal,vftrahaRaH,vftrahanaH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' retroflexion to 'R' is compulsory.
+vi + Ceda,rule_based_internal,vicCeda,viCeda,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'tuk' augment (resulting in 'c') is compulsory after a short vowel before 'ch'.
+vi + karaH,rule_based_internal,vizkaraH,vikaraH,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; compulsory 'z' insertion.
+vi + sTalam,rule_based_internal,vizWalam,visTalam,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' and 'th' to 'W' ('W') is compulsory.
+vi + sTalam,rule_based_internal,vizWalam,viswalam,sanskrit_parser,needs_review,N,Incorrect; 's' must become 'z'.
+vi + saditi,rule_based_internal,vizaditi,visaditi,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory.
+vi + skamBitA,rule_based_internal,vizkamBitA,viskamBitA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory.
+vi + skantA,rule_based_internal,vizkantA,viskantA,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' is compulsory.
+vi + stAra,rule_based_internal,vizwAra,vistAra,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' retroflexion and 't' retroflexion is compulsory.
+vi + svanati,rule_based_internal,vizvaRati,visvanati,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 's' and 'n' retroflexion is compulsory.
+viSva + UhaH,rule_based_external,viSvOhaH,viSvohaH,"Sanskrit Heritage, LUT-based",needs_review,N,Incorrect; regular guRa is blocked by compulsory vfdDi ('O') for this specific compound by nipAtana/vArttika.
+viSva + UhaH,rule_based_external,viSvOhaH,vizvaUhaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and literal concatenation.
+viSva + UhaH,rule_based_external,viSvOhaH,vizvohaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and incorrect guRa.
+vidvAn + liKati,rule_based_external,vidvA~lliKati,vidvAla~liKati,Sanskrit Heritage,needs_review,N,Incorrect; corrupt spelling.
+vidvAn + liKati,rule_based_external,vidvA~lliKati,vidvAl~liKati,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; this is an alternative representation of the nasalized 'l' sandhi by 'torli'.
+vidvAn + liKati,rule_based_external,vidvA~lliKati,vidvAnliKati,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'n' must assimilate to a nasalized 'l' by 'torli'.
+viz + nuH,rule_based_internal,vizRuH,viRnuH,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+viz + nuH,rule_based_internal,vizRuH,viqnuH,Samsaadhanii,needs_review,N,Incorrect; corrupt spelling.
+viz + nuH,rule_based_internal,vizRuH,viznuH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' must undergo retroflexion to 'R' ('R') after 'z' ('z').
+vizRu + udayaH,rule_based_external,vizRUdayaH,viSfuudayaH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling and literal concatenation.
+x + AkftiH,rule_based_external,lAkftiH,x AkftiH,Samsaadhanii,no_sandhi_applied,N,Incorrect; literal concatenation.
+x + AkftiH,rule_based_external,lAkftiH,xAkftiH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; literal concatenation.
+yaj + naH,rule_based_internal,yajYaH,yaYYaH,Samsaadhanii,needs_review,N,"Incorrect; 'j' remains 'j', it is the 'n' that becomes 'Y' ('Y') by 'stoH ScunA ScuH' (8.4.40)."
+yaj + naH,rule_based_internal,yajYaH,yaYnaH,sanskrit_parser,needs_review,N,"Incorrect; 'j' cannot change to 'Y', and 'n' must change."
+yaj + naH,rule_based_internal,yajYaH,yajnaH,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'n' must undergo Scutva to become 'Y' ('Y') by 'stoH ScunA ScuH'.
+yuDi + sTiraH,rule_based_external,yuDizWiraH,yuDisTiraH,"Samsaadhanii, Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 's' retroflexion to 'z' and 'th' to 'W' is compulsory by 'aluguttarapade' and 'zwunA zwuH'.
+yuDi + sTiraH,rule_based_external,yuDizWiraH,yuqiswiraH,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+yuyuD + sate,rule_based_external,yuyutsate,yuyuDsate,"Sanskrit Heritage, LUT-based",no_sandhi_applied,N,Incorrect; 'dh' ('D') must become 't' by 'khari ca' (8.4.55).
+yuyuD + sate,rule_based_external,yuyutsate,yuyuqsate,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+yuyuD + sate,rule_based_external,yuyutsate,yuyuwsate,sanskrit_parser,needs_review,N,"Incorrect; 'dh' must become 't', not 'w' ('w')."
+zaw + nAm,rule_based_external,zaRRAm,zaRnAm,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; initial 'n' must also become 'R'.
+zaw + nAm,rule_based_external,zaRRAm,zaqnAm,sanskrit_parser,needs_review,N,Incorrect; corrupt spelling.
+zaw + nAm,rule_based_external,zaRRAm,zawRAm,sanskrit_parser,needs_review,N,Incorrect; 'w' ('w') must become 'R' ('R') by 'yaro'nunAsike'nunAsiko vA' (which is compulsory for 'nam/navati/nagarI' by vArttika).
+zaw + nAm,rule_based_external,zaRRAm,zawnAm,sanskrit_parser,no_sandhi_applied,N,Incorrect; literal concatenation.

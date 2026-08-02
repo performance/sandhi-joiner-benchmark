@@ -1,0 +1,171 @@
+word_pair,gold,candidate,engines,auto_classification,attested,notes
+BoH + rAjan,Bo rAjan,BoHrAjan,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga sandhi is compulsory before voiced consonants."
+BoH + rAjan,Bo rAjan,Bor rAjan,sanskrit_parser,needs_review,N,Incorrect; the first 'r' must drop before another 'r' by 'ro ri' (8.3.14)
+BoH + rAjan,Bo rAjan,BorAjan,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,"Valid; correct sandhi applied, written together without a space"
+BoH + rAjan,Bo rAjan,BorrAjan,sanskrit_parser,needs_review,N,Incorrect; double 'r' is grammatically invalid
+BoH + rAjan,Bo rAjan,BosrAjan,Samsaadhanii,needs_review,N,Incorrect; final 's' of bhos must undergo sandhi before 'r'
+SArNgin + jaya,SArNgiYjaya,SArNginjaya,sanskrit_parser,no_sandhi_applied,N,Incorrect; dental 'n' must undergo compulsory palatalization (Scutva) to 'Y' ('Y') by 'stoH ScunA ScuH' (8.4.40).
+SivA + CAyA,SivAcCAyA,SivA CAyA,sanskrit_parser,no_sandhi_applied,Y,Valid; 'tuk' augment is optional after a long vowel at a padAnta by 'padAntAd vA' (6.1.76)
+SivA + CAyA,SivAcCAyA,SivA cCAyA,sanskrit_parser,needs_review,Y - orthographic,"Valid; correct 'tuk' augment applied, with an orthographic space before cch"
+SivA + CAyA,SivAcCAyA,SivACAyA,"Samsaadhanii, LUT-based, sanskrit_parser",no_sandhi_applied,Y,"Valid; 'tuk' augment is optional after a long vowel at a padAnta by 'padAntAd vA' (6.1.76), written together"
+Siva + CAyA,SivacCAyA,Siva cCAyA,sanskrit_parser,needs_review,Y - orthographic,"Valid; compulsory 'tuk' augment applied, with an orthographic space before cch"
+Siva + CAyA,SivacCAyA,SivaCAyA,sanskrit_parser,no_sandhi_applied,N,Incorrect; compulsory 'tuk' augment after a short vowel is missing ('che ca' 6.1.73).
+Siva + Om,SivOm,SivaOm,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, guRa sandhi 'a' + 'o' -> 'o' is compulsory by 'Ad guRaH' (6.1.87) or 'omANoSca' (6.1.95)."
+agni + Iyate,agnIyate,agniIyate,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+aham + gacCAmi,ahaM gacCAmi,ahaM  gacCAmi,Samsaadhanii,needs_review,Y - orthographic,Valid; orthographic double space variant
+aham + gacCAmi,ahaM gacCAmi,ahaMgacCAmi,"LUT-based, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+aham + gacCAmi,ahaM gacCAmi,ahaNgacCAmi,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Valid; optional parasavarRa conversion of padAnta anusvAra to class nasal 'N' ('N') by 'vA padAntasya' (8.4.59)
+aham + gacCAmi,ahaM gacCAmi,ahamgacCAmi,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, padAnta 'm' must undergo compulsory anusvAra sandhi before a consonant by 'mo'nusvAraH' (8.3.23)."
+akza + UhinI,akzOhiRI,akzaUhinI,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, special vfdDi is compulsory by 'akzAduhiRyAmupasaNKyAnam'."
+akza + UhinI,akzOhiRI,akzohinI,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; special vfdDi and 'R' retroflexion are both compulsory for this compound
+ap + ja,abja,apja,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, voiceless 'p' must undergo compulsory voicing (jaStva) to 'b' before voiced 'j' by 'JalAM jaSo'nte' (8.2.39)."
+bAlAn + ca,bAlAMSca,bAlAYca,"Panini Engine, sanskrit_parser",needs_review,N,Incorrect; simple Scutva is blocked by the compulsory 'ru' substitution of 'naSCavyaprASAn' (8.3.7)
+bAlAn + ca,bAlAMSca,bAlAnca,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, final 'n' before 'c' must undergo compulsory 'ru' substitution by 'naSCavyaprASAn' (8.3.7) and subsequent sibilant/visarga conversion."
+bAlAn + ca,bAlAMSca,bAlA~Sca,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; optional nasalization of preceding vowel (anunAsika '~') by 'atranunAsikaH pUrvasya tu vA' (8.3.2)
+daDi + IS,daDIS,daDiIS,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+devAH + gacCanti,devA gacCanti,devAHgacCanti,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, dropping of visarga is compulsory before voiced consonants after 'A' by 'BoBagoaGoboorpUrvatya yo'Si' (8.3.17) and 'lopaH SAkalyasya' (8.3.19)."
+devAH + gacCanti,devA gacCanti,devAgacCanti,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,"Valid; correct dropping of visarga, written together without a space"
+ezaH + pAti,eza pAti,ezaH pAti,sanskrit_parser,no_sandhi_applied,N,Incorrect; visarga dropping is compulsory for 'ezaH' before any consonant by 'etattadoH sulopo'koranaYsamAse hali' (6.1.132).
+ezaH + pAti,eza pAti,ezaHpAti,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga dropping is compulsory for 'ezaH' before any consonant by 'etattadoH sulopo'koranaYsamAse hali' (6.1.132).
+ezaH + pAti,eza pAti,ezapAti,sanskrit_parser,needs_review,Y - orthographic,Valid; compulsory visarga dropping before a consonant written together without a space
+gaNgA + udakam,gaNgodakam,gaNgAudakam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, guRa sandhi 'A' + 'u' -> 'o' is compulsory by 'Ad guRaH' (6.1.87)."
+go + iva,gaviva,ga,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form
+go + iva,gaviva,ga iva,sanskrit_parser,needs_review,Y,Valid; optional dropping of 'v' before aS vowel by 'lopaH SAkawAyanasya' (8.3.19); further sandhi is barred
+go + iva,gaviva,gaHiva,sanskrit_parser,needs_review,N,Incorrect; invalid addition of visarga
+go + iva,gaviva,gaiva,sanskrit_parser,needs_review,N,Incorrect; invalid vowel merger
+go + iva,gaviva,gaveva,Samsaadhanii,needs_review,N,Incorrect; invalid vowel sandhi
+go + iva,gaviva,goiva,LUT-based,no_sandhi_applied,N,"Incorrect; literal concatenation, sandhi is compulsory at word boundaries unless a pragfhya rule applies."
+guru + upadeSaH,gurUpadeSaH,guruupadeSaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+hare + api,hare'pi,hareapi,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, pUrvarUpa sandhi is compulsory by 'eNaH padAntAdati' (6.1.109)."
+hare + api,hare'pi,harepi,sanskrit_parser,needs_review,Y - orthographic,Valid; correct pUrvarUpa sandhi form written without the modern avagraha symbol
+hare + e,haraye,hara,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form
+hare + e,haraye,hara  e,Samsaadhanii,needs_review,Y - orthographic,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) with a double space
+hare + e,haraye,harae,LUT-based,needs_review,Y,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) written together
+hare + e,haraye,haree,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, 'ay' substitution for 'e' is compulsory by 'eco'yavAyAvaH' (6.1.78)."
+hariH + ramate,harIramate,harI  ramate,Samsaadhanii,needs_review,Y - orthographic,Valid; correct dropping of 'r' and vowel lengthening with a double space
+hariH + ramate,harIramate,harI ramate,sanskrit_parser,needs_review,Y - orthographic,Valid; correct sandhi with a single space
+hariH + ramate,harIramate,hariHramate,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, dropping of first 'r' and lengthening of preceding vowel is compulsory by 'ro ri' (8.3.14) and 'dhralope pUrvasya dIrGo'RaH' (6.3.111)."
+hariH + ramate,harIramate,harir ramate,sanskrit_parser,needs_review,N,Incorrect; the first 'r' must drop before another 'r' by 'ro ri' (8.3.14)
+hariH + ramate,harIramate,harirramate,sanskrit_parser,needs_review,N,Incorrect; the first 'r' must drop by 'ro ri'
+hasan + AyAti,hasannAyAti,hasanAyAti,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, doubling of final 'n' is compulsory when preceded by a short vowel and followed by a vowel by 'Namo hrasvAdaci NamuRnityam' (8.3.32)."
+jagat + nATaH,jagannATaH,jagadnATaH,"Samsaadhanii, sanskrit_parser",needs_review,Y,"Valid; nasalization at a padAnta is optional by 'yaro'nunAsike'nunAsiko vA' (8.4.45), leaving the jaStva 'd' correct"
+jagat + nATaH,jagannATaH,jagatnATaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, dental 't' must undergo compulsory voicing (jaStva) to 'd' before voiced consonants."
+kavI + etO,kavI etO,kavIetO,sanskrit_parser,no_sandhi_applied,Y - orthographic,Valid; pragfhya form written together without a space
+kavI + etO,kavI etO,kavi  etO,Samsaadhanii,needs_review,N,Incorrect; pragfhya vowel cannot be shortened
+kavI + etO,kavI etO,kavyetO,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; pragfhya vowel is barred from undergoing yan sandhi by 'plutapragfhyA aci nityam' (6.1.125)
+maDu + ariH,maDvariH,maDuariH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, yaR sandhi is compulsory by 'iko yaRaci' (6.1.77)."
+mahA + AtmA,mahAtmA,mahAAtmA,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+mahA + fziH,maharziH,mahAfziH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, guRa sandhi is compulsory by 'Ad guRaH' (6.1.87) unless an optional prakftiBAva rule is explicitly invoked."
+mahA + fziH,maharziH,maha  fziH,Samsaadhanii,needs_review,Y - orthographic,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) with a double space
+mahA + fziH,maharziH,maha fziH,sanskrit_parser,needs_review,Y - orthographic,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) with a single space
+mahA + fziH,maharziH,mahafziH,sanskrit_parser,needs_review,Y,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) written together
+mahA + oSaDiH,mahOSaDiH,mahAoSaDiH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, vfdDi sandhi is compulsory by 'vfdDir eci' (6.1.88)."
+muni + indraH,munIndraH,muniindraH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+nE + akaH,nAyakaH,nA,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form
+nE + akaH,nAyakaH,nA  akaH,Samsaadhanii,needs_review,Y - orthographic,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) with a double space
+nE + akaH,nAyakaH,nA akaH,sanskrit_parser,needs_review,Y - orthographic,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) with a single space
+nE + akaH,nAyakaH,nAakaH,"LUT-based, sanskrit_parser",needs_review,Y,Valid; optional dropping of 'y' by 'lopaH SAkawAyanasya' (8.3.19) written together
+nE + akaH,nAyakaH,nEakaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, 'Ay' substitution for 'ai' is compulsory by 'eco'yavAyAvaH' (6.1.78)."
+nadI + iva,nadIva,nadIiva,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+pO + akaH,pAvakaH,pA  akaH,Samsaadhanii,needs_review,Y - orthographic,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) with a double space
+pO + akaH,pAvakaH,pA akaH,sanskrit_parser,needs_review,Y - orthographic,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) with a single space
+pO + akaH,pAvakaH,pAakaH,sanskrit_parser,needs_review,Y,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) written together
+pO + akaH,pAvakaH,pOakaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, 'Av' substitution for 'o' is compulsory by 'eco'yavAyAvaH' (6.1.78)."
+pitf + arTam,pitrarTam,pitfarTam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, yaR sandhi 'f' -> 'r' is compulsory by 'iko yaRaci' (6.1.77)."
+pitf + fRam,pitFRam,pitf  fRam,Samsaadhanii,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+pitf + fRam,pitFRam,pitf fRam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+pitf + fRam,pitFRam,pitfRam,Samsaadhanii,needs_review,Y,Valid; optional shortening of savarRa dIrGa for vocalic 'f' by the vArttika 'fti f vA'
+pitf + fRam,pitFRam,pitffRam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+pra + UQa,prOQa,praUQa,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, special vfdDi is compulsory by 'prAdUhoQoQyezEzyezu'."
+pra + UQa,prOQa,proQa,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; special vfdDi is compulsory by 'prAdUhoQoQyezEzyezu', so guRa is barred"
+pra + eDate,prEDate,praeDate,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, special vfdDi is compulsory by 'etyeDatyUWsu' (6.1.89)."
+pra + eraya,preraya,prEraya,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; pararUpa is compulsory by 'eNi pararUpam' (6.1.94), so vfdDi is barred"
+pra + eraya,preraya,praeraya,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, pararUpa sandhi is compulsory by 'eNi pararUpam' (6.1.94)."
+pra + fcCati,prArcCati,pra fcCati,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, special vfdDi is compulsory by 'upasargAd fti DAtO' (6.1.91)."
+pra + fcCati,prArcCati,prafcCati,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, special vfdDi is compulsory by 'upasargAd fti DAtO' (6.1.91)."
+pra + fcCati,prArcCati,prarcCati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,"Incorrect; vfdDi is compulsory by 'upasargAd fti DAtO' (6.1.91), so guRa is barred"
+praBo + atra,praBo'tra,praBaHatra,sanskrit_parser,needs_review,N,"Incorrect; vocative of prabhu is prabho, which has no visarga"
+praBo + atra,praBo'tra,praBoatra,LUT-based,no_sandhi_applied,N,"Incorrect; literal concatenation, pUrvarUpa sandhi is compulsory by 'eNaH padAntAdati' (6.1.109)."
+praBo + atra,praBo'tra,praBotra,sanskrit_parser,needs_review,Y - orthographic,Valid; correct pUrvarUpa sandhi form written without the modern avagraha symbol
+prati + aham,pratyaham,pratiaham,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, yaR sandhi is compulsory by 'iko yaRaci' (6.1.77)."
+pratyaN + AtmA,pratyaNNAtmA,pratyaNAtmA,"Panini Engine, LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, doubling of final 'N' ('N') is compulsory when preceded by a short vowel and followed by a vowel by 'Namo hrasvAdaci NamuRnityam' (8.3.32)."
+rAma + aBAti,rAmABAti,rAmaaBAti,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, savarRa-dIrGa is compulsory by 'akaH savarRe dIrGaH' (6.1.101)."
+rAma + iSaH,rAmeSaH,rAmaiSaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, guRa sandhi 'a' + 'i' -> 'e' is compulsory by 'Ad guRaH' (6.1.87)."
+rAmaH + SatrUn,rAmaH SatrUn/rAmaSSatrUn,rAmaH  SatrUn,Samsaadhanii,no_sandhi_applied,Y - orthographic,Valid; spacing variant of correct option where visarga is retained before Sar by 'vA Sari' (8.3.36)
+rAmaH + SatrUn,rAmaH SatrUn/rAmaSSatrUn,rAmaHSatrUn,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,"Valid; optional form where visarga is retained before Sar, written together"
+rAmaH + ca,rAmaSca,rAmaHca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before 'c' must undergo compulsory sibilant and palatalization sandhi ('visarjanIyasya saH' 8.3.34 and 'stoH ScunA ScuH' 8.4.40)."
+rAmaH + gacCati,rAmo gacCati,rAmaHgacCati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before a voiced consonant must undergo compulsory 'u' and 'o' conversion by 'ato roraplutyAdaplute' (6.1.113) or 'haSi ca' (6.1.114)."
+rAmaH + gacCati,rAmo gacCati,rAmogacCati,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+rAmaH + karoti,rAmaH karoti,rAmaH  karoti,Samsaadhanii,no_sandhi_applied,Y - orthographic,Valid; spacing variant of correct sandhi where visarga is retained before 'k' by 'kupvoH ⟨ka⟩⟨pa⟩ vA' (8.3.37)
+rAmaH + karoti,rAmaH karoti,rAmaHkaroti,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y - orthographic,"Valid; correct visarga retention before 'k', written together"
+rAmaH + karoti,rAmaH karoti,rAmaZkaroti,Samsaadhanii,needs_review,Y,Valid; optional jihvAmUlIya substitution ('Z') before 'k' by 'kupvoH ⟨ka⟩⟨pa⟩ vA' (8.3.37)
+rAmaH + pibati,rAmaH pibati,rAmaH  pibati,Samsaadhanii,no_sandhi_applied,Y - orthographic,Valid; spacing variant of correct sandhi where visarga is retained before 'p' by 'kupvoH ⟨ka⟩⟨pa⟩ vA' (8.3.37)
+rAmaH + pibati,rAmaH pibati,rAmaHpibati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y - orthographic,"Valid; correct visarga retention before 'p', written together"
+rAmaH + pibati,rAmaH pibati,rAmaVpibati,Samsaadhanii,needs_review,Y,Valid; optional upaDmAnIya substitution ('V') before 'p' by 'kupvoH ⟨ka⟩⟨pa⟩ vA' (8.3.37)
+rAmaH + tu,rAmastu,rAmaHtu,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before 't' must undergo compulsory sibilant conversion by 'visarjanIyasya saH' (8.3.34)."
+rAmaH + vadati,rAmo vadati,rAmaHvadati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before a voiced consonant must undergo compulsory 'u' and 'o' conversion by 'ato roraplutyAdaplute' (6.1.113) or 'haSi ca' (6.1.114)."
+rAmaH + vadati,rAmo vadati,rAmovadati,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+rAmaH + wIkA,rAmazwIkA,rAmaHwIkA,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before retroflex 'w' ('w') must undergo compulsory sibilant and retroflexion sandhi ('visarjanIyasya saH' 8.3.34 and 'zwunA zwuH' 8.4.41)."
+rAmaH + yAti,rAmo yAti,rAmaHyAti,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before a voiced consonant must undergo compulsory 'u' and 'o' conversion by 'ato roraplutyAdaplute' (6.1.113) or 'haSi ca' (6.1.114)."
+rAmaH + yAti,rAmo yAti,rAmoyAti,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+rAmam + vande,rAmaM vande,rAmaM  vande,Samsaadhanii,needs_review,Y - orthographic,Valid; orthographic spacing variant (double space)
+rAmam + vande,rAmaM vande,rAmaMvande,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+rAmam + vande,rAmaM vande,rAmamvande,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, padAnta 'm' must undergo compulsory anusvAra sandhi before a consonant by 'mo'nusvAraH' (8.3.23)."
+rAmam + vande,rAmaM vande,rAmav~vande,sanskrit_parser,needs_review,Y,Valid; optional parasavarRa conversion to nasalized 'v' ('v~') by 'vA padAntasya' (8.4.59)
+rAmam + vande,rAmaM vande,rAma~vande,Samsaadhanii,needs_review,N,"Incorrect; the anusvAra must assimilate to the nasalized semivowel 'v~', not a bare anunAsika"
+sA + eSA,sESA,sAeSA,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, vfdDi sandhi is compulsory by 'vfdDir eci' (6.1.88)."
+sADU + imO,sADU imO,sADUimO,sanskrit_parser,no_sandhi_applied,Y - orthographic,Valid; pragfhya form written together without a space
+sADU + imO,sADU imO,sADu  imO,Samsaadhanii,needs_review,N,Incorrect; pragfhya vowel cannot be shortened
+sADU + imO,sADU imO,sADvimO,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,N,Incorrect; pragfhya vowel is barred from undergoing yan sandhi
+saH + atra,so'tra,saHatra,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga before short 'a' must undergo compulsory 'u' and 'o' conversion by 'ato roraplutyAdaplute' (6.1.113) and subsequent pUrvarUpa by 'eNaH padAntAdati' (6.1.109)."
+saH + atra,so'tra,sotra,sanskrit_parser,needs_review,Y - orthographic,Valid; correct pUrvarUpa sandhi form written without the modern avagraha symbol
+saH + gacCati,sa gacCati,saHgacCati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga of 'saH' before a consonant must be dropped by 'etattadoH sulopo'koranaYsamAse hali' (6.1.132)."
+saH + gacCati,sa gacCati,sagacCati,"Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+saH + gacCati,sa gacCati,so gacCati,sanskrit_parser,needs_review,N,Incorrect; visarga dropping is compulsory before a consonant
+saH + gacCati,sa gacCati,sogacCati,sanskrit_parser,needs_review,N,Incorrect; visarga dropping is compulsory before a consonant
+saH + gajaH,sa gajaH,saHgajaH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, visarga of 'saH' before a consonant must be dropped by 'etattadoH sulopo'koranaYsamAse hali' (6.1.132)."
+saH + gajaH,sa gajaH,sagajaH,"Sanskrit Heritage, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+saH + gajaH,sa gajaH,so gajaH,sanskrit_parser,needs_review,N,Incorrect; visarga dropping is compulsory before a consonant
+saH + gajaH,sa gajaH,sogajaH,sanskrit_parser,needs_review,N,Incorrect; visarga dropping is compulsory before a consonant
+suDI + upAsyaH,suDyupAsyaH,suDIupAsyaH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, yaR sandhi is compulsory by 'iko yaRaci' (6.1.77)."
+suDI + upAsyaH,suDyupAsyaH,suDi  upAsyaH,Samsaadhanii,needs_review,N,Incorrect; shortening is not permitted on non-pragfhya long vowels
+tAn + tatra,tAMstatra,tAntatra,"Panini Engine, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, final 'n' before 't' must undergo compulsory 'ru' substitution by 'naSCavyaprASAn' (8.3.7) and subsequent sibilant/visarga conversion."
+tAn + tatra,tAMstatra,tA~statra,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; optional nasalization of preceding vowel (anunAsika '~') by 'atranunAsikaH pUrvasya tu vA' (8.3.2)
+tad + puruzaH,tatpuruzaH,tadpuruzaH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, voiced 'd' must undergo compulsory devoicing (cartva) to 't' before voiceless 'p' by 'khari ca' (8.4.55)."
+tad + wIkA,tawwIkA,tadwIkA,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, dental 'd' must undergo compulsory retroflexion (zwutva) to 'q' ('q') before 'w' ('w') by 'zwunA zwuH' (8.4.41)."
+tad + wIkA,tawwIkA,taqwIkA,sanskrit_parser,needs_review,N,Incorrect; 'q' ('q') must undergo compulsory voiceless conversion before voiceless 'w' ('w') by 'khari ca' (8.4.55)
+tad + wIkA,tawwIkA,tatwIkA,sanskrit_parser,needs_review,N,Incorrect; dental must undergo compulsory retroflexion to 'w' ('w') before 'w' by 'zwunA zwuH' (8.4.41)
+tat + SrutvA,tacCrutvA,tacSrutvA,"Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; optional transformation of 'S' to 'ch' by 'SaSCo'ti' (8.4.63) is skipped
+tat + SrutvA,tacCrutvA,tadSrutvA,sanskrit_parser,needs_review,N,Incorrect; voiceless palatal stop required before voiceless sibilant
+tat + SrutvA,tacCrutvA,tatCrutvA,sanskrit_parser,needs_review,N,Incorrect; dental has not been palatalized
+tat + SrutvA,tacCrutvA,tatSrutvA,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, sandhi is compulsory at word boundaries."
+tat + ca,tacca,tadca,sanskrit_parser,needs_review,N,Incorrect; dental must undergo compulsory palatalization and voiceless conversion
+tat + ca,tacca,tatca,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, dental 't' must undergo compulsory palatalization (Scutva) to 'c' before 'c' by 'stoH ScunA ScuH' (8.4.40)."
+tat + gacCati,tad gacCati,tadgacCati,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y - orthographic,Valid; correct sandhi written together without a space
+tat + gacCati,tad gacCati,tatgacCati,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, voiceless 't' must undergo compulsory voicing (jaStva) to 'd' before voiced 'g' by 'JalAM jaSo'nte' (8.2.39)."
+tat + hitam,tadDitam,tadhitam,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Valid; optional conversion of 'h' to 'dh' ('D') by 'jhayo ho'nyatarasyAm' (8.4.62) is skipped
+tat + hitam,tadDitam,tathitam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, voiceless 't' must undergo compulsory voicing (jaStva) to 'd' before voiced 'h' by 'JalAM jaSo'nte' (8.2.39)."
+tat + jalam,tajjalam,tacjalam,sanskrit_parser,needs_review,N,Incorrect; palatal must undergo compulsory voicing before voiced 'j'
+tat + jalam,tajjalam,tadjalam,sanskrit_parser,needs_review,N,Incorrect; dental has not undergone palatalization
+tat + jalam,tajjalam,tatjalam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, dental 't' must undergo compulsory palatalization (Scutva) to 'c' -> 'j' before 'j' by 'stoH ScunA ScuH' (8.4.40) and 'JalAM jaSo'nte' (8.2.39)."
+tat + lInam,tallInam,tadlInam,sanskrit_parser,needs_review,N,Incorrect; dental must undergo compulsory assimilation to 'l' by 'toli' (8.4.60)
+tat + lInam,tallInam,tatlInam,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, dental 't' must undergo compulsory assimilation to 'l' before 'l' by 'toli' (8.4.60)."
+tava + eva,tavEva,tavaeva,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, vfdDi sandhi is compulsory by 'vfdDir eci' (6.1.88)."
+tava + fzi,tavarzi,tava  fzi,Samsaadhanii,no_sandhi_applied,Y - orthographic,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) with a double space
+tava + fzi,tavarzi,tava fzi,sanskrit_parser,no_sandhi_applied,Y - orthographic,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) with a single space
+tava + fzi,tavarzi,tavafzi,sanskrit_parser,no_sandhi_applied,Y,Valid; optional shortening and prakftiBAva by 'ftyakaH' (6.1.128) written together
+te + api,te'pi/tepi,teapi,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, pUrvarUpa sandhi is compulsory by 'eNaH padAntAdati' (6.1.109)."
+upa + eti,upEti,upaeti,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, vfdDi sandhi is compulsory by 'vfdDir eci' (6.1.88) or 'etyeDatyUWsu' (6.1.89)."
+upa + indraH,upendraH,upaindraH,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, guRa sandhi 'a' + 'i' -> 'e' is compulsory by 'Ad guRaH' (6.1.87)."
+vAc + patiH,vAkpatiH,vAcpatiH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, palatal 'c' must undergo compulsory conversion to velar 'k' before 'p' by 'coH kuH' (8.2.30) and 'khari ca' (8.4.55)."
+vAc + patiH,vAkpatiH,vAjpatiH,sanskrit_parser,needs_review,N,Incorrect; voiced 'j' is incorrect before voiceless 'p'
+vAk + ISaH,vAgISaH,vAkISaH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, voiceless 'k' must undergo compulsory voicing (jaStva) to 'g' before a vowel by 'JalAM jaSo'nte' (8.2.39)."
+vAk + atra,vAgatra,vAkatra,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; literal concatenation, voiceless 'k' must undergo compulsory voicing (jaStva) to 'g' before a vowel by 'JalAM jaSo'nte' (8.2.39)."
+vAk + maya,vANmaya,vAgmaya,"Samsaadhanii, sanskrit_parser",needs_review,N,Incorrect; nasal substitution is compulsory before a suffix in classical prose by 'pratyaye BAzAyAM nityam'
+vAk + maya,vANmaya,vAkmaya,sanskrit_parser,no_sandhi_applied,N,"Incorrect; literal concatenation, final 'k' must undergo compulsory nasalization to 'N' ('N') before a nasal suffix by the vArttika 'pratyaye BAzAyAM nityam'."
+viSRo + e,viSRave,viSRa,Sanskrit Heritage,needs_review,N,Incorrect; incomplete/cut-off form
+viSRo + e,viSRave,viSRa  e,Samsaadhanii,needs_review,Y - orthographic,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) with a double space
+viSRo + e,viSRave,viSRa e,sanskrit_parser,needs_review,Y - orthographic,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) with a single space
+viSRo + e,viSRave,viSRaHe,sanskrit_parser,needs_review,N,Incorrect; invalid addition of visarga
+viSRo + e,viSRave,viSRae,sanskrit_parser,needs_review,Y,Valid; optional dropping of 'v' by 'lopaH SAkawAyanasya' (8.3.19) written together
+viSRo + e,viSRave,viSRoe,LUT-based,no_sandhi_applied,N,"Incorrect; literal concatenation, 'av' substitution for 'o' is compulsory by 'eco'yavAyAvaH' (6.1.78)."

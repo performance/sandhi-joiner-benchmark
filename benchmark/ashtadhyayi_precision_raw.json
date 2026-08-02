@@ -1,0 +1,6563 @@
+[
+ {
+  "pair": [
+   "vi",
+   "Ceda"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vicCeda",
+  "candidates": {
+   "Samsaadhanii": [
+    "vicCeda"
+   ],
+   "sanskrit_parser": [
+    "vi cCeda",
+    "viCeda",
+    "vicCeda"
+   ],
+   "Sanskrit Heritage": [
+    "vicCeda"
+   ],
+   "LUT-based": [
+    "vicCeda"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "A",
+   "CAdayati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "AcCAdayati",
+  "candidates": {
+   "Samsaadhanii": [
+    "ACAdayati",
+    "AcCAdayati"
+   ],
+   "sanskrit_parser": [
+    "A CAdayati",
+    "A cCAdayati",
+    "ACAdayati",
+    "AcCAdayati"
+   ],
+   "Sanskrit Heritage": [
+    "AcCAdayati"
+   ],
+   "LUT-based": [
+    "ACAdayati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ce",
+   "Cidyate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "cecCidyate",
+  "candidates": {
+   "Samsaadhanii": [
+    "ceCidyate",
+    "cecCidyate"
+   ],
+   "sanskrit_parser": [
+    "ce cCidyate",
+    "ceCidyate",
+    "cecCidyate"
+   ],
+   "Sanskrit Heritage": [
+    "cecCidyate"
+   ],
+   "LUT-based": [
+    "ceCidyate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBi",
+   "udaya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aByudaya",
+  "candidates": {
+   "Samsaadhanii": [
+    "aByudaya"
+   ],
+   "sanskrit_parser": [
+    "aBiudaya",
+    "aByudaya"
+   ],
+   "Sanskrit Heritage": [
+    "aByudaya"
+   ],
+   "LUT-based": [
+    "aByudaya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "anu",
+   "ayaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "anvayaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "anvayaH"
+   ],
+   "sanskrit_parser": [
+    "anuayaH",
+    "anvayaH"
+   ],
+   "Sanskrit Heritage": [
+    "anvayaH"
+   ],
+   "LUT-based": [
+    "anvayaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kartf",
+   "I"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kartrI",
+  "candidates": {
+   "Samsaadhanii": [
+    "kartrI"
+   ],
+   "sanskrit_parser": [
+    "kartfI"
+   ],
+   "Sanskrit Heritage": [
+    "kartrI"
+   ],
+   "LUT-based": [
+    "kartrI"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ne",
+   "anam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nayanam",
+  "candidates": {
+   "Samsaadhanii": [
+    "ne'nam"
+   ],
+   "sanskrit_parser": [
+    "ne'nam",
+    "neanam",
+    "nenam"
+   ],
+   "Sanskrit Heritage": [
+    "ne'nam"
+   ],
+   "LUT-based": [
+    "ne'nam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Bo",
+   "anam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "Bavanam",
+  "candidates": {
+   "Samsaadhanii": [
+    "Bo'nam"
+   ],
+   "sanskrit_parser": [
+    "BaHanam",
+    "Bo'nam",
+    "Bonam"
+   ],
+   "Sanskrit Heritage": [
+    "Bo'nam"
+   ],
+   "LUT-based": [
+    "Boanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nE",
+   "akaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nAyakaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "nA  akaH",
+    "nAyakaH"
+   ],
+   "sanskrit_parser": [
+    "nA akaH",
+    "nAakaH",
+    "nAyakaH",
+    "nEakaH"
+   ],
+   "Sanskrit Heritage": [
+    "nA"
+   ],
+   "LUT-based": [
+    "nAakaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pO",
+   "akaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pAvakaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pA  akaH",
+    "pAvakaH"
+   ],
+   "sanskrit_parser": [
+    "pA akaH",
+    "pAakaH",
+    "pAvakaH",
+    "pOakaH"
+   ],
+   "Sanskrit Heritage": [
+    "pAvakaH"
+   ],
+   "LUT-based": [
+    "pAvakaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mARqo",
+   "yaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "mARqavyaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "mARqoyaH"
+   ],
+   "sanskrit_parser": [
+    "mARqaHyaH",
+    "mARqo yaH",
+    "mARqoyaH"
+   ],
+   "Sanskrit Heritage": [
+    "mARqoyaH"
+   ],
+   "LUT-based": [
+    "mARqoyaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "yam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "gavyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavyam"
+   ],
+   "sanskrit_parser": [
+    "gaHyam",
+    "go yam",
+    "goyam"
+   ],
+   "Sanskrit Heritage": [
+    "goyam"
+   ],
+   "LUT-based": [
+    "goyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nO",
+   "yam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nAvyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "nAvyam"
+   ],
+   "sanskrit_parser": [
+    "nOyam"
+   ],
+   "Sanskrit Heritage": [
+    "nOyam"
+   ],
+   "LUT-based": [
+    "nOyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "lo",
+   "yam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "lavyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "lavyam"
+   ],
+   "sanskrit_parser": [
+    "laHyam",
+    "lo yam",
+    "loyam"
+   ],
+   "Sanskrit Heritage": [
+    "loyam"
+   ],
+   "LUT-based": [
+    "loyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "BO",
+   "yam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "BAvyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "BAvyam"
+   ],
+   "sanskrit_parser": [
+    "BOyam"
+   ],
+   "Sanskrit Heritage": [
+    "BOyam"
+   ],
+   "LUT-based": [
+    "BOyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "je",
+   "ya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "jayya",
+  "candidates": {
+   "Samsaadhanii": [
+    "jeya"
+   ],
+   "sanskrit_parser": [
+    "jeya"
+   ],
+   "Sanskrit Heritage": [
+    "jeya"
+   ],
+   "LUT-based": [
+    "jeya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kze",
+   "ya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kzayya",
+  "candidates": {
+   "Samsaadhanii": [
+    "kzeya"
+   ],
+   "sanskrit_parser": [
+    "kzeya"
+   ],
+   "Sanskrit Heritage": [
+    "kzeya"
+   ],
+   "LUT-based": [
+    "kzeya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kre",
+   "ya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "krayya",
+  "candidates": {
+   "Samsaadhanii": [
+    "kreya"
+   ],
+   "sanskrit_parser": [
+    "kreya"
+   ],
+   "Sanskrit Heritage": [
+    "kreya"
+   ],
+   "LUT-based": [
+    "kreya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Be",
+   "ya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "Bayya",
+  "candidates": {
+   "Samsaadhanii": [
+    "Beya"
+   ],
+   "sanskrit_parser": [
+    "Beya"
+   ],
+   "Sanskrit Heritage": [
+    "Beya"
+   ],
+   "LUT-based": [
+    "Beya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "IkzaRam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prekzaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "prekzaRam"
+   ],
+   "sanskrit_parser": [
+    "praIkzaRam",
+    "prekzaRam"
+   ],
+   "Sanskrit Heritage": [
+    "prekzaRam"
+   ],
+   "LUT-based": [
+    "prekzaRam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "utsAhaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "protsAhaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "protsAhaH"
+   ],
+   "sanskrit_parser": [
+    "prautsAhaH",
+    "protsAhaH"
+   ],
+   "Sanskrit Heritage": [
+    "protsAhaH"
+   ],
+   "LUT-based": [
+    "protsAhaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "eti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upEti",
+  "candidates": {
+   "Samsaadhanii": [
+    "upEti"
+   ],
+   "sanskrit_parser": [
+    "upEti",
+    "upaeti"
+   ],
+   "Sanskrit Heritage": [
+    "upEti"
+   ],
+   "LUT-based": [
+    "upEti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "eDate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upEDate",
+  "candidates": {
+   "Samsaadhanii": [
+    "upEDate"
+   ],
+   "sanskrit_parser": [
+    "upEqate",
+    "upaeqate"
+   ],
+   "Sanskrit Heritage": [
+    "upEDate"
+   ],
+   "LUT-based": [
+    "upEDate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "UQaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prOQaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "prOQaH"
+   ],
+   "sanskrit_parser": [
+    "praUQaH",
+    "proQaH"
+   ],
+   "Sanskrit Heritage": [
+    "proQaH"
+   ],
+   "LUT-based": [
+    "proQaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "ezaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prEzaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "prezaH"
+   ],
+   "sanskrit_parser": [
+    "prESaH",
+    "praeSaH"
+   ],
+   "Sanskrit Heritage": [
+    "prEzaH"
+   ],
+   "LUT-based": [
+    "prEzaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "bahuSreyasyI",
+   "Aw",
+   "Ne"
+  ],
+  "category": "rule_based_internal",
+  "gold": "bahuSreyasyE",
+  "candidates": {
+   "Samsaadhanii": [
+    "bahuSreyasyi  ARNe",
+    "bahuSreyasyi  AqNe",
+    "bahuSreyasyyARNe",
+    "bahuSreyasyyAqNe"
+   ],
+   "sanskrit_parser": [
+    "bahuzreyasyIARRe",
+    "bahuzreyasyIAqRe",
+    "bahuzreyasyIAwRe",
+    "bahuzreyasyyARRe",
+    "bahuzreyasyyAqRe",
+    "bahuzreyasyyAwRe"
+   ],
+   "Sanskrit Heritage": [
+    "bahuSreyasyyAwNe"
+   ],
+   "LUT-based": [
+    "bahuSreyasyyARNe"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "fcCati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upArcCati",
+  "candidates": {
+   "Samsaadhanii": [
+    "upArcCati"
+   ],
+   "sanskrit_parser": [
+    "upa fcCati",
+    "upafcCati",
+    "uparcCati"
+   ],
+   "Sanskrit Heritage": [
+    "uparcCati"
+   ],
+   "LUT-based": [
+    "uparcCati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "fcCati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prArcCati",
+  "candidates": {
+   "Samsaadhanii": [
+    "prArcCati"
+   ],
+   "sanskrit_parser": [
+    "pra fcCati",
+    "prafcCati",
+    "prarcCati"
+   ],
+   "Sanskrit Heritage": [
+    "prarcCati"
+   ],
+   "LUT-based": [
+    "prarcCati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "as"
+  ],
+  "category": "rule_based_internal",
+  "gold": "gAH",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavAs",
+    "go as",
+    "go's"
+   ],
+   "sanskrit_parser": [
+    "gaHas",
+    "go's",
+    "gos"
+   ],
+   "Sanskrit Heritage": [
+    "go's"
+   ],
+   "LUT-based": [
+    "goas"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "am"
+  ],
+  "category": "rule_based_internal",
+  "gold": "gAm",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavAm",
+    "go am",
+    "go'm"
+   ],
+   "sanskrit_parser": [
+    "gaHam",
+    "go'm",
+    "gom"
+   ],
+   "Sanskrit Heritage": [
+    "go'm"
+   ],
+   "LUT-based": [
+    "goam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "ejate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prejate",
+  "candidates": {
+   "Samsaadhanii": [
+    "prejate"
+   ],
+   "sanskrit_parser": [
+    "prEjate",
+    "praejate"
+   ],
+   "Sanskrit Heritage": [
+    "prEjate"
+   ],
+   "LUT-based": [
+    "prEjate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "ozati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upozati",
+  "candidates": {
+   "Samsaadhanii": [
+    "upozati"
+   ],
+   "sanskrit_parser": [
+    "upOSati",
+    "upaoSati"
+   ],
+   "Sanskrit Heritage": [
+    "upOzati"
+   ],
+   "LUT-based": [
+    "upOzati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kA",
+   "om"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kom",
+  "candidates": {
+   "Samsaadhanii": [
+    "kOm"
+   ],
+   "sanskrit_parser": [
+    "kAom",
+    "kOm"
+   ],
+   "Sanskrit Heritage": [
+    "kOm"
+   ],
+   "LUT-based": [
+    "kOm"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "SivAya",
+   "om"
+  ],
+  "category": "rule_based_internal",
+  "gold": "SivAyom",
+  "candidates": {
+   "Samsaadhanii": [
+    "SivAyom"
+   ],
+   "sanskrit_parser": [
+    "zivAyOm",
+    "zivAyaom"
+   ],
+   "Sanskrit Heritage": [
+    "SivAyOm"
+   ],
+   "LUT-based": [
+    "SivAyOm"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kadA",
+   "oQA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kadoQA",
+  "candidates": {
+   "Samsaadhanii": [
+    "kadOQA"
+   ],
+   "sanskrit_parser": [
+    "kadAoQA",
+    "kadOQA"
+   ],
+   "Sanskrit Heritage": [
+    "kadOQA"
+   ],
+   "LUT-based": [
+    "kadOQA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "adya",
+   "arSyAt"
+  ],
+  "category": "rule_based_internal",
+  "gold": "adyarSyAt",
+  "candidates": {
+   "Samsaadhanii": [
+    "adyArSyAt"
+   ],
+   "sanskrit_parser": [
+    "adyArzyAt",
+    "adyaarzyAt"
+   ],
+   "Sanskrit Heritage": [
+    "adyArSyAt"
+   ],
+   "LUT-based": [
+    "adyArSyAt"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ayA",
+   "us"
+  ],
+  "category": "rule_based_internal",
+  "gold": "ayuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "ayos"
+   ],
+   "sanskrit_parser": [
+    "ayAus",
+    "ayos"
+   ],
+   "Sanskrit Heritage": [
+    "ayos"
+   ],
+   "LUT-based": [
+    "ayos"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "CindyA",
+   "us"
+  ],
+  "category": "rule_based_internal",
+  "gold": "CindyuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "Cindyos"
+   ],
+   "sanskrit_parser": [
+    "CindyAus",
+    "Cindyos"
+   ],
+   "Sanskrit Heritage": [
+    "Cindyos"
+   ],
+   "LUT-based": [
+    "Cindyos"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "paca",
+   "e"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pace",
+  "candidates": {
+   "Samsaadhanii": [
+    "pacE"
+   ],
+   "sanskrit_parser": [
+    "pacae"
+   ],
+   "Sanskrit Heritage": [
+    "pacE"
+   ],
+   "LUT-based": [
+    "pacE"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "paca",
+   "anti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pacanti",
+  "candidates": {
+   "Samsaadhanii": [
+    "pacAnti"
+   ],
+   "sanskrit_parser": [
+    "pacAnti",
+    "pacaanti"
+   ],
+   "Sanskrit Heritage": [
+    "pacAnti"
+   ],
+   "LUT-based": [
+    "pacAnti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Gawat",
+   "iti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "Gawiti",
+  "candidates": {
+   "Samsaadhanii": [
+    "Gawaditi"
+   ],
+   "sanskrit_parser": [
+    "Gawaditi",
+    "Gawatiti"
+   ],
+   "Sanskrit Heritage": [
+    "Gawaditi"
+   ],
+   "LUT-based": [
+    "Gawaditi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Jawat",
+   "iti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "Jawiti",
+  "candidates": {
+   "Samsaadhanii": [
+    "Jawaditi"
+   ],
+   "sanskrit_parser": [
+    "Jawaditi",
+    "Jawatiti"
+   ],
+   "Sanskrit Heritage": [
+    "Jawaditi"
+   ],
+   "LUT-based": [
+    "Jawaditi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pawatpawat",
+   "iti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pawatpawaditi",
+  "candidates": {
+   "Samsaadhanii": [
+    "pawatpawaditi"
+   ],
+   "sanskrit_parser": [
+    "pawatpawaditi",
+    "pawatpawatiti"
+   ],
+   "Sanskrit Heritage": [
+    "pawatpawaditi"
+   ],
+   "LUT-based": [
+    "pawatpawaditi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pawatpawat",
+   "iti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pawatpaweti",
+  "candidates": {
+   "Samsaadhanii": [
+    "pawatpawaditi"
+   ],
+   "sanskrit_parser": [
+    "pawatpawaditi",
+    "pawatpawatiti"
+   ],
+   "Sanskrit Heritage": [
+    "pawatpawaditi"
+   ],
+   "LUT-based": [
+    "pawatpawaditi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pawatpawat",
+   "A"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pawatpawA",
+  "candidates": {
+   "Samsaadhanii": [
+    "pawatpawadA"
+   ],
+   "sanskrit_parser": [
+    "pawatpawadA",
+    "pawatpawatA"
+   ],
+   "Sanskrit Heritage": [
+    "pawatpawadA"
+   ],
+   "LUT-based": [
+    "pawatpawadA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "AcAryaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upAcAryaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "upAcAryaH"
+   ],
+   "sanskrit_parser": [
+    "upAcAryaH",
+    "upaAcAryaH"
+   ],
+   "Sanskrit Heritage": [
+    "upAcAryaH"
+   ],
+   "LUT-based": [
+    "upAcAryaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "indraH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upendraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "upendraH"
+   ],
+   "sanskrit_parser": [
+    "upaindraH",
+    "upendraH"
+   ],
+   "Sanskrit Heritage": [
+    "upendraH"
+   ],
+   "LUT-based": [
+    "upendraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agni",
+   "O"
+  ],
+  "category": "rule_based_internal",
+  "gold": "agnI",
+  "candidates": {
+   "Samsaadhanii": [
+    "agnyO"
+   ],
+   "sanskrit_parser": [
+    "agniO"
+   ],
+   "Sanskrit Heritage": [
+    "agnyO"
+   ],
+   "LUT-based": [
+    "agnyO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAyu",
+   "O"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vAyU",
+  "candidates": {
+   "Samsaadhanii": [
+    "vAyvO"
+   ],
+   "sanskrit_parser": [
+    "vAyuO"
+   ],
+   "Sanskrit Heritage": [
+    "vAyvO"
+   ],
+   "LUT-based": [
+    "vAyvO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkza",
+   "as"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vfkzAH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzAs"
+   ],
+   "sanskrit_parser": [
+    "vfkzAs",
+    "vfkzaas"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzAs"
+   ],
+   "LUT-based": [
+    "vfkzAs"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkza",
+   "O"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vfkzO",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzO"
+   ],
+   "sanskrit_parser": [
+    "vfkzaO"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzO"
+   ],
+   "LUT-based": [
+    "vfkzO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kumArI",
+   "O"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kumAryO",
+  "candidates": {
+   "Samsaadhanii": [
+    "kumAri  O",
+    "kumAryO"
+   ],
+   "sanskrit_parser": [
+    "kumArIO"
+   ],
+   "Sanskrit Heritage": [
+    "kumAryO"
+   ],
+   "LUT-based": [
+    "kumAryO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upanAhI",
+   "O"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upanAhyO",
+  "candidates": {
+   "Samsaadhanii": [
+    "upanAhi  O",
+    "upanAhyO"
+   ],
+   "sanskrit_parser": [
+    "upanAhIO"
+   ],
+   "Sanskrit Heritage": [
+    "upanAhyO"
+   ],
+   "LUT-based": [
+    "upanAhyO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkza",
+   "am"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vfkzam",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzAm"
+   ],
+   "sanskrit_parser": [
+    "vfkzAm",
+    "vfkzaam"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzAm"
+   ],
+   "LUT-based": [
+    "vfkzAm"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "graha",
+   "ita"
+  ],
+  "category": "rule_based_internal",
+  "gold": "gfhIta",
+  "candidates": {
+   "Samsaadhanii": [
+    "graheta"
+   ],
+   "sanskrit_parser": [
+    "grahaita",
+    "graheta"
+   ],
+   "Sanskrit Heritage": [
+    "graheta"
+   ],
+   "LUT-based": [
+    "graheta"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agne",
+   "as"
+  ],
+  "category": "rule_based_internal",
+  "gold": "agneH",
+  "candidates": {
+   "Samsaadhanii": [
+    "agne's"
+   ],
+   "sanskrit_parser": [
+    "agne's",
+    "agneas",
+    "agnes"
+   ],
+   "Sanskrit Heritage": [
+    "agne's"
+   ],
+   "LUT-based": [
+    "agne's"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "saKi",
+   "as"
+  ],
+  "category": "rule_based_internal",
+  "gold": "saKyuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "saKyas"
+   ],
+   "sanskrit_parser": [
+    "saKias",
+    "saKyas"
+   ],
+   "Sanskrit Heritage": [
+    "saKyas"
+   ],
+   "LUT-based": [
+    "saKyas"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "div",
+   "kAmaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "dyukAmaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "divkAmaH"
+   ],
+   "sanskrit_parser": [
+    "divkAmaH"
+   ],
+   "Sanskrit Heritage": [
+    "divkAmaH"
+   ],
+   "LUT-based": [
+    "divkAmaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "syaH",
+   "te"
+  ],
+  "category": "rule_based_internal",
+  "gold": "sya te",
+  "candidates": {
+   "Samsaadhanii": [
+    "syaste"
+   ],
+   "sanskrit_parser": [
+    "syaHte",
+    "syaste"
+   ],
+   "Sanskrit Heritage": [
+    "syaste"
+   ],
+   "LUT-based": [
+    "syaHte"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "akarot"
+  ],
+  "category": "rule_based_internal",
+  "gold": "samaskarot",
+  "candidates": {
+   "Samsaadhanii": [
+    "samakarot"
+   ],
+   "sanskrit_parser": [
+    "samakarot"
+   ],
+   "Sanskrit Heritage": [
+    "samakarot"
+   ],
+   "LUT-based": [
+    "samakarot"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "kartA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizkartA",
+  "candidates": {
+   "Samsaadhanii": [
+    "parikartA"
+   ],
+   "sanskrit_parser": [
+    "parikartA"
+   ],
+   "Sanskrit Heritage": [
+    "parikartA"
+   ],
+   "LUT-based": [
+    "parikartA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "kftam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizkftam",
+  "candidates": {
+   "Samsaadhanii": [
+    "parikftam"
+   ],
+   "sanskrit_parser": [
+    "parikftam"
+   ],
+   "Sanskrit Heritage": [
+    "parikftam"
+   ],
+   "LUT-based": [
+    "parikftam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "kftam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upaskftam",
+  "candidates": {
+   "Samsaadhanii": [
+    "upakftam"
+   ],
+   "sanskrit_parser": [
+    "upakftam"
+   ],
+   "Sanskrit Heritage": [
+    "upakftam"
+   ],
+   "LUT-based": [
+    "upakftam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "upa",
+   "kAram"
+  ],
+  "category": "rule_based_internal",
+  "gold": "upaskAram",
+  "candidates": {
+   "Samsaadhanii": [
+    "upakAram"
+   ],
+   "sanskrit_parser": [
+    "upakAram"
+   ],
+   "Sanskrit Heritage": [
+    "upakAram"
+   ],
+   "LUT-based": [
+    "upakAram"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prati",
+   "kIrRam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pratiskIrRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "pratikIrRam"
+   ],
+   "sanskrit_parser": [
+    "pratikIrfam"
+   ],
+   "Sanskrit Heritage": [
+    "pratikIrRam"
+   ],
+   "LUT-based": [
+    "pratikIrRam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ap",
+   "kirate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "apaskirate",
+  "candidates": {
+   "Samsaadhanii": [
+    "apkirate"
+   ],
+   "sanskrit_parser": [
+    "abkirate",
+    "apkirate"
+   ],
+   "Sanskrit Heritage": [
+    "apkirate"
+   ],
+   "LUT-based": [
+    "apkirate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "apara",
+   "parAH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aparasparAH",
+  "candidates": {
+   "Samsaadhanii": [
+    "aparaparAH"
+   ],
+   "sanskrit_parser": [
+    "aparaparAH"
+   ],
+   "Sanskrit Heritage": [
+    "aparaparAH"
+   ],
+   "LUT-based": [
+    "aparaparAH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "A",
+   "pada"
+  ],
+  "category": "rule_based_internal",
+  "gold": "Aspada",
+  "candidates": {
+   "Samsaadhanii": [
+    "Apada"
+   ],
+   "sanskrit_parser": [
+    "Apada"
+   ],
+   "Sanskrit Heritage": [
+    "Apada"
+   ],
+   "LUT-based": [
+    "Apada"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "A",
+   "carya"
+  ],
+  "category": "rule_based_internal",
+  "gold": "AScarya",
+  "candidates": {
+   "Samsaadhanii": [
+    "Acarya"
+   ],
+   "sanskrit_parser": [
+    "Acarya"
+   ],
+   "Sanskrit Heritage": [
+    "Acarya"
+   ],
+   "LUT-based": [
+    "Acarya"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ava",
+   "karaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "avaskaraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "avakaraH"
+   ],
+   "sanskrit_parser": [
+    "avakaraH"
+   ],
+   "Sanskrit Heritage": [
+    "avakaraH"
+   ],
+   "LUT-based": [
+    "avakaraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "apa",
+   "karaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "apaskaraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "apakaraH"
+   ],
+   "sanskrit_parser": [
+    "apakaraH"
+   ],
+   "Sanskrit Heritage": [
+    "apakaraH"
+   ],
+   "LUT-based": [
+    "apakaraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "karaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizkaraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vikaraH"
+   ],
+   "sanskrit_parser": [
+    "vikaraH"
+   ],
+   "Sanskrit Heritage": [
+    "vikaraH"
+   ],
+   "LUT-based": [
+    "vikaraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prati",
+   "kaSaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pratizkaSaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pratikaSaH"
+   ],
+   "sanskrit_parser": [
+    "pratikazaH"
+   ],
+   "Sanskrit Heritage": [
+    "pratikaSaH"
+   ],
+   "LUT-based": [
+    "pratikaSaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ma",
+   "kara"
+  ],
+  "category": "rule_based_internal",
+  "gold": "maskara",
+  "candidates": {
+   "Samsaadhanii": [
+    "makara"
+   ],
+   "sanskrit_parser": [
+    "makara"
+   ],
+   "Sanskrit Heritage": [
+    "makara"
+   ],
+   "LUT-based": [
+    "makara"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "karttA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "sa~skarttA",
+  "candidates": {
+   "Samsaadhanii": [
+    "saM  karttA",
+    "saNkarttA"
+   ],
+   "sanskrit_parser": [
+    "saM karttA",
+    "saMkarttA",
+    "saNkarttA",
+    "samkarttA"
+   ],
+   "Sanskrit Heritage": [
+    "saNkarttA"
+   ],
+   "LUT-based": [
+    "saMkarttA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "karttA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "saMskarttA",
+  "candidates": {
+   "Samsaadhanii": [
+    "saM  karttA",
+    "saNkarttA"
+   ],
+   "sanskrit_parser": [
+    "saM karttA",
+    "saMkarttA",
+    "saNkarttA",
+    "samkarttA"
+   ],
+   "Sanskrit Heritage": [
+    "saNkarttA"
+   ],
+   "LUT-based": [
+    "saMkarttA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "skartA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "sa~sskarttA",
+  "candidates": {
+   "Samsaadhanii": [
+    "saM  skartA"
+   ],
+   "sanskrit_parser": [
+    "saM skartA",
+    "saMskartA",
+    "samskartA"
+   ],
+   "Sanskrit Heritage": [
+    "saMskartA"
+   ],
+   "LUT-based": [
+    "saMskartA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "skartA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "saMsskarttA",
+  "candidates": {
+   "Samsaadhanii": [
+    "saM  skartA"
+   ],
+   "sanskrit_parser": [
+    "saM skartA",
+    "saMskartA",
+    "samskartA"
+   ],
+   "Sanskrit Heritage": [
+    "saMskartA"
+   ],
+   "LUT-based": [
+    "saMskartA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pum",
+   "kAmA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pu~skAmA",
+  "candidates": {
+   "Samsaadhanii": [
+    "puMskAmA",
+    "pu~skAmA"
+   ],
+   "sanskrit_parser": [
+    "puM kAmA",
+    "puMkAmA",
+    "puNkAmA",
+    "pumkAmA"
+   ],
+   "Sanskrit Heritage": [
+    "puNkAmA"
+   ],
+   "LUT-based": [
+    "puMkAmA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pum",
+   "kAmA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "puMskAmA",
+  "candidates": {
+   "Samsaadhanii": [
+    "puMskAmA",
+    "pu~skAmA"
+   ],
+   "sanskrit_parser": [
+    "puM kAmA",
+    "puMkAmA",
+    "puNkAmA",
+    "pumkAmA"
+   ],
+   "Sanskrit Heritage": [
+    "puNkAmA"
+   ],
+   "LUT-based": [
+    "puMkAmA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "liQ",
+   "QaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "lIQaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "liqQaH"
+   ],
+   "sanskrit_parser": [
+    "liQQaH",
+    "liqQaH"
+   ],
+   "Sanskrit Heritage": [
+    "liQQaH"
+   ],
+   "LUT-based": [
+    "liQQaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "payar",
+   "su"
+  ],
+  "category": "rule_based_internal",
+  "gold": "payaHsu",
+  "candidates": {
+   "Samsaadhanii": [
+    "payarsu"
+   ],
+   "sanskrit_parser": [
+    "payaHsu",
+    "payarsu"
+   ],
+   "Sanskrit Heritage": [
+    "payaHsu"
+   ],
+   "LUT-based": [
+    "payaHsu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "payAn",
+   "si"
+  ],
+  "category": "rule_based_internal",
+  "gold": "payAMsi",
+  "candidates": {
+   "Samsaadhanii": [
+    "payAnsi",
+    "payAntsi"
+   ],
+   "sanskrit_parser": [
+    "payAnsi"
+   ],
+   "Sanskrit Heritage": [
+    "payAnsi"
+   ],
+   "LUT-based": [
+    "payAnsi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sam",
+   "rAw"
+  ],
+  "category": "rule_based_internal",
+  "gold": "samrAw",
+  "candidates": {
+   "Samsaadhanii": [
+    "samrAw"
+   ],
+   "sanskrit_parser": [
+    "saM rAw",
+    "saMrAw",
+    "samrAw"
+   ],
+   "Sanskrit Heritage": [
+    "saMrAw"
+   ],
+   "LUT-based": [
+    "saMrAw"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prAN",
+   "Sete"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prANk Sete",
+  "candidates": {
+   "Samsaadhanii": [
+    "prANKSete",
+    "prANSete",
+    "prANkSete"
+   ],
+   "sanskrit_parser": [
+    "prARzete"
+   ],
+   "Sanskrit Heritage": [
+    "prANSete"
+   ],
+   "LUT-based": [
+    "prANSete"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "san",
+   "saH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "santsaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "sansaH",
+    "santsaH"
+   ],
+   "sanskrit_parser": [
+    "sansaH"
+   ],
+   "Sanskrit Heritage": [
+    "sansaH"
+   ],
+   "LUT-based": [
+    "sansaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kaH",
+   "kaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kaskaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "kaskaH"
+   ],
+   "sanskrit_parser": [
+    "kaH kaH",
+    "kaHkaH"
+   ],
+   "Sanskrit Heritage": [
+    "kaHkaH"
+   ],
+   "LUT-based": [
+    "kaHkaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "jalA",
+   "sAw"
+  ],
+  "category": "rule_based_internal",
+  "gold": "jalAzAw",
+  "candidates": {
+   "Samsaadhanii": [
+    "jalAsAw"
+   ],
+   "sanskrit_parser": [
+    "jalAsAw"
+   ],
+   "Sanskrit Heritage": [
+    "jalAsAw"
+   ],
+   "LUT-based": [
+    "jalAsAw"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sarpiH",
+   "su"
+  ],
+  "category": "rule_based_internal",
+  "gold": "sarpiHzu",
+  "candidates": {
+   "Samsaadhanii": [
+    "sarpiH  su",
+    "sarpissu"
+   ],
+   "sanskrit_parser": [
+    "sarpiHsu",
+    "sarpissu"
+   ],
+   "Sanskrit Heritage": [
+    "sarpiHsu"
+   ],
+   "LUT-based": [
+    "sarpiHsu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAyu",
+   "su"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vAyuzu",
+  "candidates": {
+   "Samsaadhanii": [
+    "vAyusu"
+   ],
+   "sanskrit_parser": [
+    "vAyusu"
+   ],
+   "Sanskrit Heritage": [
+    "vAyusu"
+   ],
+   "LUT-based": [
+    "vAyusu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "u",
+   "sitaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "uzitaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "usitaH"
+   ],
+   "sanskrit_parser": [
+    "usitaH"
+   ],
+   "Sanskrit Heritage": [
+    "usitaH"
+   ],
+   "LUT-based": [
+    "usitaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBi",
+   "sunoti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aBizuRoti",
+  "candidates": {
+   "Samsaadhanii": [
+    "aBisunoti"
+   ],
+   "sanskrit_parser": [
+    "aBisunoti"
+   ],
+   "Sanskrit Heritage": [
+    "aBisunoti"
+   ],
+   "LUT-based": [
+    "aBisunoti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "saditi"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizaditi",
+  "candidates": {
+   "Samsaadhanii": [
+    "visaditi"
+   ],
+   "sanskrit_parser": [
+    "visaditi"
+   ],
+   "Sanskrit Heritage": [
+    "visaditi"
+   ],
+   "LUT-based": [
+    "visaditi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "staBnAti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizwaBnAti",
+  "candidates": {
+   "Samsaadhanii": [
+    "paristaBnAti"
+   ],
+   "sanskrit_parser": [
+    "paristaBnAti"
+   ],
+   "Sanskrit Heritage": [
+    "paristaBnAti"
+   ],
+   "LUT-based": [
+    "paristaBnAti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ava",
+   "sTaByAste"
+  ],
+  "category": "rule_based_internal",
+  "gold": "avazwaByAste",
+  "candidates": {
+   "Samsaadhanii": [
+    "avasTaByAste"
+   ],
+   "sanskrit_parser": [
+    "avasTaByAste"
+   ],
+   "Sanskrit Heritage": [
+    "avasTaByAste"
+   ],
+   "LUT-based": [
+    "avasTaByAste"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "svanati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizvaRati",
+  "candidates": {
+   "Samsaadhanii": [
+    "visvanati"
+   ],
+   "sanskrit_parser": [
+    "visvanati"
+   ],
+   "Sanskrit Heritage": [
+    "visvanati"
+   ],
+   "LUT-based": [
+    "visvanati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "sevate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizevate",
+  "candidates": {
+   "Samsaadhanii": [
+    "parisevate"
+   ],
+   "sanskrit_parser": [
+    "parisevate"
+   ],
+   "Sanskrit Heritage": [
+    "parisevate"
+   ],
+   "LUT-based": [
+    "parisevate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "anu",
+   "syandate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "anuzyandate",
+  "candidates": {
+   "Samsaadhanii": [
+    "anusyandate"
+   ],
+   "sanskrit_parser": [
+    "anusyandate"
+   ],
+   "Sanskrit Heritage": [
+    "anusyandate"
+   ],
+   "LUT-based": [
+    "anusyandate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "skantA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizkantA",
+  "candidates": {
+   "Samsaadhanii": [
+    "viskantA"
+   ],
+   "sanskrit_parser": [
+    "viskantA"
+   ],
+   "Sanskrit Heritage": [
+    "viskantA"
+   ],
+   "LUT-based": [
+    "viskantA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "skantA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizkantA",
+  "candidates": {
+   "Samsaadhanii": [
+    "pariskantA"
+   ],
+   "sanskrit_parser": [
+    "pariskantA"
+   ],
+   "Sanskrit Heritage": [
+    "pariskantA"
+   ],
+   "LUT-based": [
+    "pariskantA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "skanda"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parizkanda",
+  "candidates": {
+   "Samsaadhanii": [
+    "pariskanda"
+   ],
+   "sanskrit_parser": [
+    "pariskanda"
+   ],
+   "Sanskrit Heritage": [
+    "pariskanda"
+   ],
+   "LUT-based": [
+    "pariskanda"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nis",
+   "sPurati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nizzPurati",
+  "candidates": {
+   "Samsaadhanii": [
+    "niH  sPurati"
+   ],
+   "sanskrit_parser": [
+    "niHsPurati",
+    "nissPurati"
+   ],
+   "Sanskrit Heritage": [
+    "niHsPurati"
+   ],
+   "LUT-based": [
+    "niHsPurati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "skamBitA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizkamBitA",
+  "candidates": {
+   "Samsaadhanii": [
+    "viskamBitA"
+   ],
+   "sanskrit_parser": [
+    "viskamBitA"
+   ],
+   "Sanskrit Heritage": [
+    "viskamBitA"
+   ],
+   "LUT-based": [
+    "viskamBitA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBinis",
+   "stAnaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aBinizwAnaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "aBiniH  stAnaH"
+   ],
+   "sanskrit_parser": [
+    "aBiniHstAnaH",
+    "aBinisstAnaH"
+   ],
+   "Sanskrit Heritage": [
+    "aBiniHstAnaH"
+   ],
+   "LUT-based": [
+    "aBiniHstAnaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBi",
+   "syAt"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aBizyAt",
+  "candidates": {
+   "Samsaadhanii": [
+    "aBisyAt"
+   ],
+   "sanskrit_parser": [
+    "aBisyAt"
+   ],
+   "Sanskrit Heritage": [
+    "aBisyAt"
+   ],
+   "LUT-based": [
+    "aBisyAt"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "su",
+   "sUtiH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "suzUtiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "susUtiH"
+   ],
+   "sanskrit_parser": [
+    "susUtiH"
+   ],
+   "Sanskrit Heritage": [
+    "susUtiH"
+   ],
+   "LUT-based": [
+    "susUtiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ni",
+   "snAtaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nizRAtaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "nisnAtaH"
+   ],
+   "sanskrit_parser": [
+    "nisnAtaH"
+   ],
+   "Sanskrit Heritage": [
+    "nisnAtaH"
+   ],
+   "LUT-based": [
+    "nisnAtaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prati",
+   "snAtaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pratizRAtaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pratisnAtaH"
+   ],
+   "sanskrit_parser": [
+    "pratisnAtaH"
+   ],
+   "Sanskrit Heritage": [
+    "pratisnAtaH"
+   ],
+   "LUT-based": [
+    "pratisnAtaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "sTa"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prazWa",
+  "candidates": {
+   "Samsaadhanii": [
+    "prasTa"
+   ],
+   "sanskrit_parser": [
+    "praswa"
+   ],
+   "Sanskrit Heritage": [
+    "prasTa"
+   ],
+   "LUT-based": [
+    "prasTa"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "stAra"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizwAra",
+  "candidates": {
+   "Samsaadhanii": [
+    "vistAra"
+   ],
+   "sanskrit_parser": [
+    "vistAra"
+   ],
+   "Sanskrit Heritage": [
+    "vistAra"
+   ],
+   "LUT-based": [
+    "vistAra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vi",
+   "sTalam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizWalam",
+  "candidates": {
+   "Samsaadhanii": [
+    "visTalam"
+   ],
+   "sanskrit_parser": [
+    "viswalam"
+   ],
+   "Sanskrit Heritage": [
+    "visTalam"
+   ],
+   "LUT-based": [
+    "visTalam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "hari",
+   "senaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "harizeRaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "harisenaH"
+   ],
+   "sanskrit_parser": [
+    "harisenaH"
+   ],
+   "Sanskrit Heritage": [
+    "harisenaH"
+   ],
+   "LUT-based": [
+    "harisenaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "BaraRi",
+   "senaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "BaraRizeRaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "BaraRisenaH"
+   ],
+   "sanskrit_parser": [
+    "BaraRisenaH"
+   ],
+   "Sanskrit Heritage": [
+    "BaraRisenaH"
+   ],
+   "LUT-based": [
+    "BaraRisenaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nis",
+   "tapatiH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nizwapatiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "niH  tapatiH"
+   ],
+   "sanskrit_parser": [
+    "niHtapatiH",
+    "nistapatiH"
+   ],
+   "Sanskrit Heritage": [
+    "nistapatiH"
+   ],
+   "LUT-based": [
+    "nistapatiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBI",
+   "su"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aBI zu",
+  "candidates": {
+   "Samsaadhanii": [
+    "aBIsu"
+   ],
+   "sanskrit_parser": [
+    "aBIsu"
+   ],
+   "Sanskrit Heritage": [
+    "aBIsu"
+   ],
+   "LUT-based": [
+    "aBIsu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pftanA",
+   "sAham"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pftanAzAham",
+  "candidates": {
+   "Samsaadhanii": [
+    "pftanAsAham"
+   ],
+   "sanskrit_parser": [
+    "pftanAsAham"
+   ],
+   "Sanskrit Heritage": [
+    "pftanAsAham"
+   ],
+   "LUT-based": [
+    "pftanAsAham"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aBi",
+   "sasAda"
+  ],
+  "category": "rule_based_internal",
+  "gold": "aBizasAda",
+  "candidates": {
+   "Samsaadhanii": [
+    "aBisasAda"
+   ],
+   "sanskrit_parser": [
+    "aBisasAda"
+   ],
+   "Sanskrit Heritage": [
+    "aBisasAda"
+   ],
+   "LUT-based": [
+    "aBisasAda"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ni",
+   "asIdat"
+  ],
+  "category": "rule_based_internal",
+  "gold": "nyazIdat",
+  "candidates": {
+   "Samsaadhanii": [
+    "nyasIdat"
+   ],
+   "sanskrit_parser": [
+    "niasIdat",
+    "nyasIdat"
+   ],
+   "Sanskrit Heritage": [
+    "nyasIdat"
+   ],
+   "LUT-based": [
+    "nyasIdat"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pUz",
+   "nA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pUzRA",
+  "candidates": {
+   "Samsaadhanii": [
+    "pURnA",
+    "pUqnA"
+   ],
+   "sanskrit_parser": [
+    "pUznA"
+   ],
+   "Sanskrit Heritage": [
+    "pUznA"
+   ],
+   "LUT-based": [
+    "pUznA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "rAme",
+   "na"
+  ],
+  "category": "rule_based_internal",
+  "gold": "rAmeRa",
+  "candidates": {
+   "Samsaadhanii": [
+    "rAmena"
+   ],
+   "sanskrit_parser": [
+    "rAmena"
+   ],
+   "Sanskrit Heritage": [
+    "rAmena"
+   ],
+   "LUT-based": [
+    "rAmena"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vftra",
+   "hanaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vftrahaRaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vftrahanaH"
+   ],
+   "sanskrit_parser": [
+    "vftrahanaH"
+   ],
+   "Sanskrit Heritage": [
+    "vftrahanaH"
+   ],
+   "LUT-based": [
+    "vftrahanaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "namati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pariRamati",
+  "candidates": {
+   "Samsaadhanii": [
+    "parinamati"
+   ],
+   "sanskrit_parser": [
+    "parinamati"
+   ],
+   "Sanskrit Heritage": [
+    "parinamati"
+   ],
+   "LUT-based": [
+    "parinamati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "hinutaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prahiRutaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "prahinutaH"
+   ],
+   "sanskrit_parser": [
+    "prahinutaH"
+   ],
+   "Sanskrit Heritage": [
+    "prahinutaH"
+   ],
+   "LUT-based": [
+    "prahinutaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pravapa",
+   "Ani"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pravapARi",
+  "candidates": {
+   "Samsaadhanii": [
+    "pravapAni"
+   ],
+   "sanskrit_parser": [
+    "pravapAni",
+    "pravapaAni"
+   ],
+   "Sanskrit Heritage": [
+    "pravapAni"
+   ],
+   "LUT-based": [
+    "pravapAni"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "nipatati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "praRipatati",
+  "candidates": {
+   "Samsaadhanii": [
+    "pranipatati"
+   ],
+   "sanskrit_parser": [
+    "pranipatati"
+   ],
+   "Sanskrit Heritage": [
+    "pranipatati"
+   ],
+   "LUT-based": [
+    "pranipatati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "nipacati"
+  ],
+  "category": "rule_based_internal",
+  "gold": "praRipacati",
+  "candidates": {
+   "Samsaadhanii": [
+    "pranipacati"
+   ],
+   "sanskrit_parser": [
+    "pranipacati"
+   ],
+   "Sanskrit Heritage": [
+    "pranipacati"
+   ],
+   "LUT-based": [
+    "pranipacati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "aniti"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prARiti",
+  "candidates": {
+   "Samsaadhanii": [
+    "prAniti"
+   ],
+   "sanskrit_parser": [
+    "prAniti",
+    "praaniti"
+   ],
+   "Sanskrit Heritage": [
+    "prAniti"
+   ],
+   "LUT-based": [
+    "prAniti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "an"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prAR",
+  "candidates": {
+   "Samsaadhanii": [
+    "prAn"
+   ],
+   "sanskrit_parser": [
+    "prAn",
+    "praan"
+   ],
+   "Sanskrit Heritage": [
+    "prAn"
+   ],
+   "LUT-based": [
+    "prAn"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "hanyate"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prahaRyate",
+  "candidates": {
+   "Samsaadhanii": [
+    "prahanyate"
+   ],
+   "sanskrit_parser": [
+    "prahanyate"
+   ],
+   "Sanskrit Heritage": [
+    "prahanyate"
+   ],
+   "LUT-based": [
+    "prahanyate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "hanvaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prahaRvaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "prahanvaH"
+   ],
+   "sanskrit_parser": [
+    "prahanvaH"
+   ],
+   "Sanskrit Heritage": [
+    "prahanvaH"
+   ],
+   "LUT-based": [
+    "prahanvaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "rakzA",
+   "naH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "rakzARaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "rakzAnaH"
+   ],
+   "sanskrit_parser": [
+    "rakzAnaH"
+   ],
+   "Sanskrit Heritage": [
+    "rakzAnaH"
+   ],
+   "LUT-based": [
+    "rakzAnaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "naH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "praRaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pranaH"
+   ],
+   "sanskrit_parser": [
+    "pranaH"
+   ],
+   "Sanskrit Heritage": [
+    "pranaH"
+   ],
+   "LUT-based": [
+    "pranaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pari",
+   "mAnam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "parimARam",
+  "candidates": {
+   "Samsaadhanii": [
+    "parimAnam"
+   ],
+   "sanskrit_parser": [
+    "parimAnam"
+   ],
+   "Sanskrit Heritage": [
+    "parimAnam"
+   ],
+   "LUT-based": [
+    "parimAnam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "yApanam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prayApaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "prayApanam"
+   ],
+   "sanskrit_parser": [
+    "prayApanam"
+   ],
+   "Sanskrit Heritage": [
+    "prayApanam"
+   ],
+   "LUT-based": [
+    "prayApanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "kopanam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "prakopaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "prakopanam"
+   ],
+   "sanskrit_parser": [
+    "prakopanam"
+   ],
+   "Sanskrit Heritage": [
+    "prakopanam"
+   ],
+   "LUT-based": [
+    "prakopanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "iNKanam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "preNKaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "preNKanam"
+   ],
+   "sanskrit_parser": [
+    "praiRKanam",
+    "preRKanam"
+   ],
+   "Sanskrit Heritage": [
+    "preNKanam"
+   ],
+   "LUT-based": [
+    "preNKanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pra",
+   "nikzaRam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "praRikzaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "pranikzaRam"
+   ],
+   "sanskrit_parser": [
+    "pranikzaRam"
+   ],
+   "Sanskrit Heritage": [
+    "pranikzaRam"
+   ],
+   "LUT-based": [
+    "pranikzaRam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkza",
+   "an"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vfkzAn",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzAn"
+   ],
+   "sanskrit_parser": [
+    "vfkzAn",
+    "vfkzaan"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzAn"
+   ],
+   "LUT-based": [
+    "vfkzAn"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "yaj",
+   "naH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "yajYaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "yaYYaH",
+    "yajYaH"
+   ],
+   "sanskrit_parser": [
+    "yaYnaH",
+    "yajYaH",
+    "yajnaH"
+   ],
+   "Sanskrit Heritage": [
+    "yajnaH"
+   ],
+   "LUT-based": [
+    "yajnaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "dus",
+   "waH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "duzwaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "duzwaH"
+   ],
+   "sanskrit_parser": [
+    "duHwaH",
+    "duzwaH"
+   ],
+   "Sanskrit Heritage": [
+    "duzwaH"
+   ],
+   "LUT-based": [
+    "duzwaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "viz",
+   "nuH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vizRuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "viRnuH",
+    "viqnuH"
+   ],
+   "sanskrit_parser": [
+    "viznuH"
+   ],
+   "Sanskrit Heritage": [
+    "viznuH"
+   ],
+   "LUT-based": [
+    "viznuH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pez",
+   "tA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "pezwA",
+  "candidates": {
+   "Samsaadhanii": [
+    "pewtA"
+   ],
+   "sanskrit_parser": [
+    "peztA"
+   ],
+   "Sanskrit Heritage": [
+    "peztA"
+   ],
+   "LUT-based": [
+    "peztA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ud",
+   "qInaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "uqqInaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "uqqInaH"
+   ],
+   "sanskrit_parser": [
+    "udqInaH",
+    "uqqInaH"
+   ],
+   "Sanskrit Heritage": [
+    "uqqInaH"
+   ],
+   "LUT-based": [
+    "udqInaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kar",
+   "tavyam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "karttavyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "kartavyam"
+   ],
+   "sanskrit_parser": [
+    "kaHtavyam",
+    "kartavyam"
+   ],
+   "Sanskrit Heritage": [
+    "kastavyam"
+   ],
+   "LUT-based": [
+    "kastavyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kar",
+   "tavyam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kartavyam",
+  "candidates": {
+   "Samsaadhanii": [
+    "kartavyam"
+   ],
+   "sanskrit_parser": [
+    "kaHtavyam",
+    "kartavyam"
+   ],
+   "Sanskrit Heritage": [
+    "kastavyam"
+   ],
+   "LUT-based": [
+    "kastavyam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "akzadar",
+   "SaH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "akzadarSaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "akzadarSaH"
+   ],
+   "sanskrit_parser": [
+    "akzadaHzaH",
+    "akzadarzaH"
+   ],
+   "Sanskrit Heritage": [
+    "akzadaHSaH"
+   ],
+   "LUT-based": [
+    "akzadaHSaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfD",
+   "DiH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "vfdDiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfdDiH"
+   ],
+   "sanskrit_parser": [
+    "vfDqiH",
+    "vfQqiH",
+    "vfdqiH",
+    "vfqqiH"
+   ],
+   "Sanskrit Heritage": [
+    "vfDDiH"
+   ],
+   "LUT-based": [
+    "vfDDiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "SaM",
+   "kA"
+  ],
+  "category": "rule_based_internal",
+  "gold": "SaNkA",
+  "candidates": {
+   "Samsaadhanii": [
+    "SaNkA"
+   ],
+   "sanskrit_parser": [
+    "zaM kA",
+    "zaMkA",
+    "zaNkA",
+    "zamkA"
+   ],
+   "Sanskrit Heritage": [
+    "SaNkA"
+   ],
+   "LUT-based": [
+    "SaMkA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ud",
+   "sTAnam"
+  ],
+  "category": "rule_based_internal",
+  "gold": "utTAnam",
+  "candidates": {
+   "Samsaadhanii": [
+    "utsTAnam"
+   ],
+   "sanskrit_parser": [
+    "udswAnam",
+    "utswAnam"
+   ],
+   "Sanskrit Heritage": [
+    "utsTAnam"
+   ],
+   "LUT-based": [
+    "udsTAnam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kfzRar",
+   "DDiH"
+  ],
+  "category": "rule_based_internal",
+  "gold": "kfzRarDiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "kfzRarDDiH"
+   ],
+   "sanskrit_parser": [
+    "kfzRaHqqiH",
+    "kfzRarqqiH",
+    "kfzRarqqqiH",
+    "kfzRo qqiH",
+    "kfzRoqqiH"
+   ],
+   "Sanskrit Heritage": [
+    "kfzRarDDiH"
+   ],
+   "LUT-based": [
+    "kfzRarDDiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sva",
+   "CandaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "svacCandaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "svacCandaH"
+   ],
+   "sanskrit_parser": [
+    "sva cCandaH",
+    "svaCandaH",
+    "svacCandaH"
+   ],
+   "Sanskrit Heritage": [
+    "svacCandaH"
+   ],
+   "LUT-based": [
+    "svacCandaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mA",
+   "Cidat"
+  ],
+  "category": "rule_based_external",
+  "gold": "mAcCidat",
+  "candidates": {
+   "Samsaadhanii": [
+    "mACidat",
+    "mAcCidat"
+   ],
+   "sanskrit_parser": [
+    "mA Cidat",
+    "mA cCidat",
+    "mACidat",
+    "mAcCidat"
+   ],
+   "Sanskrit Heritage": [
+    "mAcCidat"
+   ],
+   "LUT-based": [
+    "mACidat"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "lakzmI",
+   "CAyA"
+  ],
+  "category": "rule_based_external",
+  "gold": "lakzmIcCAyA",
+  "candidates": {
+   "Samsaadhanii": [
+    "lakzmICAyA",
+    "lakzmIcCAyA"
+   ],
+   "sanskrit_parser": [
+    "lakzmI CAyA",
+    "lakzmI cCAyA",
+    "lakzmICAyA",
+    "lakzmIcCAyA"
+   ],
+   "Sanskrit Heritage": [
+    "lakzmIcCAyA"
+   ],
+   "LUT-based": [
+    "lakzmICAyA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prati",
+   "ekaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "pratyekaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pratyekaH"
+   ],
+   "sanskrit_parser": [
+    "pratiekaH",
+    "pratyekaH"
+   ],
+   "Sanskrit Heritage": [
+    "pratyekaH"
+   ],
+   "LUT-based": [
+    "pratyekaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nadI",
+   "atra"
+  ],
+  "category": "rule_based_external",
+  "gold": "nadyatra",
+  "candidates": {
+   "Samsaadhanii": [
+    "nadi  atra",
+    "nadyatra"
+   ],
+   "sanskrit_parser": [
+    "nadIatra",
+    "nadyatra"
+   ],
+   "Sanskrit Heritage": [
+    "nadyatra"
+   ],
+   "LUT-based": [
+    "nadyatra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "maDu",
+   "atra"
+  ],
+  "category": "rule_based_external",
+  "gold": "maDvatra",
+  "candidates": {
+   "Samsaadhanii": [
+    "maDvatra"
+   ],
+   "sanskrit_parser": [
+    "maquatra",
+    "maqvatra"
+   ],
+   "Sanskrit Heritage": [
+    "maDvatra"
+   ],
+   "LUT-based": [
+    "maDvatra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vaDU",
+   "AjYA"
+  ],
+  "category": "rule_based_external",
+  "gold": "vaDvAjYA",
+  "candidates": {
+   "Samsaadhanii": [
+    "vaDu  AjYA",
+    "vaDvAjYA"
+   ],
+   "sanskrit_parser": [
+    "vaqUAjYA",
+    "vaqvAjYA"
+   ],
+   "Sanskrit Heritage": [
+    "vaDvAjYA"
+   ],
+   "LUT-based": [
+    "vaDvAjYA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mAtf",
+   "AjYA"
+  ],
+  "category": "rule_based_external",
+  "gold": "mAtrAjYA",
+  "candidates": {
+   "Samsaadhanii": [
+    "mAtrAjYA"
+   ],
+   "sanskrit_parser": [
+    "mAtfAjYA",
+    "mAtrAjYA"
+   ],
+   "Sanskrit Heritage": [
+    "mAtrAjYA"
+   ],
+   "LUT-based": [
+    "mAtrAjYA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "x",
+   "AkftiH"
+  ],
+  "category": "rule_based_external",
+  "gold": "lAkftiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "x AkftiH"
+   ],
+   "sanskrit_parser": [
+    "xAkftiH"
+   ],
+   "Sanskrit Heritage": [
+    "xAkftiH"
+   ],
+   "LUT-based": [
+    "xAkftiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Pale",
+   "icCA"
+  ],
+  "category": "rule_based_external",
+  "gold": "PalayicCA",
+  "candidates": {
+   "Samsaadhanii": [
+    "Pala  icCA",
+    "PalayicCA"
+   ],
+   "sanskrit_parser": [
+    "Pala icCA",
+    "PalaicCA",
+    "PalayicCA",
+    "PaleicCA"
+   ],
+   "Sanskrit Heritage": [
+    "Pala"
+   ],
+   "LUT-based": [
+    "PalaicCA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tasmE",
+   "etat"
+  ],
+  "category": "rule_based_external",
+  "gold": "tasmAyetat",
+  "candidates": {
+   "Samsaadhanii": [
+    "tasmA  etat",
+    "tasmAyetat"
+   ],
+   "sanskrit_parser": [
+    "tasmA etat",
+    "tasmAetat",
+    "tasmAyetat",
+    "tasmEetat"
+   ],
+   "Sanskrit Heritage": [
+    "tasmA"
+   ],
+   "LUT-based": [
+    "tasmAetat"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tO",
+   "ekadA"
+  ],
+  "category": "rule_based_external",
+  "gold": "tAvekadA",
+  "candidates": {
+   "Samsaadhanii": [
+    "tA  ekadA",
+    "tAvekadA"
+   ],
+   "sanskrit_parser": [
+    "tA ekadA",
+    "tAekadA",
+    "tAvekadA",
+    "tOekadA"
+   ],
+   "Sanskrit Heritage": [
+    "tAvekadA"
+   ],
+   "LUT-based": [
+    "tAvekadA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "yUtiH"
+  ],
+  "category": "rule_based_external",
+  "gold": "gavyUtiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavyUtiH"
+   ],
+   "sanskrit_parser": [
+    "gaHyUtiH",
+    "go yUtiH",
+    "goyUtiH"
+   ],
+   "Sanskrit Heritage": [
+    "goyUtiH"
+   ],
+   "LUT-based": [
+    "goyUtiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kas",
+   "asicat"
+  ],
+  "category": "rule_based_external",
+  "gold": "ko'sicat",
+  "candidates": {
+   "Samsaadhanii": [
+    "kaH  asicat",
+    "ko'sicat"
+   ],
+   "sanskrit_parser": [
+    "kaHasicat",
+    "ko'sicat",
+    "kosicat"
+   ],
+   "Sanskrit Heritage": [
+    "ko'sicat"
+   ],
+   "LUT-based": [
+    "ko'sicat"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "deva",
+   "indraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "devendraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "devendraH"
+   ],
+   "sanskrit_parser": [
+    "devaindraH",
+    "devendraH"
+   ],
+   "Sanskrit Heritage": [
+    "devendraH"
+   ],
+   "LUT-based": [
+    "devendraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "para",
+   "upakAraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "paropakAraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "paropakAraH"
+   ],
+   "sanskrit_parser": [
+    "paraupakAraH",
+    "paropakAraH"
+   ],
+   "Sanskrit Heritage": [
+    "paropakAraH"
+   ],
+   "LUT-based": [
+    "paropakAraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "deva",
+   "fziH"
+  ],
+  "category": "rule_based_external",
+  "gold": "devarziH",
+  "candidates": {
+   "Samsaadhanii": [
+    "deva  fziH",
+    "devarziH"
+   ],
+   "sanskrit_parser": [
+    "deva fziH",
+    "devafziH",
+    "devarziH"
+   ],
+   "Sanskrit Heritage": [
+    "devarziH"
+   ],
+   "LUT-based": [
+    "devarziH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tava",
+   "xkAraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "tavalkAraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "tava  xkAraH",
+    "tavalkAraH"
+   ],
+   "sanskrit_parser": [
+    "tavalkAraH",
+    "tavaxkAraH"
+   ],
+   "Sanskrit Heritage": [
+    "tavaxkAraH"
+   ],
+   "LUT-based": [
+    "tavalkAraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "atra",
+   "ekaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "atrEkaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "atrEkaH"
+   ],
+   "sanskrit_parser": [
+    "atrEkaH",
+    "atraekaH"
+   ],
+   "Sanskrit Heritage": [
+    "atrEkaH"
+   ],
+   "LUT-based": [
+    "atrEkaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "deva",
+   "ESvaryam"
+  ],
+  "category": "rule_based_external",
+  "gold": "devESvaryam",
+  "candidates": {
+   "Samsaadhanii": [
+    "devESvaryam"
+   ],
+   "sanskrit_parser": [
+    "devESvaryam",
+    "devaESvaryam"
+   ],
+   "Sanskrit Heritage": [
+    "devESvaryam"
+   ],
+   "LUT-based": [
+    "devESvaryam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "taRqula",
+   "odanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "taRqulOdanam",
+  "candidates": {
+   "Samsaadhanii": [
+    "taRqulOdanam"
+   ],
+   "sanskrit_parser": [
+    "taRqulOdanam",
+    "taRqulaodanam"
+   ],
+   "Sanskrit Heritage": [
+    "taRqulOdanam"
+   ],
+   "LUT-based": [
+    "taRqulOdanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "deva",
+   "OdAryam"
+  ],
+  "category": "rule_based_external",
+  "gold": "devOdAryam",
+  "candidates": {
+   "Samsaadhanii": [
+    "devOdAryam"
+   ],
+   "sanskrit_parser": [
+    "devOdAryam",
+    "devaOdAryam"
+   ],
+   "Sanskrit Heritage": [
+    "devOdAryam"
+   ],
+   "LUT-based": [
+    "devOdAryam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "prazWa",
+   "UhaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "prazWOhaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "prazWOhaH"
+   ],
+   "sanskrit_parser": [
+    "prazWaUhaH",
+    "prazWohaH"
+   ],
+   "Sanskrit Heritage": [
+    "prazWohaH"
+   ],
+   "LUT-based": [
+    "prazWohaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "viSva",
+   "UhaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "viSvOhaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "viSvOhaH"
+   ],
+   "sanskrit_parser": [
+    "vizvaUhaH",
+    "vizvohaH"
+   ],
+   "Sanskrit Heritage": [
+    "viSvohaH"
+   ],
+   "LUT-based": [
+    "viSvohaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "akza",
+   "UhinI"
+  ],
+  "category": "rule_based_external",
+  "gold": "akzOhiRI",
+  "candidates": {
+   "Samsaadhanii": [
+    "akzOhiRI"
+   ],
+   "sanskrit_parser": [
+    "akzOhiRI",
+    "akzaUhinI",
+    "akzohinI"
+   ],
+   "Sanskrit Heritage": [
+    "akzohinI"
+   ],
+   "LUT-based": [
+    "akzohinI"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sva",
+   "IraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "svEraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "svEraH"
+   ],
+   "sanskrit_parser": [
+    "svaIraH",
+    "sveraH"
+   ],
+   "Sanskrit Heritage": [
+    "sveraH"
+   ],
+   "LUT-based": [
+    "sveraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Saka",
+   "anDuH"
+  ],
+  "category": "rule_based_external",
+  "gold": "SakanDuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "SakanDuH"
+   ],
+   "sanskrit_parser": [
+    "zakAnquH",
+    "zakaanquH"
+   ],
+   "Sanskrit Heritage": [
+    "SakAnDuH"
+   ],
+   "LUT-based": [
+    "SakAnDuH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "manas",
+   "IzA"
+  ],
+  "category": "rule_based_external",
+  "gold": "manIzA",
+  "candidates": {
+   "Samsaadhanii": [
+    "manIzA"
+   ],
+   "sanskrit_parser": [
+    "mana ISA",
+    "manaHISA",
+    "manaISA"
+   ],
+   "Sanskrit Heritage": [
+    "mana"
+   ],
+   "LUT-based": [
+    "manaIzA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kula",
+   "awA"
+  ],
+  "category": "rule_based_external",
+  "gold": "kulawA",
+  "candidates": {
+   "Samsaadhanii": [
+    "kulawA"
+   ],
+   "sanskrit_parser": [
+    "kulAwA",
+    "kulaawA"
+   ],
+   "Sanskrit Heritage": [
+    "kulAwA"
+   ],
+   "LUT-based": [
+    "kulAwA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sIma",
+   "antaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "sImantaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "sImAntaH"
+   ],
+   "sanskrit_parser": [
+    "sImAntaH",
+    "sImaantaH"
+   ],
+   "Sanskrit Heritage": [
+    "sImAntaH"
+   ],
+   "LUT-based": [
+    "sImAntaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sAra",
+   "aNgaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "sAraNgaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "sAraNgaH"
+   ],
+   "sanskrit_parser": [
+    "sArANgaH",
+    "sAraaNgaH"
+   ],
+   "Sanskrit Heritage": [
+    "sArANgaH"
+   ],
+   "LUT-based": [
+    "sArANgaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sTUla",
+   "otuH"
+  ],
+  "category": "rule_based_external",
+  "gold": "sTUlotuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "sTUlOtuH",
+    "sTUlotuH"
+   ],
+   "sanskrit_parser": [
+    "swUlOtuH",
+    "swUlaotuH"
+   ],
+   "Sanskrit Heritage": [
+    "sTUlOtuH"
+   ],
+   "LUT-based": [
+    "sTUlOtuH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "bimba",
+   "ozWaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "bimbozWaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "bimbOzWaH",
+    "bimbozWaH"
+   ],
+   "sanskrit_parser": [
+    "bimbOzWaH",
+    "bimbaozWaH"
+   ],
+   "Sanskrit Heritage": [
+    "bimbOzWaH"
+   ],
+   "LUT-based": [
+    "bimbOzWaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "hima",
+   "AlayaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "himAlayaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "himAlayaH"
+   ],
+   "sanskrit_parser": [
+    "himAlayaH",
+    "himaAlayaH"
+   ],
+   "Sanskrit Heritage": [
+    "himAlayaH"
+   ],
+   "LUT-based": [
+    "himAlayaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "giri",
+   "ISaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "girISaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "girISaH"
+   ],
+   "sanskrit_parser": [
+    "girIzaH",
+    "giriIzaH"
+   ],
+   "Sanskrit Heritage": [
+    "girISaH"
+   ],
+   "LUT-based": [
+    "girISaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vizRu",
+   "udayaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "vizRUdayaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vizRUdayaH"
+   ],
+   "sanskrit_parser": [
+    "viSfuudayaH"
+   ],
+   "Sanskrit Heritage": [
+    "vizRUdayaH"
+   ],
+   "LUT-based": [
+    "vizRUdayaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "hotf",
+   "fkAraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "hotFkAraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "hotFkAraH",
+    "hotf  fkAraH",
+    "hotfkAraH"
+   ],
+   "sanskrit_parser": [
+    "hotFkAraH",
+    "hotf fkAraH",
+    "hotffkAraH"
+   ],
+   "Sanskrit Heritage": [
+    "hotFkAraH"
+   ],
+   "LUT-based": [
+    "hotFkAraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sevate",
+   "aham"
+  ],
+  "category": "rule_based_external",
+  "gold": "sevate'ham",
+  "candidates": {
+   "Samsaadhanii": [
+    "sevate'ham"
+   ],
+   "sanskrit_parser": [
+    "sevate'ham",
+    "sevateaham",
+    "sevateham"
+   ],
+   "Sanskrit Heritage": [
+    "sevate'ham"
+   ],
+   "LUT-based": [
+    "sevate'ham"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "loko",
+   "ayam"
+  ],
+  "category": "rule_based_external",
+  "gold": "loko'yam",
+  "candidates": {
+   "Samsaadhanii": [
+    "loko'yam"
+   ],
+   "sanskrit_parser": [
+    "lokaHayam",
+    "loko'yam",
+    "lokoyam"
+   ],
+   "Sanskrit Heritage": [
+    "loko'yam"
+   ],
+   "LUT-based": [
+    "lokoayam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "puruzar.hasati"
+  ],
+  "category": "rule_based_external",
+  "gold": "puruzo hasati",
+  "candidates": {
+   "Samsaadhanii": [
+    "puruzar.hasati"
+   ],
+   "sanskrit_parser": [
+    "puruzar.hasati"
+   ],
+   "Sanskrit Heritage": [
+    "puruzar.hasati"
+   ],
+   "LUT-based": [
+    "puruzar.hasati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "agram"
+  ],
+  "category": "rule_based_external",
+  "gold": "gavAgram",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavAgram",
+    "go agram",
+    "go'gram"
+   ],
+   "sanskrit_parser": [
+    "gaHagram",
+    "go'gram",
+    "gogram"
+   ],
+   "Sanskrit Heritage": [
+    "go'gram"
+   ],
+   "LUT-based": [
+    "goagram"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "indraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "gavendraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "gavendraH"
+   ],
+   "sanskrit_parser": [
+    "ga indraH",
+    "gaHindraH",
+    "gaindraH"
+   ],
+   "Sanskrit Heritage": [
+    "ga"
+   ],
+   "LUT-based": [
+    "goindraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kumArI",
+   "atra"
+  ],
+  "category": "rule_based_external",
+  "gold": "kumAri atra",
+  "candidates": {
+   "Samsaadhanii": [
+    "kumAri  atra",
+    "kumAryatra"
+   ],
+   "sanskrit_parser": [
+    "kumArIatra",
+    "kumAryatra"
+   ],
+   "Sanskrit Heritage": [
+    "kumAryatra"
+   ],
+   "LUT-based": [
+    "kumAryatra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "brahmA",
+   "fziH"
+  ],
+  "category": "rule_based_external",
+  "gold": "brahmafziH",
+  "candidates": {
+   "Samsaadhanii": [
+    "brahma  fziH",
+    "brahmarziH"
+   ],
+   "sanskrit_parser": [
+    "brahmAfziH",
+    "brahma fziH",
+    "brahmafziH",
+    "brahmarziH"
+   ],
+   "Sanskrit Heritage": [
+    "brahmarziH"
+   ],
+   "LUT-based": [
+    "brahmarziH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ezaH",
+   "dadAti"
+  ],
+  "category": "rule_based_external",
+  "gold": "eza dadAti",
+  "candidates": {
+   "Samsaadhanii": [
+    "eza dadAti"
+   ],
+   "sanskrit_parser": [
+    "eSaHdadAti",
+    "eSo dadAti",
+    "eSodadAti"
+   ],
+   "Sanskrit Heritage": [
+    "ezodadAti"
+   ],
+   "LUT-based": [
+    "ezaHdadAti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "saH",
+   "eza dASaraTI rAmaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "sEza dASaraTI rAmaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "sa  eza dASaraTI rAmaH",
+    "sayeza dASaraTI rAmaH"
+   ],
+   "sanskrit_parser": [
+    "sa eSa dAzarawI rAmaH",
+    "saHeSa dAzarawI rAmaH",
+    "saeSa dAzarawI rAmaH"
+   ],
+   "Sanskrit Heritage": [
+    "sa"
+   ],
+   "LUT-based": [
+    "saHeza dASaraTI rAmaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ku",
+   "tumburu"
+  ],
+  "category": "rule_based_external",
+  "gold": "kustumburu",
+  "candidates": {
+   "Samsaadhanii": [
+    "kutumburu"
+   ],
+   "sanskrit_parser": [
+    "kutumburu"
+   ],
+   "Sanskrit Heritage": [
+    "kutumburu"
+   ],
+   "LUT-based": [
+    "kutumburu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "pada"
+  ],
+  "category": "rule_based_external",
+  "gold": "gozpada",
+  "candidates": {
+   "Samsaadhanii": [
+    "gopada"
+   ],
+   "sanskrit_parser": [
+    "gaH pada",
+    "gaHpada"
+   ],
+   "Sanskrit Heritage": [
+    "gopada"
+   ],
+   "LUT-based": [
+    "gopada"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "su",
+   "candraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "suScandra:",
+  "candidates": {
+   "Samsaadhanii": [
+    "sucandraH"
+   ],
+   "sanskrit_parser": [
+    "sucandraH"
+   ],
+   "Sanskrit Heritage": [
+    "sucandraH"
+   ],
+   "LUT-based": [
+    "sucandraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "hari",
+   "candra"
+  ],
+  "category": "rule_based_external",
+  "gold": "hariScandra",
+  "candidates": {
+   "Samsaadhanii": [
+    "haricandra"
+   ],
+   "sanskrit_parser": [
+    "haricandra"
+   ],
+   "Sanskrit Heritage": [
+    "haricandra"
+   ],
+   "LUT-based": [
+    "haricandra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aja",
+   "tunda"
+  ],
+  "category": "rule_based_external",
+  "gold": "ajastunda",
+  "candidates": {
+   "Samsaadhanii": [
+    "ajatunda"
+   ],
+   "sanskrit_parser": [
+    "ajatunda"
+   ],
+   "Sanskrit Heritage": [
+    "ajatunda"
+   ],
+   "LUT-based": [
+    "ajatunda"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kAra",
+   "kara"
+  ],
+  "category": "rule_based_external",
+  "gold": "kAraskara",
+  "candidates": {
+   "Samsaadhanii": [
+    "kArakara"
+   ],
+   "sanskrit_parser": [
+    "kArakara"
+   ],
+   "Sanskrit Heritage": [
+    "kArakara"
+   ],
+   "LUT-based": [
+    "kArakara"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pAra",
+   "kara"
+  ],
+  "category": "rule_based_external",
+  "gold": "pAraskara",
+  "candidates": {
+   "Samsaadhanii": [
+    "pArakara"
+   ],
+   "sanskrit_parser": [
+    "pArakara"
+   ],
+   "Sanskrit Heritage": [
+    "pArakara"
+   ],
+   "LUT-based": [
+    "pArakara"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mahAn",
+   "asi"
+  ],
+  "category": "rule_based_external",
+  "gold": "mahA~ asi",
+  "candidates": {
+   "Samsaadhanii": [
+    "mahAnasi"
+   ],
+   "sanskrit_parser": [
+    "mahAnasi"
+   ],
+   "Sanskrit Heritage": [
+    "mahAnasi"
+   ],
+   "LUT-based": [
+    "mahAnasi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tasmin",
+   "tarO"
+  ],
+  "category": "rule_based_external",
+  "gold": "tasmiMstarO",
+  "candidates": {
+   "Samsaadhanii": [
+    "tasmiMstarO",
+    "tasmi~starO"
+   ],
+   "sanskrit_parser": [
+    "tasmiMstarO",
+    "tasmintarO",
+    "tasmi~starO"
+   ],
+   "Sanskrit Heritage": [
+    "tasmiMstarO"
+   ],
+   "LUT-based": [
+    "tasmiMstarO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tasmin",
+   "tvA"
+  ],
+  "category": "rule_based_external",
+  "gold": "tasmi~s tvA",
+  "candidates": {
+   "Samsaadhanii": [
+    "tasmiMstvA",
+    "tasmi~stvA"
+   ],
+   "sanskrit_parser": [
+    "tasmiMstvA",
+    "tasmintvA",
+    "tasmi~stvA"
+   ],
+   "Sanskrit Heritage": [
+    "tasmiMstvA"
+   ],
+   "LUT-based": [
+    "tasmiMstvA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mahAn",
+   "indra"
+  ],
+  "category": "rule_based_external",
+  "gold": "mahA~ indra",
+  "candidates": {
+   "Samsaadhanii": [
+    "mahAnindra"
+   ],
+   "sanskrit_parser": [
+    "mahAnindra"
+   ],
+   "Sanskrit Heritage": [
+    "mahAnindra"
+   ],
+   "LUT-based": [
+    "mahAnindra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nFn",
+   "pAhi"
+  ],
+  "category": "rule_based_external",
+  "gold": "nF~H pAhi",
+  "candidates": {
+   "Samsaadhanii": [
+    "nFMHpAhi",
+    "nFMVpAhi",
+    "nFnpAhi",
+    "nF~HpAhi",
+    "nF~VpAhi"
+   ],
+   "sanskrit_parser": [
+    "nFnpAhi"
+   ],
+   "Sanskrit Heritage": [
+    "nFnpAhi"
+   ],
+   "LUT-based": [
+    "nFnpAhi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "nFn",
+   "pAhi"
+  ],
+  "category": "rule_based_external",
+  "gold": "nFMH pAhi",
+  "candidates": {
+   "Samsaadhanii": [
+    "nFMHpAhi",
+    "nFMVpAhi",
+    "nFnpAhi",
+    "nF~HpAhi",
+    "nF~VpAhi"
+   ],
+   "sanskrit_parser": [
+    "nFnpAhi"
+   ],
+   "Sanskrit Heritage": [
+    "nFnpAhi"
+   ],
+   "LUT-based": [
+    "nFnpAhi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kAn",
+   "kAn"
+  ],
+  "category": "rule_based_external",
+  "gold": "kA~skAn",
+  "candidates": {
+   "Samsaadhanii": [
+    "kAMskAn",
+    "kA~skAn"
+   ],
+   "sanskrit_parser": [
+    "kAnkAn"
+   ],
+   "Sanskrit Heritage": [
+    "kAnkAn"
+   ],
+   "LUT-based": [
+    "kAnkAn"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "punar",
+   "ramate"
+  ],
+  "category": "rule_based_external",
+  "gold": "punA ramate",
+  "candidates": {
+   "Samsaadhanii": [
+    "punA  ramate"
+   ],
+   "sanskrit_parser": [
+    "punA ramate",
+    "punAramate",
+    "punaHramate",
+    "punarramate",
+    "punarrramate",
+    "puno ramate",
+    "punoramate"
+   ],
+   "Sanskrit Heritage": [
+    "punAramate"
+   ],
+   "LUT-based": [
+    "punAramate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzar",
+   "tarati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzastarati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzartarati"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHtarati",
+    "vfkzartarati"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzastarati"
+   ],
+   "LUT-based": [
+    "vfkzastarati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Bor",
+   "atra"
+  ],
+  "category": "rule_based_external",
+  "gold": "Bo atra",
+  "candidates": {
+   "Samsaadhanii": [
+    "Boratra"
+   ],
+   "sanskrit_parser": [
+    "BoHatra",
+    "Bor atra",
+    "Boratra"
+   ],
+   "Sanskrit Heritage": [
+    "Boratra"
+   ],
+   "LUT-based": [
+    "Boratra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kay",
+   "Aste"
+  ],
+  "category": "rule_based_external",
+  "gold": "ka Aste",
+  "candidates": {
+   "Samsaadhanii": [
+    "kayAste"
+   ],
+   "sanskrit_parser": [
+    "kayAste"
+   ],
+   "Sanskrit Heritage": [
+    "kayAste"
+   ],
+   "LUT-based": [
+    "kayAste"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Boy",
+   "idam"
+  ],
+  "category": "rule_based_external",
+  "gold": "Bo idam",
+  "candidates": {
+   "Samsaadhanii": [
+    "Boyidam"
+   ],
+   "sanskrit_parser": [
+    "Boyidam"
+   ],
+   "Sanskrit Heritage": [
+    "Boyidam"
+   ],
+   "LUT-based": [
+    "Boyidam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Bagoy",
+   "hasati"
+  ],
+  "category": "rule_based_external",
+  "gold": "Bago hasati",
+  "candidates": {
+   "Samsaadhanii": [
+    "Bagoyhasati"
+   ],
+   "sanskrit_parser": [
+    "Bagoyhasati"
+   ],
+   "Sanskrit Heritage": [
+    "Bagoyhasati"
+   ],
+   "LUT-based": [
+    "Bagoyhasati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vanam",
+   "gacCati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vanaM gacCati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vanaM  gacCati",
+    "vanaNgacCati"
+   ],
+   "sanskrit_parser": [
+    "vanaM gacCati",
+    "vanaMgacCati",
+    "vanaNgacCati",
+    "vanamgacCati"
+   ],
+   "Sanskrit Heritage": [
+    "vanaNgacCati"
+   ],
+   "LUT-based": [
+    "vanaMgacCati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kaTam",
+   "hnute"
+  ],
+  "category": "rule_based_external",
+  "gold": "kaTanhnute",
+  "candidates": {
+   "Samsaadhanii": [
+    "kaTaM hnute",
+    "kaTan hnute"
+   ],
+   "sanskrit_parser": [
+    "kawaM hnute",
+    "kawaMhnute",
+    "kawamhnute"
+   ],
+   "Sanskrit Heritage": [
+    "kaTaMhnute"
+   ],
+   "LUT-based": [
+    "kaTaMhnute"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "san",
+   "SamBuH"
+  ],
+  "category": "rule_based_external",
+  "gold": "saYcCamBuH",
+  "candidates": {
+   "Samsaadhanii": [
+    "saYCamBuH",
+    "saYSamBuH",
+    "saYcCamBuH",
+    "saYcSamBuH"
+   ],
+   "sanskrit_parser": [
+    "saY CamBuH",
+    "saY cCamBuH",
+    "saYCamBuH",
+    "saYSamBuH",
+    "saYcCamBuH",
+    "san SamBuH",
+    "sanSamBuH"
+   ],
+   "Sanskrit Heritage": [
+    "saYCamBuH"
+   ],
+   "LUT-based": [
+    "saYSamBuH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pratyaN",
+   "AtmA"
+  ],
+  "category": "rule_based_external",
+  "gold": "pratyaNNAtmA",
+  "candidates": {
+   "Samsaadhanii": [
+    "pratyaNNAtmA"
+   ],
+   "sanskrit_parser": [
+    "pratyaRAtmA",
+    "pratyaRRAtmA"
+   ],
+   "Sanskrit Heritage": [
+    "pratyaNNAtmA"
+   ],
+   "LUT-based": [
+    "pratyaNAtmA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Samu",
+   "astu"
+  ],
+  "category": "rule_based_external",
+  "gold": "Samvastu",
+  "candidates": {
+   "Samsaadhanii": [
+    "Samvastu"
+   ],
+   "sanskrit_parser": [
+    "zamuastu",
+    "zamvastu"
+   ],
+   "Sanskrit Heritage": [
+    "Samvastu"
+   ],
+   "LUT-based": [
+    "Samvastu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzaH",
+   "tarati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzastarati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzastarati"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHtarati",
+    "vfkzastarati"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzastarati"
+   ],
+   "LUT-based": [
+    "vfkzaHtarati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzaH",
+   "Sete"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzaSSete",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzaH  Sete",
+    "vfkzaSSete"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHzete",
+    "vfkzazzete"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzaHSete"
+   ],
+   "LUT-based": [
+    "vfkzaHSete"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "payaH",
+   "pASam"
+  ],
+  "category": "rule_based_external",
+  "gold": "payaspASam",
+  "candidates": {
+   "Samsaadhanii": [
+    "payaH  pASam",
+    "payaVpASam"
+   ],
+   "sanskrit_parser": [
+    "payaH pAzam",
+    "payaHpAzam"
+   ],
+   "Sanskrit Heritage": [
+    "payaHpASam"
+   ],
+   "LUT-based": [
+    "payaHpASam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sarpiH",
+   "pASam"
+  ],
+  "category": "rule_based_external",
+  "gold": "sarpizpASam",
+  "candidates": {
+   "Samsaadhanii": [
+    "sarpiiH pASam",
+    "sarpiiVpASam",
+    "sarpiizpASam"
+   ],
+   "sanskrit_parser": [
+    "sarpiH pAzam",
+    "sarpiHpAzam"
+   ],
+   "Sanskrit Heritage": [
+    "sarpiHpASam"
+   ],
+   "LUT-based": [
+    "sarpiHpASam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "namaH",
+   "karttA"
+  ],
+  "category": "rule_based_external",
+  "gold": "namaskarttA",
+  "candidates": {
+   "Samsaadhanii": [
+    "namaskarttA"
+   ],
+   "sanskrit_parser": [
+    "namaH karttA",
+    "namaHkarttA"
+   ],
+   "Sanskrit Heritage": [
+    "namaHkarttA"
+   ],
+   "LUT-based": [
+    "namaHkarttA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "AviH",
+   "kftam"
+  ],
+  "category": "rule_based_external",
+  "gold": "Avizkftam",
+  "candidates": {
+   "Samsaadhanii": [
+    "AviiH kftam",
+    "AviiZkftam",
+    "Aviizkftam"
+   ],
+   "sanskrit_parser": [
+    "AviH kftam",
+    "AviHkftam"
+   ],
+   "Sanskrit Heritage": [
+    "AviHkftam"
+   ],
+   "LUT-based": [
+    "AviHkftam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tiraH",
+   "karoti"
+  ],
+  "category": "rule_based_external",
+  "gold": "tiraskaroti",
+  "candidates": {
+   "Samsaadhanii": [
+    "tiraH karoti",
+    "tiraskaroti"
+   ],
+   "sanskrit_parser": [
+    "tiraH karoti",
+    "tiraHkaroti"
+   ],
+   "Sanskrit Heritage": [
+    "tiraHkaroti"
+   ],
+   "LUT-based": [
+    "tiraHkaroti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "dviH",
+   "karoti"
+  ],
+  "category": "rule_based_external",
+  "gold": "dvizkaroti",
+  "candidates": {
+   "Samsaadhanii": [
+    "dviiH karoti",
+    "dviiZkaroti",
+    "dviizkaroti"
+   ],
+   "sanskrit_parser": [
+    "dviH karoti",
+    "dviHkaroti"
+   ],
+   "Sanskrit Heritage": [
+    "dviHkaroti"
+   ],
+   "LUT-based": [
+    "dviHkaroti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sarpiH",
+   "karoti"
+  ],
+  "category": "rule_based_external",
+  "gold": "sarpizkaroti",
+  "candidates": {
+   "Samsaadhanii": [
+    "sarpiiH karoti",
+    "sarpiiZkaroti",
+    "sarpiizkaroti"
+   ],
+   "sanskrit_parser": [
+    "sarpiH karoti",
+    "sarpiHkaroti"
+   ],
+   "Sanskrit Heritage": [
+    "sarpiHkaroti"
+   ],
+   "LUT-based": [
+    "sarpiHkaroti"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "DanuH",
+   "Palam"
+  ],
+  "category": "rule_based_external",
+  "gold": "DanuzPalam",
+  "candidates": {
+   "Samsaadhanii": [
+    "DanuiH Palam",
+    "DanuiVPalam",
+    "DanuizPalam"
+   ],
+   "sanskrit_parser": [
+    "qanuH Palam",
+    "qanuHPalam"
+   ],
+   "Sanskrit Heritage": [
+    "DanuHPalam"
+   ],
+   "LUT-based": [
+    "DanuHPalam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ayaH",
+   "kAraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "ayaskAraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "ayaH  kAraH",
+    "ayaZkAraH"
+   ],
+   "sanskrit_parser": [
+    "ayaH kAraH",
+    "ayaHkAraH"
+   ],
+   "Sanskrit Heritage": [
+    "ayaHkAraH"
+   ],
+   "LUT-based": [
+    "ayaHkAraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aDas",
+   "padam"
+  ],
+  "category": "rule_based_external",
+  "gold": "aDaspadam",
+  "candidates": {
+   "Samsaadhanii": [
+    "aDaH  padam"
+   ],
+   "sanskrit_parser": [
+    "aqaH padam",
+    "aqaHpadam"
+   ],
+   "Sanskrit Heritage": [
+    "aDaHpadam"
+   ],
+   "LUT-based": [
+    "aDaHpadam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ayaH",
+   "pAtram"
+  ],
+  "category": "rule_based_external",
+  "gold": "ayaspAtram",
+  "candidates": {
+   "Samsaadhanii": [
+    "ayaH  pAtram",
+    "ayaVpAtram"
+   ],
+   "sanskrit_parser": [
+    "ayaH pAtram",
+    "ayaHpAtram"
+   ],
+   "Sanskrit Heritage": [
+    "ayaHpAtram"
+   ],
+   "LUT-based": [
+    "ayaHpAtram"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "payaH",
+   "karati"
+  ],
+  "category": "rule_based_external",
+  "gold": "payaskarati",
+  "candidates": {
+   "Samsaadhanii": [
+    "payaH  karati",
+    "payaZkarati"
+   ],
+   "sanskrit_parser": [
+    "payaH karati",
+    "payaHkarati"
+   ],
+   "Sanskrit Heritage": [
+    "payaHkarati"
+   ],
+   "LUT-based": [
+    "payaHkarati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mahaH",
+   "pari"
+  ],
+  "category": "rule_based_external",
+  "gold": "mahaspari",
+  "candidates": {
+   "Samsaadhanii": [
+    "mahaH  pari",
+    "mahaVpari"
+   ],
+   "sanskrit_parser": [
+    "mahaH pari",
+    "mahaHpari"
+   ],
+   "Sanskrit Heritage": [
+    "mahaHpari"
+   ],
+   "LUT-based": [
+    "mahaHpari"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "divaH",
+   "pAtu"
+  ],
+  "category": "rule_based_external",
+  "gold": "divaspAtu",
+  "candidates": {
+   "Samsaadhanii": [
+    "divaH  pAtu",
+    "divaVpAtu"
+   ],
+   "sanskrit_parser": [
+    "divaH pAtu",
+    "divaHpAtu"
+   ],
+   "Sanskrit Heritage": [
+    "divaHpAtu"
+   ],
+   "LUT-based": [
+    "divaHpAtu"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tamasaH",
+   "pAram"
+  ],
+  "category": "rule_based_external",
+  "gold": "tamasaspAram",
+  "candidates": {
+   "Samsaadhanii": [
+    "tamasaH  pAram",
+    "tamasaVpAram"
+   ],
+   "sanskrit_parser": [
+    "tamasaH pAram",
+    "tamasaHpAram"
+   ],
+   "Sanskrit Heritage": [
+    "tamasaHpAram"
+   ],
+   "LUT-based": [
+    "tamasaHpAram"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "iqAyAH",
+   "patiH"
+  ],
+  "category": "rule_based_external",
+  "gold": "iqAyAspatiH",
+  "candidates": {
+   "Samsaadhanii": [
+    "iqAyAH  patiH",
+    "iqAyAVpatiH"
+   ],
+   "sanskrit_parser": [
+    "iqAyAH patiH",
+    "iqAyAHpatiH"
+   ],
+   "Sanskrit Heritage": [
+    "iqAyAHpatiH"
+   ],
+   "LUT-based": [
+    "iqAyAHpatiH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "aNguli",
+   "saNga"
+  ],
+  "category": "rule_based_external",
+  "gold": "aNgulizaNga",
+  "candidates": {
+   "Samsaadhanii": [
+    "aNgulisaNga"
+   ],
+   "sanskrit_parser": [
+    "aNgulisaNga"
+   ],
+   "Sanskrit Heritage": [
+    "aNgulisaNga"
+   ],
+   "LUT-based": [
+    "aNgulisaNga"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "BIru",
+   "sTAnam"
+  ],
+  "category": "rule_based_external",
+  "gold": "BIruzWAnam",
+  "candidates": {
+   "Samsaadhanii": [
+    "BIrusTAnam"
+   ],
+   "sanskrit_parser": [
+    "BIruswAnam"
+   ],
+   "Sanskrit Heritage": [
+    "BIrusTAnam"
+   ],
+   "LUT-based": [
+    "BIrusTAnam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agni",
+   "stut"
+  ],
+  "category": "rule_based_external",
+  "gold": "agnizwut",
+  "candidates": {
+   "Samsaadhanii": [
+    "agnistut"
+   ],
+   "sanskrit_parser": [
+    "agnistut"
+   ],
+   "Sanskrit Heritage": [
+    "agnistut"
+   ],
+   "LUT-based": [
+    "agnistut"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Ayu",
+   "stomaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "AyuzwomaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "AyustomaH"
+   ],
+   "sanskrit_parser": [
+    "AyustomaH"
+   ],
+   "Sanskrit Heritage": [
+    "AyustomaH"
+   ],
+   "LUT-based": [
+    "AyustomaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mAtf",
+   "svasA"
+  ],
+  "category": "rule_based_external",
+  "gold": "mAtfzvasA",
+  "candidates": {
+   "Samsaadhanii": [
+    "mAtfsvasA"
+   ],
+   "sanskrit_parser": [
+    "mAtfsvasA"
+   ],
+   "Sanskrit Heritage": [
+    "mAtfsvasA"
+   ],
+   "LUT-based": [
+    "mAtfsvasA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "mAtur",
+   "svasA"
+  ],
+  "category": "rule_based_external",
+  "gold": "mAtuHzvasA",
+  "candidates": {
+   "Samsaadhanii": [
+    "mAtursvasA"
+   ],
+   "sanskrit_parser": [
+    "mAtuHsvasA",
+    "mAtursvasA"
+   ],
+   "Sanskrit Heritage": [
+    "mAtuHsvasA"
+   ],
+   "LUT-based": [
+    "mAtuHsvasA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "yuDi",
+   "sTiraH"
+  ],
+  "category": "rule_based_external",
+  "gold": "yuDizWiraH",
+  "candidates": {
+   "Samsaadhanii": [
+    "yuDisTiraH"
+   ],
+   "sanskrit_parser": [
+    "yuqiswiraH"
+   ],
+   "Sanskrit Heritage": [
+    "yuDisTiraH"
+   ],
+   "LUT-based": [
+    "yuDisTiraH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agni",
+   "sTaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "agnizWaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "agnisTaH"
+   ],
+   "sanskrit_parser": [
+    "agniswaH"
+   ],
+   "Sanskrit Heritage": [
+    "agnisTaH"
+   ],
+   "LUT-based": [
+    "agnisTaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "su",
+   "sAma"
+  ],
+  "category": "rule_based_external",
+  "gold": "suzAma",
+  "candidates": {
+   "Samsaadhanii": [
+    "susAma"
+   ],
+   "sanskrit_parser": [
+    "susAma"
+   ],
+   "Sanskrit Heritage": [
+    "susAma"
+   ],
+   "LUT-based": [
+    "susAma"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sarpis",
+   "taram"
+  ],
+  "category": "rule_based_external",
+  "gold": "sarpizwaram",
+  "candidates": {
+   "Samsaadhanii": [
+    "sarpiH  taram"
+   ],
+   "sanskrit_parser": [
+    "sarpiHtaram",
+    "sarpistaram"
+   ],
+   "Sanskrit Heritage": [
+    "sarpistaram"
+   ],
+   "LUT-based": [
+    "sarpistaram"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agnis",
+   "te"
+  ],
+  "category": "rule_based_external",
+  "gold": "agnizwe",
+  "candidates": {
+   "Samsaadhanii": [
+    "agniH  te"
+   ],
+   "sanskrit_parser": [
+    "agniHte",
+    "agniste"
+   ],
+   "Sanskrit Heritage": [
+    "agniste"
+   ],
+   "LUT-based": [
+    "agniste"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "go",
+   "stomam"
+  ],
+  "category": "rule_based_external",
+  "gold": "gozwomam",
+  "candidates": {
+   "Samsaadhanii": [
+    "gostomam"
+   ],
+   "sanskrit_parser": [
+    "gaHstomam",
+    "gasstomam"
+   ],
+   "Sanskrit Heritage": [
+    "gostomam"
+   ],
+   "LUT-based": [
+    "gostomam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "maDu",
+   "sTAnam"
+  ],
+  "category": "rule_based_external",
+  "gold": "maDuzWAnam",
+  "candidates": {
+   "Samsaadhanii": [
+    "maDusTAnam"
+   ],
+   "sanskrit_parser": [
+    "maquswAnam"
+   ],
+   "Sanskrit Heritage": [
+    "maDusTAnam"
+   ],
+   "LUT-based": [
+    "maDusTAnam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "SUrpa",
+   "naKA"
+  ],
+  "category": "rule_based_external",
+  "gold": "SUrpaRaKA",
+  "candidates": {
+   "Samsaadhanii": [
+    "SUrpanaKA"
+   ],
+   "sanskrit_parser": [
+    "zUrpanaKA"
+   ],
+   "Sanskrit Heritage": [
+    "SUrpanaKA"
+   ],
+   "LUT-based": [
+    "SUrpanaKA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "SArikA",
+   "vanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "SArikAvaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "SArikAvanam"
+   ],
+   "sanskrit_parser": [
+    "zArikAvanam"
+   ],
+   "Sanskrit Heritage": [
+    "SArikAvanam"
+   ],
+   "LUT-based": [
+    "SArikAvanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "Sara",
+   "vanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "SaravaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "Saravanam"
+   ],
+   "sanskrit_parser": [
+    "zaravanam"
+   ],
+   "Sanskrit Heritage": [
+    "Saravanam"
+   ],
+   "LUT-based": [
+    "Saravanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "badarI",
+   "vanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "badarIvaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "badarIvanam"
+   ],
+   "sanskrit_parser": [
+    "badarIvanam"
+   ],
+   "Sanskrit Heritage": [
+    "badarIvanam"
+   ],
+   "LUT-based": [
+    "badarIvanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "pUrva",
+   "ahanaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "pUrvAhaRaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "pUrvAhanaH"
+   ],
+   "sanskrit_parser": [
+    "pUrvAhanaH",
+    "pUrvaahanaH"
+   ],
+   "Sanskrit Heritage": [
+    "pUrvAhanaH"
+   ],
+   "LUT-based": [
+    "pUrvAhanaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "ikzu",
+   "vAhanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "ikzuvAhaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "ikzuvAhanam"
+   ],
+   "sanskrit_parser": [
+    "ikzuvAhanam"
+   ],
+   "Sanskrit Heritage": [
+    "ikzuvAhanam"
+   ],
+   "LUT-based": [
+    "ikzuvAhanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kazAya",
+   "pAnaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "kazAyapARaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "kazAyapAnaH"
+   ],
+   "sanskrit_parser": [
+    "kaSAyapAnaH"
+   ],
+   "Sanskrit Heritage": [
+    "kazAyapAnaH"
+   ],
+   "LUT-based": [
+    "kazAyapAnaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "surA",
+   "pAnam"
+  ],
+  "category": "rule_based_external",
+  "gold": "surApARam",
+  "candidates": {
+   "Samsaadhanii": [
+    "surApAnam"
+   ],
+   "sanskrit_parser": [
+    "surApAnam"
+   ],
+   "Sanskrit Heritage": [
+    "surApAnam"
+   ],
+   "LUT-based": [
+    "surApAnam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "svarga",
+   "kAminO"
+  ],
+  "category": "rule_based_external",
+  "gold": "svargakAmiRO",
+  "candidates": {
+   "Samsaadhanii": [
+    "svargakAminO"
+   ],
+   "sanskrit_parser": [
+    "svargakAminO"
+   ],
+   "Sanskrit Heritage": [
+    "svargakAminO"
+   ],
+   "LUT-based": [
+    "svargakAminO"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "antar",
+   "hanyate"
+  ],
+  "category": "rule_based_external",
+  "gold": "antarhaRyate",
+  "candidates": {
+   "Samsaadhanii": [
+    "antarhanyate"
+   ],
+   "sanskrit_parser": [
+    "antaHhanyate",
+    "antarhanyate",
+    "anto hanyate",
+    "antohanyate"
+   ],
+   "Sanskrit Heritage": [
+    "antarhanyate"
+   ],
+   "LUT-based": [
+    "antarhanyate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "antar",
+   "ayanam"
+  ],
+  "category": "rule_based_external",
+  "gold": "antarayaRam",
+  "candidates": {
+   "Samsaadhanii": [
+    "antarayanam"
+   ],
+   "sanskrit_parser": [
+    "antaHayanam",
+    "antarayanam",
+    "anto'yanam",
+    "antoyanam"
+   ],
+   "Sanskrit Heritage": [
+    "antarayanam"
+   ],
+   "LUT-based": [
+    "antarayanam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzas",
+   "Sete"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzaSSete",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzaSSete"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHzete",
+    "vfkzazzete"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzaHSete"
+   ],
+   "LUT-based": [
+    "vfkzaHSete"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "agnicit",
+   "Sete"
+  ],
+  "category": "rule_based_external",
+  "gold": "agnicicCete",
+  "candidates": {
+   "Samsaadhanii": [
+    "agnicicCete",
+    "agnicicSete"
+   ],
+   "sanskrit_parser": [
+    "agnicidzete",
+    "agnicitzete"
+   ],
+   "Sanskrit Heritage": [
+    "agnicicCete"
+   ],
+   "LUT-based": [
+    "agnicicCete"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "sat",
+   "cit"
+  ],
+  "category": "rule_based_external",
+  "gold": "saccit",
+  "candidates": {
+   "Samsaadhanii": [
+    "saccit"
+   ],
+   "sanskrit_parser": [
+    "saccit",
+    "sadcit",
+    "satcit"
+   ],
+   "Sanskrit Heritage": [
+    "saccit"
+   ],
+   "LUT-based": [
+    "saccit"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "kas",
+   "cit"
+  ],
+  "category": "rule_based_external",
+  "gold": "kaScit",
+  "candidates": {
+   "Samsaadhanii": [
+    "kaScit"
+   ],
+   "sanskrit_parser": [
+    "kaHcit",
+    "kaScit"
+   ],
+   "Sanskrit Heritage": [
+    "kaScit"
+   ],
+   "LUT-based": [
+    "kaScit"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzas",
+   "wIkate"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzazwIkate",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzazwIkate"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHwIkate",
+    "vfkzazwIkate"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzazwIkate"
+   ],
+   "LUT-based": [
+    "vfkzazwIkate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vfkzas",
+   "zaRqe"
+  ],
+  "category": "rule_based_external",
+  "gold": "vfkzazzaRqe",
+  "candidates": {
+   "Samsaadhanii": [
+    "vfkzazzaRqe"
+   ],
+   "sanskrit_parser": [
+    "vfkzaHzaRqe",
+    "vfkzazzaRqe"
+   ],
+   "Sanskrit Heritage": [
+    "vfkzaHzaRqe"
+   ],
+   "LUT-based": [
+    "vfkzaHzaRqe"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tat",
+   "wIkA"
+  ],
+  "category": "rule_based_external",
+  "gold": "tawwIkA",
+  "candidates": {
+   "Samsaadhanii": [
+    "tawwIkA"
+   ],
+   "sanskrit_parser": [
+    "tadwIkA",
+    "taqwIkA",
+    "tatwIkA",
+    "tawwIkA"
+   ],
+   "Sanskrit Heritage": [
+    "tawwIkA"
+   ],
+   "LUT-based": [
+    "tawwIkA"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "zaw",
+   "nAm"
+  ],
+  "category": "rule_based_external",
+  "gold": "zaRRAm",
+  "candidates": {
+   "Samsaadhanii": [
+    "zaRRAm"
+   ],
+   "sanskrit_parser": [
+    "zaRnAm",
+    "zaqnAm",
+    "zawRAm",
+    "zawnAm"
+   ],
+   "Sanskrit Heritage": [
+    "zaRnAm"
+   ],
+   "LUT-based": [
+    "zaRnAm"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAk",
+   "nayati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vAgnayati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vANnayati",
+    "vAgnayati"
+   ],
+   "sanskrit_parser": [
+    "vANnayati",
+    "vAgnayati",
+    "vAknayati"
+   ],
+   "Sanskrit Heritage": [
+    "vANnayati"
+   ],
+   "LUT-based": [
+    "vANnayati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAk",
+   "nayati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vANnayati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vANnayati",
+    "vAgnayati"
+   ],
+   "sanskrit_parser": [
+    "vANnayati",
+    "vAgnayati",
+    "vAknayati"
+   ],
+   "Sanskrit Heritage": [
+    "vANnayati"
+   ],
+   "LUT-based": [
+    "vANnayati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAk",
+   "mayam"
+  ],
+  "category": "rule_based_external",
+  "gold": "vANmayam",
+  "candidates": {
+   "Samsaadhanii": [
+    "vANmayam",
+    "vAgmayam"
+   ],
+   "sanskrit_parser": [
+    "vANmayam",
+    "vAgmayam",
+    "vAkmayam"
+   ],
+   "Sanskrit Heritage": [
+    "vANmayam"
+   ],
+   "LUT-based": [
+    "vANmayam"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "daDy",
+   "atra"
+  ],
+  "category": "rule_based_external",
+  "gold": "dadDyatra",
+  "candidates": {
+   "Samsaadhanii": [
+    "daDyatra"
+   ],
+   "sanskrit_parser": [
+    "daqyatra"
+   ],
+   "Sanskrit Heritage": [
+    "daDyatra"
+   ],
+   "LUT-based": [
+    "daDyatra"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "yuyuD",
+   "sate"
+  ],
+  "category": "rule_based_external",
+  "gold": "yuyutsate",
+  "candidates": {
+   "Samsaadhanii": [
+    "yuyutsate"
+   ],
+   "sanskrit_parser": [
+    "yuyuqsate",
+    "yuyuwsate"
+   ],
+   "Sanskrit Heritage": [
+    "yuyuDsate"
+   ],
+   "LUT-based": [
+    "yuyuDsate"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tvaM",
+   "karozi"
+  ],
+  "category": "rule_based_external",
+  "gold": "tvaNkarozi",
+  "candidates": {
+   "Samsaadhanii": [
+    "tvaNkarozi"
+   ],
+   "sanskrit_parser": [
+    "tvaM karoSi",
+    "tvaMkaroSi",
+    "tvaNkaroSi",
+    "tvamkaroSi"
+   ],
+   "Sanskrit Heritage": [
+    "tvaNkarozi"
+   ],
+   "LUT-based": [
+    "tvaMkarozi"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tat",
+   "lInaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "tallInaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "tallInaH"
+   ],
+   "sanskrit_parser": [
+    "tadlInaH",
+    "tallInaH",
+    "tatlInaH"
+   ],
+   "Sanskrit Heritage": [
+    "tallInaH"
+   ],
+   "LUT-based": [
+    "tallInaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vidvAn",
+   "liKati"
+  ],
+  "category": "rule_based_external",
+  "gold": "vidvA~lliKati",
+  "candidates": {
+   "Samsaadhanii": [
+    "vidvAl~liKati"
+   ],
+   "sanskrit_parser": [
+    "vidvAl~liKati",
+    "vidvAnliKati"
+   ],
+   "Sanskrit Heritage": [
+    "vidvAla~liKati"
+   ],
+   "LUT-based": [
+    "vidvA~lliKati"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "vAg",
+   "hariH"
+  ],
+  "category": "rule_based_external",
+  "gold": "vAgGariH",
+  "candidates": {
+   "Samsaadhanii": [
+    "vAgGariH",
+    "vAghariH"
+   ],
+   "sanskrit_parser": [
+    "vAgGariH",
+    "vAghariH"
+   ],
+   "Sanskrit Heritage": [
+    "vAgGariH"
+   ],
+   "LUT-based": [
+    "vAghariH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tat",
+   "SivaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "tacCivaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "tacCivaH",
+    "tacSivaH"
+   ],
+   "sanskrit_parser": [
+    "tadzivaH",
+    "tatzivaH"
+   ],
+   "Sanskrit Heritage": [
+    "tacCivaH"
+   ],
+   "LUT-based": [
+    "tacCivaH"
+   ]
+  }
+ },
+ {
+  "pair": [
+   "tat",
+   "SivaH"
+  ],
+  "category": "rule_based_external",
+  "gold": "tacSivaH",
+  "candidates": {
+   "Samsaadhanii": [
+    "tacCivaH",
+    "tacSivaH"
+   ],
+   "sanskrit_parser": [
+    "tadzivaH",
+    "tatzivaH"
+   ],
+   "Sanskrit Heritage": [
+    "tacCivaH"
+   ],
+   "LUT-based": [
+    "tacCivaH"
+   ]
+  }
+ }
+]

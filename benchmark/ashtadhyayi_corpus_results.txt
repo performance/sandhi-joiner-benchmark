@@ -1,0 +1,31 @@
+Evaluation Results on Aṣṭādhyāyī Sandhi Corpus (ashtadhyayi_sandhi_corpus.jsonl)
+Date: 2026-07-10
+
+Accuracy breakdown:
+| Category | Engine | Correct/Total | Accuracy |
+|---|---|---|---|
+| rule_based_external | our_multi    | 48/132 | 36.4% |
+| rule_based_external | our_det      | 47/132 | 35.6% |
+| rule_based_external | sp           | 40/132 | 30.3% |
+| rule_based_external | samsaadhanii | 74/132 | 56.1% |
+| rule_based_external | heritage     | 40/132 | 30.3% |
+| rule_based_external | vidyut       | 36/132 | 27.3% |
+| rule_based_internal | our_multi    | 24/150 | 16.0% |
+| rule_based_internal | our_det      | 23/150 | 15.3% |
+| rule_based_internal | sp           | 20/150 | 13.3% |
+| rule_based_internal | samsaadhanii | 42/150 | 28.0% |
+| rule_based_internal | heritage     | 23/150 | 15.3% |
+| rule_based_internal | vidyut       | 19/150 | 12.7% |
+
+Overall Accuracy:
+- our_multi   : 72/282 (25.5%)
+- our_det     : 70/282 (24.8%)
+- sp          : 60/282 (21.3%)
+- samsaadhanii: 116/282 (41.1%)
+- heritage    : 63/282 (22.3%)
+- vidyut      : 55/282 (19.5%)
+
+Analysis:
+1. Skew in existing tools: The Rule-based corpus targets 203 unique sūtras. Even the best performing engine, Samsaadhanii, only reaches 56.1% accuracy on the external sandhi cases and 41.1% overall. This demonstrates a massive coverage gap in computational models of Pāṇinian grammar.
+2. Internal vs. External: All engines drop significantly on internal sandhi cases (12%-28% accuracy) because they are designed to join independent words rather than base stem + suffix conjugations.
+3. Next Steps: This corpus serves as a structured, test-driven roadmap (TDD) for extending the rule coverage of the joiner.

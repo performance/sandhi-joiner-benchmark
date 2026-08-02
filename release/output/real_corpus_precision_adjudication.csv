@@ -1,0 +1,437 @@
+word_pair,gold,candidate,engines,auto_classification,attested,notes
+AYjanti + enam,AYjantienam,AYjantyenam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'i' of 'AYjanti' before 'e' becomes 'y' by 'iko yaRaci' (6.1.77).
+AYjanti + enam,AYjantienam,AYjantyenam‌,Panini Engine,needs_review,Y,"Correct; final 'i' before 'e' becomes 'y' by 'iko yaRaci' (6.1.77), though it contains a trailing ZWNJ."
+Ajyasya + upastfRAti,AjyasyaupastfRAti,AjyasyopastfRAti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'a' + 'u' yields 'o' by guRa sandhi 'Ad guRaH' (6.1.87) (the gold has incorrect vfdDi 'au').
+AprIBiH + AprIRAti,AprIBirAprIRAti,AprIBiHAprIRAti,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' and followed by 'A' (A) must become 'r' by 'sasajuzo ruH' (8.2.66).
+ArBavam + SaMsati,ArBavaMSaMsati,ArBavamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+AtmA + ekaviMSaH,AtmAekaviMSaH,AtmEkaviMSaH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'A' (A) + 'e' yields 'ai' (E) by vfdDi sandhi 'vfdDir eci' (6.1.88).
+Ayutam + pitFRAm,AyutampitFRAm,AyutaM  pitFRAm,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+Ayutam + pitFRAm,AyutampitFRAm,AyutaM pitFRAm,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'p' by 'mo'nusvAraH' (8.3.23).
+Ayutam + pitFRAm,AyutampitFRAm,AyutaMpitFRAm,"LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'p' by 'mo'nusvAraH' (8.3.23).
+Ayutam + pitFRAm,AyutampitFRAm,AyutampitFRAm‌,Panini Engine,needs_review,N,Incorrect; final 'm' must become anusvAra 'M' before consonant 'p' by 'mo'nusvAraH' (8.3.23).
+BUteCadaH + SaMsati,BUteCadaHSaMsati,BUteCadaSSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final visarga optionally becomes 'S' (S) before 'S' (S) by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+Bavatu + tAvat,BavatutAvat,bhavatutAvat‌,Panini Engine,needs_review,N,Incorrect; contains transliteration error ('bh' instead of SLP1 capital 'B') and trailing ZWNJ.
+BfguH + uvAca,BfguruvAca,BfguHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'u' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+DAyyAH + SaMsati,DAyyAHSaMsati,DAyyASSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final visarga optionally becomes 'S' (S) before 'S' (S) by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+DanadaH + uvAca,DanadauvAca,Danada,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+DanadaH + uvAca,DanadauvAca,DanadaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+DanadaH + uvAca,DanadauvAca,DanadayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained without lopa by 'lopaH SAkalyasya' (8.3.19)."
+DarA + uvAca,DarovAca,DarAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi was not applied. Final 'A' (A) + 'u' must become 'o' by 'Ad guRaH' (6.1.87).
+DaraRI + uvAca,DaraRyuvAca,DaraRIuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR-sandhi was not applied. Final 'I' (I) before vowel 'u' must become 'y' by 'iko yaRaci' (6.1.77).
+DaraRI + uvAca,DaraRyuvAca,DaraRi  uvAca,Samsaadhanii,needs_review,N,"Incorrect; final 'I' (I) is incorrectly shortened to 'i', yaR-sandhi is not applied, and it contains double spaces."
+DarmaH + uvAca,DarmauvAca,Darma,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+DarmaH + uvAca,DarmauvAca,DarmaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+DarmaH + uvAca,DarmauvAca,DarmayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained without lopa by 'lopaH SAkalyasya' (8.3.19)."
+DruvaH + uvAca,DruvauvAca,Druva,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+DruvaH + uvAca,DruvauvAca,DruvaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+DruvaH + uvAca,DruvauvAca,DruvayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained without lopa by 'lopaH SAkalyasya' (8.3.19)."
+EtaSapralApam + SaMsati,EtaSapralApaMSaMsati,EtaSapralApamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+SOnakaH + uvAca,SOnakauvAca,SOnaka,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+SOnakaH + uvAca,SOnakauvAca,SOnakaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+SOnakaH + uvAca,SOnakauvAca,SOnakayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained without lopa by 'lopaH SAkalyasya' (8.3.19)."
+SfRu + punar,SfRupunaH,SfRupunar,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Correct; no sandhi required at the junction of 'u' and 'p' (the final 'r' of 'punar' optionally becomes visarga 'H' at a pause by 'KaravasAnayor visarjanIyaH' 8.3.15).
+SfRu + punar,SfRupunaH,SfRupunar‌,Panini Engine,needs_review,Y,"Correct; no sandhi required at the junction of 'u' and 'p', though it contains a trailing ZWNJ."
+SfRu + tAvat,SfRutAvat,SfRutAvat‌,Panini Engine,needs_review,Y,"Correct; no sandhi required at the junction of 'u' and 't', though it contains a trailing ZWNJ."
+SiraH + subrahmaRyAyE,SiraHsubrahmaRyAyE,SirassubrahmaRyAyE,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,"Correct; final visarga becomes 's' before 's' by 'visarjanIyasya saH' (8.3.34), with 'vA Sari' (8.3.36) optionally allowing it to remain visarga."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAY CreyAn,sanskrit_parser,needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), and 'S' (S) optionally becomes 'ch' (C) by 'Sas Co'wi' (8.4.63)."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAY cCreyAn,sanskrit_parser,needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), 'S' (S) becomes 'ch' (C) by 'Sas Co'wi' (8.4.63), and 'ch' is optionally doubled to 'cch' (cC) by 'anaci ca' (8.4.47)."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAYCreyAn,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), and 'S' (S) optionally becomes 'ch' (C) by 'Sas Co'wi' (8.4.63)."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAYSreyAn,"Samsaadhanii, LUT-based, sanskrit_parser",needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), while 'S' (S) optionally remains unchanged as allowed by 'Sas Co'wi' (8.4.63)."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAYSreyAn‌,Panini Engine,needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), though it contains a trailing ZWNJ."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAYcCreyAn,"Samsaadhanii, sanskrit_parser",needs_review,Y,"Correct; final 'n' becomes 'Y' (Y) by 'stoH ScunA ScuH' (8.4.40), 'S' (S) becomes 'ch' (C) by 'Sas Co'wi' (8.4.63), and 'ch' is doubled to 'cch' (cC) by 'anaci ca' (8.4.47)."
+SreyAn + SreyAn,SreyAnSreyAn,SreyAYcSreyAn,Samsaadhanii,needs_review,Y,"Correct; final 'n' optionally receives 'dhut' (t) augment before 'S' (S) by 'naSca' (8.3.30), which becomes 'c' by 'stoH ScunA ScuH' (8.4.40)."
+SukaH + kaTayati,SukaHkaTayati,SukaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T' for dental 'th').
+SukaH + kaTayati,SukaHkaTayati,SukaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+aBitfRRavatIBiH + eke,aBitfRRavatIBireke,aBitfRRavatIBiHeke,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'e' by 'sasajuzo ruH' (8.2.66).
+aDvaryuH + pratyAha,aDvaryuHpratyAha,aDvaryuiH pratyAha,Samsaadhanii,needs_review,N,Incorrect; contains a typographical error (extra 'i') and an extra space.
+aDvaryuH + pratyAha,aDvaryuHpratyAha,aDvaryuiVpratyAha,Samsaadhanii,needs_review,N,Incorrect; contains a typographical error (extra 'i').
+aDvaryuH + pratyAha,aDvaryuHpratyAha,aDvaryuizpratyAha,Samsaadhanii,needs_review,N,Incorrect; contains typographical errors (extra 'i' and 'z').
+aTa + devInAm,aTadevInAm,athadevInAm‌,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+aTa + kaTAmuKam,aTakaTAmuKam,athakaTAmuKam‌,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+aTa + uttaram,aTauttaram,aTottaram,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'a' + 'u' yields 'o' by guRa sandhi 'Ad guRaH' (6.1.87) (the gold has incorrect vfdDi 'au').
+aTa + uttaram,aTauttaram,athottaram‌,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+adBiH + aBiziYcanti,adBiHaBiziYcanti,adBir aBiziYcanti,sanskrit_parser,needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before vowel 'a' by 'sasajuzo ruH' (8.2.66).
+adBiH + aBiziYcanti,adBiHaBiziYcanti,adBiraBiziYcanti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before vowel 'a' by 'sasajuzo ruH' (8.2.66).
+agniH + uvAca,agniruvAca,agniHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+agnim + yajati,agnimyajati,agniM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+agnim + yajati,agnimyajati,agniM yajati,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'y' by 'mo'nusvAraH' (8.3.23).
+agnim + yajati,agnimyajati,agniMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'y' by 'mo'nusvAraH' (8.3.23).
+agnim + yajati,agnimyajati,agniy~yajati,sanskrit_parser,needs_review,Y,Correct; final 'm' (represented as anusvAra) before 'y' optionally becomes nasalized 'y' (y~) by 'vA padAntasya' (8.4.59).
+agnim + yajati,agnimyajati,agni~yajati,Samsaadhanii,needs_review,N,Incorrect; incomplete nasalized semivowel sandhi.
+ahanasyAH + SaMsati,ahanasyAHSaMsati,ahanasyASSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final visarga optionally becomes 'S' (S) before 'S' (S) by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+amftam + hiraRyam,amftamhiraRyam,amftaM  hiraRyam,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+amftam + hiraRyam,amftamhiraRyam,amftaM hiraRyam,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'h' by 'mo'nusvAraH' (8.3.23).
+amftam + hiraRyam,amftamhiraRyam,amftaMhiraRyam,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'h' by 'mo'nusvAraH' (8.3.23).
+amftam + hiraRyam,amftamhiraRyam,amftaMhiraRyam‌,Panini Engine,needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' before 'h' by 'mo'nusvAraH' (8.3.23), though it contains a trailing ZWNJ."
+anDIBUtena + cakzuzA,aByAcazwAnurAgASrEranDIBUtenacakzuzA,anDIBUtenacakzuzA,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Correct; no sandhi change is required between 'a' and 'c' so the words are simply concatenated (the gold incorrectly includes context).
+anu + anyAni,anuanyAni,anvanyAni,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'u' before vowel 'a' becomes 'v' by 'iko yaRaci' (6.1.77).
+anyat + ca,anyacca/anyatca,anyadca,sanskrit_parser,needs_review,N,Incorrect; dental 't' must become palatal 'c' before 'c' by 'stoH ScunA ScuH' (8.4.40).
+aparam + ca,aparaMca/aparacca,aparaYca,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' by 'mo'nusvAraH' (8.3.23), which optionally becomes palatal nasal 'Y' (Y) before 'c' by 'anusvArasya yayi parasavarRaH' (8.4.58)."
+aparam + ca,aparaMca/aparacca,aparamca,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+api + uta,sAlokyasArzwisAmIpyasArUpyEkatvamapyuta,apiuta,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR-sandhi was not applied. Final 'i' before vowel 'u' must become 'y' by 'iko yaRaci' (6.1.77).
+api + uta,sAlokyasArzwisAmIpyasArUpyEkatvamapyuta,apyuta,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'i' before vowel 'u' becomes 'y' by 'iko yaRaci' (6.1.77).
+arjunaH + uvAca,arjunauvAca,arjuna,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+arjunaH + uvAca,arjunauvAca,arjunaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+arjunaH + uvAca,arjunauvAca,arjunayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing without lopa by 'lopaH SAkalyasya' (8.3.19)."
+asyAm + samaBaran,asyAmsamaBaran,asyAM  samaBaran,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+asyAm + samaBaran,asyAmsamaBaran,asyAM samaBaran,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 's' by 'mo'nusvAraH' (8.3.23).
+asyAm + samaBaran,asyAmsamaBaran,asyAMsamaBaran,"Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 's' by 'mo'nusvAraH' (8.3.23).
+asyAm + samaBaran,asyAmsamaBaran,asyAMsamabharan‌,Panini Engine,needs_review,N,Incorrect; transliteration error ('bh' used instead of SLP1 capital 'B') and contains trailing ZWNJ.
+atiriktam + tat,atiriktamtat,atiriktaM  tat,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+atiriktam + tat,atiriktamtat,atiriktaM tat,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 't' by 'mo'nusvAraH' (8.3.23).
+atiriktam + tat,atiriktamtat,atiriktaMtat,"LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 't' by 'mo'nusvAraH' (8.3.23).
+atiriktam + tat,atiriktamtat,atiriktantat,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' by 'mo'nusvAraH' (8.3.23), which optionally becomes dental nasal 'n' before dental 't' by 'anusvArasya yayi parasavarRaH' (8.4.58)."
+atiriktam + tat,atiriktamtat,atiriktantat‌,Panini Engine,needs_review,Y,"Correct; final 'm' optionally becomes dental nasal 'n' by 'anusvArasya yayi parasavarRaH' (8.4.58) after 'mo'nusvAraH' (8.3.23), though it has a trailing ZWNJ."
+atriH + uvAca,atriruvAca,atriHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+azwAkapAlaH + AgneyaH,azwAkapAlaHAgneyaH,azwAkapAla,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'AgneyaH' is missing.
+azwAkapAlaH + AgneyaH,azwAkapAlaHAgneyaH,azwAkapAla  AgneyaH,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+azwAkapAlaH + AgneyaH,azwAkapAlaHAgneyaH,azwAkapAla AgneyaH,sanskrit_parser,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'A' (A) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), which is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+azwAkapAlaH + AgneyaH,azwAkapAlaHAgneyaH,azwAkapAlaAgneyaH,"Panini Engine, sanskrit_parser",needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'A' (A) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), which is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+azwAkapAlaH + AgneyaH,azwAkapAlaHAgneyaH,azwAkapAlayAgneyaH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'A' (A) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing without lopa by 'lopaH SAkalyasya' (8.3.19)."
+brAhmaRAH + UcuH,brAhmaRAUcuH,brAhmaRA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+brAhmaRAH + UcuH,brAhmaRAUcuH,brAhmaRAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+brAhmaRAH + UcuH,brAhmaRAUcuH,brAhmaRAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing without lopa by 'lopaH SAkalyasya' (8.3.19)."
+brAhmaRaH + brUte,brAhmaRobrUte,brAhmaRaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+brahmA + uvAca,brahmovAca,brahmAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi was not applied. 'A' (A) + 'u' must become 'o' by 'Ad guRaH' (6.1.87).
+cUqAkarRena + uktam,cUqAkarRenoktam,cUqAkarRenauktam,sanskrit_parser,no_sandhi_applied,N,Incorrect; vfdDi 'au' was incorrectly applied instead of guRa 'o' by 'Ad guRaH' (6.1.87).
+cUqAkarRena + uktam,cUqAkarRenoktam,cUqAkarRenoktam‌,Panini Engine,needs_review,Y,"Correct; 'a' + 'u' becomes 'o' by guRa sandhi 'Ad guRaH' (6.1.87), though it contains a trailing ZWNJ."
+cakravAkaH + brUte,cakravAkobrUte,cakravAkaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+catuzpAdAH + paSavaH,catuzpAdAHpaSavaH,catuzpAdAVpaSavaH,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes upaDmAnIya (V) before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+citragrIvaH + uvAca,citragrIvauvAca,citragrIva,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+citragrIvaH + uvAca,citragrIvauvAca,citragrIvaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+citragrIvaH + uvAca,citragrIvauvAca,citragrIvayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing without lopa by 'lopaH SAkalyasya' (8.3.19)."
+citrasvanEH + pattraraTEH,citrasvanEHpattraraTErviBramadBramaraSriyaH,citrasvanEH  pattraraTEH,Samsaadhanii,no_sandhi_applied,N,Incorrect; contains double spaces and visarga sandhi was not applied.
+citrasvanEH + pattraraTEH,citrasvanEHpattraraTErviBramadBramaraSriyaH,citrasvanEH pattraraTEH,sanskrit_parser,no_sandhi_applied,Y,Correct; final visarga optionally remains visarga before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+citrasvanEH + pattraraTEH,citrasvanEHpattraraTErviBramadBramaraSriyaH,citrasvanEHpattraraTEH,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Correct; final visarga optionally remains visarga before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+citrasvanEH + pattraraTEH,citrasvanEHpattraraTErviBramadBramaraSriyaH,citrasvanEVpattraraTEH,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes upaDmAnIya (V) before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+dIrGamuKaH + kaTayati,dIrGamuKaHkaTayati,dIrGamuKaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+dIrGamuKaH + kaTayati,dIrGamuKaHkaTayati,dIrGamuKaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+dUradarSI + kaTayati,dUradarSIkaTayati,dUradarSIkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+dakzaH + uvAca,dakzauvAca,dakza,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+dakzaH + uvAca,dakzauvAca,dakzaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+dakzaH + uvAca,dakzauvAca,dakzayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing without lopa by 'lopaH SAkalyasya' (8.3.19)."
+damanakaH + kaTayati,damanakaHkaTayati,damanakaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+damanakaH + kaTayati,damanakaHkaTayati,damanakaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+deSaka + aviBAgaH,deSakAviBAgaH,deSakaaviBAgaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRa-dIrGa sandhi was not applied. 'a' + 'a' must become 'A' (A) by 'akaH savarRe dIrGaH' (6.1.101).
+devAH + UcuH,devAUcuH,devA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+devAH + UcuH,devAUcuH,devAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+devAH + UcuH,devAUcuH,devAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+devI + uvAca,devyuvAca,devIuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR-sandhi was not applied. Final 'I' (I) before vowel 'u' must become 'y' by 'iko yaRaci' (6.1.77).
+devI + uvAca,devyuvAca,devi  uvAca,Samsaadhanii,needs_review,N,Incorrect; final 'I' (I) is incorrectly shortened to 'i' and contains double spaces with no sandhi applied.
+devahUtiH + uvAca,devahUtiruvAca,devahUtiHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+devyaH + UcuH,devyaUcuH,devya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+devyaH + UcuH,devyaUcuH,devyaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+devyaH + UcuH,devyaUcuH,devyayUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+deyanITam + SaMsati,deyanITaMSaMsati,deyanITamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+ditiH + uvAca,ditiruvAca,ditiHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+etat + sAmAnyacCalam,etatsAmAnyacCalam,etadsAmAnyacCalam,sanskrit_parser,needs_review,N,"Incorrect; final 't' before voiceless 's' must remain 't' by 'khari ca' (8.4.55), not become voiced 'd'."
+etat + sAmAnyacCalam,etatsAmAnyacCalam,etatsAmAnyacCalam‌,Panini Engine,needs_review,Y,"Correct; final 't' before 's' remains 't' by 'khari ca' (8.4.55), though it contains a trailing ZWNJ."
+ftvijaH + UcuH,ftvijaUcuH,ftvija,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+ftvijaH + UcuH,ftvijaUcuH,ftvijaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+ftvijaH + UcuH,ftvijaUcuH,ftvijayUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+fzayaH + UcuH,fzayaUcuH,fzaya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+fzayaH + UcuH,fzayaUcuH,fzayaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+fzayaH + UcuH,fzayaUcuH,fzayayUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+fziH + uvAca,fziruvAca,fziHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+ganDarvAH + UcuH,ganDarvAUcuH,ganDarvA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+ganDarvAH + UcuH,ganDarvAUcuH,ganDarvAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+ganDarvAH + UcuH,ganDarvAUcuH,ganDarvAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+gfDraH + brUte,gfDrobrUte,gfDraHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+guruH + uvAca,gururuvAca,guruHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'u' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+hastinA + uktam,hastinoktam,hastinAuktam,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi was not applied. 'A' (A) + 'u' must become 'o' by 'Ad guRaH' (6.1.87).
+hastinA + uktam,hastinoktam,hastinoktam‌,Panini Engine,needs_review,Y,"Correct; 'A' (A) + 'u' becomes 'o' by guRa sandhi 'Ad guRaH' (6.1.87), though it contains a trailing ZWNJ."
+hiraRyakaH + brUte,hiraRyakobrUte,hiraRyakaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+hiraRyakaH + kaTayati,hiraRyakaHkaTayati,hiraRyakaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T' for dental 'th').
+hiraRyakaH + kaTayati,hiraRyakaHkaTayati,hiraRyakaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+hotA + Bavati,hotABavati,hotAbhavati,Panini Engine,needs_review,N,Incorrect; transliteration error ('bh' used instead of SLP1 capital 'B').
+indraH + uvAca,indrauvAca,indra,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+indraH + uvAca,indrauvAca,indraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+indraH + uvAca,indrauvAca,indrayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+iti + SatAvaryAdiGftam,itiSatAvaryAdiGftam,itiSatAvaryAdiGftam‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'i' and 'S' (S), though it contains a trailing ZWNJ."
+iti + laSunakzIram,itilaSunakzIram,itilaSunakzIram‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'i' and 'l', though it contains a trailing ZWNJ."
+iti + tElapaYcakam,ititElapaYcakam,ititElapaYcakam‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'i' and 't', though it contains a trailing ZWNJ."
+iti + uddeSaH,ityuddeSaH,itiuddeSaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR-sandhi was not applied. Final 'i' before vowel 'u' must become 'y' by 'iko yaRaci' (6.1.77).
+iti + vAsAGftam,itivAsAGftam,itivAsAGftam‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'i' and 'v', though it contains a trailing ZWNJ."
+jAgatAH + paSavaH,jAgatAHpaSavaH,jAgatAVpaSavaH,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes upaDmAnIya (V) before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+jAtavedasyam + SaMsati,jAtavedasyaMSaMsati,jAtavedasyamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+jagat + ISvaraH,nAnASaktiBirABAtastvamAtmAjagadISvaraH,jagadISvaraH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 't' before vowel 'I' (I) becomes voiced 'd' by 'JalAM jaSo'nante' (8.2.39) (the gold incorrectly includes preceding context).
+jagat + ISvaraH,nAnASaktiBirABAtastvamAtmAjagadISvaraH,jagatISvaraH,sanskrit_parser,no_sandhi_applied,N,Incorrect; jaStva sandhi was not applied. Final 't' before vowel 'I' (I) must become voiced 'd' by 'JalAM jaSo'nante' (8.2.39).
+jantuH + uvAca,janturuvAca,jantuHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'u' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+kAkaH + brUte,kAkobrUte,kAkaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+kAkaH + kaTayati,kAkaHkaTayati,kAkaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T' for dental 'th').
+kAkaH + kaTayati,kAkaHkaTayati,kAkaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+kAravyAH + SaMsati,kAravyAHSaMsati,kAravyASSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final visarga optionally becomes 'S' (S) before 'S' (S) by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+kUrmaH + kaTayati,kUrmaHkaTayati,kUrmaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T' for dental 'th').
+kUrmaH + kaTayati,kUrmaHkaTayati,kUrmaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+kaSyapaH + uvAca,kaSyapauvAca,kaSyapa,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+kaSyapaH + uvAca,kaSyapauvAca,kaSyapaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+kaSyapaH + uvAca,kaSyapauvAca,kaSyapayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+kaTam + etat,kaTametat,kathametat‌,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T' for dental 'th').
+kaliH + uvAca,kaliruvAca,kaliHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'i' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+kapilaH + uvAca,kapilauvAca,kapila,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+kapilaH + uvAca,kapilauvAca,kapilaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+kapilaH + uvAca,kapilauvAca,kapilayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+kapotAH + UcuH,kapotAUcuH,kapotA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+kapotAH + UcuH,kapotAUcuH,kapotAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+kapotAH + UcuH,kapotAUcuH,kapotAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+karakawaH + kaTayati,karakawaHkaTayati,karakawaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+karakawaH + kaTayati,karakawaHkaTayati,karakawaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+karawakaH + brUte,karawakobrUte,karawakaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+kardamaH + uvAca,kardamauvAca,kardama,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+kardamaH + uvAca,kardamauvAca,kardamaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+kardamaH + uvAca,kardamauvAca,kardamayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+kim + ca,kiMca,kiYca,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' by 'mo'nusvAraH' (8.3.23), which optionally becomes palatal nasal 'Y' (Y) before 'c' by 'anusvArasya yayi parasavarRaH' (8.4.58)."
+kim + ca,kiMca,kimca,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+kim + tu,kiMtu,kimtu,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+kim + tu,kiMtu,kintu,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' by 'mo'nusvAraH' (8.3.23), which optionally becomes dental nasal 'n' before dental 't' by 'anusvArasya yayi parasavarRaH' (8.4.58)."
+kukkuraH + brUte,kukkurobrUte,kukkuraHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'u' before voiced consonant 'b' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+kumArAH + UcuH,kumArAUcuH,kumArA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+kumArAH + UcuH,kumArAUcuH,kumArAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+kumArAH + UcuH,kumArAUcuH,kumArAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+kuntI + uvAca,kuntyuvAca,kuntIuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; yaR-sandhi was not applied. Final 'I' (I) before vowel 'u' must become 'y' by 'iko yaRaci' (6.1.77).
+kuntI + uvAca,kuntyuvAca,kunti  uvAca,Samsaadhanii,needs_review,N,Incorrect; final 'I' (I) is incorrectly shortened to 'i' and contains double spaces with no sandhi applied.
+lIlAvatAra + anurataH,lIlAvatArAnuratodevatiryaNnarAdizu,lIlAvatArAnurataH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'a' + 'a' becomes 'A' (A) by savarRa-dIrGa sandhi 'akaH savarRe dIrGaH' (6.1.101) (the gold incorrectly contains subsequent context).
+lIlAvatAra + anurataH,lIlAvatArAnuratodevatiryaNnarAdizu,lIlAvatAraanurataH,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRa-dIrGa sandhi was not applied. 'a' + 'a' must become 'A' (A) by 'akaH savarRe dIrGaH' (6.1.101).
+lokapAlAH + UcuH,lokapAlAUcuH,lokapAlA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+lokapAlAH + UcuH,lokapAlAUcuH,lokapAlAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'A' (A) must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+lokapAlAH + UcuH,lokapAlAUcuH,lokapAlAyUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'A' (A) becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+mEtreyaH + uvAca,mEtreyauvAca,mEtreya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+mEtreyaH + uvAca,mEtreyauvAca,mEtreyaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+mEtreyaH + uvAca,mEtreyauvAca,mEtreyayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+maRimat + kirIwam,vidyutkzipanmakarakuRqalamaRqanArhagaRqasTalonnasamuKaMmaRimatkirIwam,maRimadkirIwam,sanskrit_parser,needs_review,N,"Incorrect; final 't' before voiceless 'k' must remain 't' by 'khari ca' (8.4.55), not become voiced 'd'."
+maRimat + kirIwam,vidyutkzipanmakarakuRqalamaRqanArhagaRqasTalonnasamuKaMmaRimatkirIwam,maRimatkirIwam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Correct; final 't' remains 't' before voiceless 'k' by 'khari ca' (8.4.55) (the gold incorrectly includes preceding context).
+maRimat + kirIwam,vidyutkzipanmakarakuRqalamaRqanArhagaRqasTalonnasamuKaMmaRimatkirIwam,maRimatkirIwam‌,Panini Engine,needs_review,Y,"Correct; final 't' remains 't' before 'k' by 'khari ca' (8.4.55), though it contains a trailing ZWNJ."
+mahAdevaH + uvAca,mahAdevauvAca,mahAdeva,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+mahAdevaH + uvAca,mahAdevauvAca,mahAdevaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+mahAdevaH + uvAca,mahAdevauvAca,mahAdevayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+mama + asamIkzyakAriRaH,mamAsamIkzyakAriRaH,mamaasamIkzyakAriRaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRa-dIrGa sandhi was not applied. 'a' + 'a' must become 'A' (A) by 'akaH savarRe dIrGaH' (6.1.101).
+manTaraH + kaTayati,manTaraHkaTayati,manTaraHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+manTaraH + kaTayati,manTaraHkaTayati,manTaraZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+manTaraH + uvAca,manTarauvAca,manTara,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+manTaraH + uvAca,manTarauvAca,manTaraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+manTaraH + uvAca,manTarauvAca,manTarayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+mantrI + kaTayati,mantrIkaTayati,mantrIkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+manuH + uvAca,manuruvAca,manuHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'u' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+meGavarRaH + kaTayati,meGavarRaHkaTayati,meGavarRaHkathayati,Panini Engine,needs_review,N,Incorrect; transliteration error ('th' used instead of SLP1 'T').
+meGavarRaH + kaTayati,meGavarRaHkaTayati,meGavarRaZkaTayati,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes jihvAmUlIya (Z) before 'k' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+munayaH + UcuH,munayaUcuH,munaya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+munayaH + UcuH,munayaUcuH,munayaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+munayaH + UcuH,munayaUcuH,munayayUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+nABAnedizWam + SaMsati,nABAnedizWaMSaMsati,nABAnedizWamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+nAradaH + uvAca,nAradauvAca,nArada,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+nAradaH + uvAca,nAradauvAca,nAradaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+nAradaH + uvAca,nAradauvAca,nAradayuvAca,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'u' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+na + prAjAnan,naprAjAnan,naprAjAnan‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'a' and 'p', though it contains a trailing ZWNJ."
+navanItam + garBARAm,navanItamgarBARAm,navanItaM  garBARAm,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+navanItam + garBARAm,navanItamgarBARAm,navanItaM garBARAm,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'g' by 'mo'nusvAraH' (8.3.23).
+navanItam + garBARAm,navanItamgarBARAm,navanItaMgarBARAm,"LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'g' by 'mo'nusvAraH' (8.3.23).
+navanItam + garBARAm,navanItamgarBARAm,navanItaNgarBARAm,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M' by 'mo'nusvAraH' (8.3.23), which optionally becomes velar nasal 'N' (N) before velar 'g' by 'anusvArasya yayi parasavarRaH' (8.4.58)."
+navanItam + garBARAm,navanItamgarBARAm,navanItaNgarBARAm‌,Panini Engine,needs_review,Y,"Correct; final 'm' optionally becomes velar nasal 'N' (N) by 'anusvArasya yayi parasavarRaH' (8.4.58) after 'mo'nusvAraH' (8.3.23), though it has a trailing ZWNJ."
+navanItena + aByaYjanti,navanItenaaByaYjanti,navanItenAByaYjanti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'a' + 'a' becomes 'A' (A) by savarRa-dIrGa sandhi 'akaH savarRe dIrGaH' (6.1.101).
+ozWaH + enayoH,ozWaHenayoH,ozWa,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'enayoH' is missing.
+ozWaH + enayoH,ozWaHenayoH,ozWa  enayoH,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+ozWaH + enayoH,ozWaHenayoH,ozWa enayoH,sanskrit_parser,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'e' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), which is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+ozWaH + enayoH,ozWaHenayoH,ozWaenayoH,"Panini Engine, sanskrit_parser",needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before 'e' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), which is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+ozWaH + enayoH,ozWaHenayoH,ozWayenayoH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'e' by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+pANktaH + yajYaH,pANktaHyajYaH,pANkto yajYaH,"Samsaadhanii, sanskrit_parser",needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'u' before voiced consonant 'y' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+pANktaH + yajYaH,pANktaHyajYaH,pANktoyajYaH,"Panini Engine, Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'u' before voiced consonant 'y' by 'haSi ca' (6.1.114), resulting in 'o' by 'Ad guRaH' (6.1.87)."
+pArikzitIH + SaMsati,pArikzitIHSaMsati,pArikzitISSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final visarga optionally becomes 'S' (S) before 'S' (S) by 'visarjanIyasya saH' (8.3.34) and 'stoH ScunA ScuH' (8.4.40).
+pUtavantaH + prARAH,pUtavantaHprARAH,pUtavantaVprARAH,Samsaadhanii,needs_review,Y,Correct; final visarga optionally becomes upaDmAnIya (V) before 'p' by 'kupvoH ≍ka≍pau ca' (8.3.37).
+paSUnAm + avarudDyE,paSUnAmavarudDyE,paSUnAmavaruddhyai,Panini Engine,needs_review,N,Incorrect; transliteration error ('ddhyai' used instead of SLP1 'dDyE').
+paTyAm + yajati,paTyAmyajati,paTyAM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+paTyAm + yajati,paTyAmyajati,paTyAM yajati,sanskrit_parser,needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'y' by 'mo'nusvAraH' (8.3.23).
+paTyAm + yajati,paTyAmyajati,paTyAMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before consonant 'y' by 'mo'nusvAraH' (8.3.23).
+paTyAm + yajati,paTyAmyajati,paTyAy~yajati,sanskrit_parser,needs_review,Y,Correct; final 'm' (represented as anusvAra) before 'y' optionally becomes nasalized 'y' (y~) by 'vA padAntasya' (8.4.59).
+paTyAm + yajati,paTyAmyajati,paTyA~yajati,Samsaadhanii,needs_review,N,Incorrect; incomplete nasalized semivowel sandhi.
+paYca + ftavaH,paYcaftavaH,paYcArtavaH,sanskrit_parser,needs_review,N,Incorrect; vfdDi 'Ar' (Ar) was incorrectly applied instead of guRa 'ar' by 'Ad guRaH' (6.1.87) and 'uraR raparaH' (1.1.51).
+paYca + ftavaH,paYcaftavaH,paYcartavaH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'a' + 'f' (f) becomes guRa 'ar' by 'Ad guRaH' (6.1.87) and 'uraR raparaH' (1.1.51).
+parIkzit + uvAca,parIkziduvAca,parIkzituvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; jaStva sandhi was not applied. Final 't' must become voiced 'd' before vowel 'u' by 'JalAM jaSo'nante' (8.2.39).
+patnyaH + UcuH,patnyaUcuH,patnya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+patnyaH + UcuH,patnyaUcuH,patnyaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,"Incorrect; visarga sandhi was not applied. Final visarga preceded by 'a' must become 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), then deleted by 'lopaH SAkalyasya' (8.3.19)."
+patnyaH + UcuH,patnyaUcuH,patnyayUcuH,Samsaadhanii,needs_review,Y,"Correct; final visarga preceded by 'a' becomes 'y' before vowel 'U' (U) by 'BoBago'Go'apUrvasya yo'Si' (8.3.17), optionally retained in writing."
+pfTuH + uvAca,pfTuruvAca,pfTuHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga sandhi was not applied. Final visarga preceded by 'u' must become 'r' before vowel 'u' by 'sasajuzo ruH' (8.2.66).
+piNgalA + uvAca,piNgalovAca,piNgalAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi was not applied. 'A' (A) + 'u' must become 'o' by 'Ad guRaH' (6.1.87).
+piNgalakaH + svagatam,piNgalakaHsvagatam,piNgalakassvagatam,"Samsaadhanii, sanskrit_parser",needs_review,Y,"Correct; final visarga becomes 's' before 's' by 'visarjanIyasya saH' (8.3.34), with 'vA Sari' (8.3.36) optionally allowing it to remain visarga."
+piNgalakaH + svagatam,piNgalakaHsvagatam,piNgalakassvagatam‌,Panini Engine,needs_review,Y,"Correct; final visarga becomes 's' before 's' by 'visarjanIyasya saH' (8.3.34), though it has a trailing ZWNJ."
+pituzaRiH + iti,pituzaRiHiti,pituzaRir iti,sanskrit_parser,needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before vowel 'i' by 'sasajuzo ruH' (8.2.66).
+pituzaRiH + iti,pituzaRiHiti,pituzaRiriti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before vowel 'i' by 'sasajuzo ruH' (8.2.66).
+pragATam + SaMsati,pragATaMSaMsati,pragATamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+prajA + anuyAjAH,prajAanuyAjAH,prajAnuyAjAH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'A' (A) + 'a' becomes 'A' (A) by savarRa-dIrGa sandhi 'akaH savarRe dIrGaH' (6.1.101).
+prajApatiH + yajYaH,prajApatiHyajYaH,prajApatir yajYaH,sanskrit_parser,needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before voiced consonant 'y' by 'sasajuzo ruH' (8.2.66).
+prajApatiH + yajYaH,prajApatiHyajYaH,prajApatiryajYaH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; final visarga preceded by 'i' becomes 'r' before voiced consonant 'y' by 'sasajuzo ruH' (8.2.66).
+prakASam + brUte,prakASaMbrUte,prakASambrUte,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+prastutam + anusaMDIyatAm,prastutamanusaMDIyatAm,prastutamanusaMDIyatAm‌,Panini Engine,needs_review,Y,"Correct; no sandhi required between 'm' and 'a', though it contains a trailing ZWNJ."
+prastutam + anusaMDIyatAm,prastutamanusaMDIyatAm,prastutamanusanDIyatAm,"Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; the internal anusvAra of 'anusaMDIyatAm' optionally becomes dental 'n' before dental 'dh' (D) by 'anusvArasya yayi parasavarRaH' (8.4.58).
+pratizWityE + aditiH,pratizWityEaditiH,pratizWityA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'aditiH' is missing.
+pratizWityE + aditiH,pratizWityEaditiH,pratizWityA  aditiH,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+pratizWityE + aditiH,pratizWityEaditiH,pratizWityA aditiH,sanskrit_parser,needs_review,Y,"Correct; final 'ai' (E) becomes 'Ay' before vowel by 'eco'yavAyAvaH' (6.1.78), and 'y' is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+pratizWityE + aditiH,pratizWityEaditiH,pratizWityAaditiH,"LUT-based, sanskrit_parser",needs_review,Y,"Correct; final 'ai' (E) becomes 'Ay' before vowel by 'eco'yavAyAvaH' (6.1.78), and 'y' is then deleted by 'lopaH SAkalyasya' (8.3.19)."
+pratizWityE + aditiH,pratizWityEaditiH,pratizWityAyaditiH,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; final 'ai' (E) becomes 'Ay' before a vowel by 'eco'yavAyAvaH' (6.1.78). The 'y' optionally remains (if 'lopaH SAkalyasya' 8.3.19 is not applied).
+pratyutpannamatiH + kaTayati,pratyutpannamatiHkaTayati,pratyutpannamatiHkathayati,Panini Engine,needs_review,N,"Visarga sandhi is correct (remains visarga before 'k' by 8.3.37), but candidate uses incorrect SLP1 transliteration ('th' instead of 'T' for 'kathayati')."
+pratyutpannamatiH + kaTayati,pratyutpannamatiHkaTayati,pratyutpannamatiiH kaTayati,Samsaadhanii,needs_review,N,Incorrect; candidate changed 'i' to 'ii' before the visarga.
+pratyutpannamatiH + kaTayati,pratyutpannamatiHkaTayati,pratyutpannamatiiZkaTayati,Samsaadhanii,needs_review,N,"Incorrect; candidate changed 'i' to 'ii'. (Z represents jihvAmUlIya, which would otherwise be a valid option before 'k' by 8.3.37)."
+pratyutpannamatiH + kaTayati,pratyutpannamatiHkaTayati,pratyutpannamatiizkaTayati,Samsaadhanii,needs_review,N,Incorrect; candidate changed 'i' to 'ii'.
+punar + Agamizyasi,punarAgamizyasi,puna Agamizyasi,sanskrit_parser,needs_review,N,"Incorrect; final 'r' before a vowel should remain 'r', yielding 'punarAgamizyasi'."
+punar + Agamizyasi,punarAgamizyasi,punaAgamizyasi,sanskrit_parser,needs_review,N,Incorrect; final 'r' before a vowel should remain 'r'.
+punar + Agamizyasi,punarAgamizyasi,punaHAgamizyasi,sanskrit_parser,needs_review,N,Incorrect; 'punar' ends in 'r' which does not become visarga before a vowel.
+puraYjanaH + uvAca,puraYjanauvAca,puraYjana,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+puraYjanaH + uvAca,puraYjanauvAca,puraYjanaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped (via 'y' replacement and deletion by 8.3.17 and 8.3.19).
+puraYjanaH + uvAca,puraYjanauvAca,puraYjanayuvAca,Samsaadhanii,needs_review,Y,"Correct; visarga becomes 'y' by 'bho bhago...' (8.3.17). Optional deletion of 'y' by 'lopaH SAkalyasya' (8.3.19) was not applied, which is valid."
+rAjA + Aha,rAjAha,rAjAAha,sanskrit_parser,no_sandhi_applied,N,Incorrect; savarRadIrGa sandhi (6.1.101) was not applied.
+rAjA + kaTayati,rAjAkaTayati,rAjAkathayati,Panini Engine,needs_review,N,"Correct sandhi (none needed), but uses incorrect SLP1 transliteration ('th' instead of 'T' for 'kathayati')."
+rAjA + uvAca,rAjovAca,rAjAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi 'Ad guRaH' (6.1.87) must be applied to yield 'rAjovAca'.
+rAmAH + UcuH,rAmAUcuH,rAmA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+rAmAH + UcuH,rAmAUcuH,rAmAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped (via 'y' replacement and deletion by 8.3.17 and 8.3.19).
+rAmAH + UcuH,rAmAUcuH,rAmAyUcuH,Samsaadhanii,needs_review,Y,"Correct; visarga becomes 'y' by 'bho bhago...' (8.3.17). Optional deletion of 'y' by 'lopaH SAkalyasya' (8.3.19) was not applied, which is valid."
+rEBIH + SaMsati,rEBIHSaMsati,rEBISSaMsati,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; visarga optionally becomes 'S' before 'S' by 'vA Sari' (8.3.36).
+rudraH + uvAca,rudrauvAca,rudra,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+rudraH + uvAca,rudrauvAca,rudraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+rudraH + uvAca,rudrauvAca,rudrayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+sADAraRaH + Bavati,sADAraRaHBavati,sADAraRo Bavati,"Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; 'aH' before a voiced consonant becomes 'o' by 'haSi ca' (6.1.114).
+sADAraRaH + Bavati,sADAraRaHBavati,sADAraRoBavati,"Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; 'aH' before a voiced consonant becomes 'o' by 'haSi ca' (6.1.114).
+sADAraRaH + Bavati,sADAraRaHBavati,sADAraRobhavati,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('bh' instead of 'B' for 'bhavati')."
+sArasvatam + SaMsati,sArasvataMSaMsati,sArasvatamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before a consonant by 'mo'nusvAraH' (8.3.23).
+sUtaH + uvAca,sUtauvAca,sUta,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+sUtaH + uvAca,sUtauvAca,sUtaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+sUtaH + uvAca,sUtauvAca,sUtayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+saH + abravIt,so'bravIt,saHabravIt,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'saH' before 'a' becomes 'so' and 'a' is elided by 'ato ror aplutAd aplute' (6.1.113) and 'eNaH padAntAd ati' (6.1.109).
+saH + abravIt,so'bravIt,so'bravIt‌,Panini Engine,needs_review,Y,"Correct; 'saH' before 'a' yields 'so' and avagraha by 6.1.113 and 6.1.109, though it contains a trailing ZWNJ."
+saH + acintayat,so'cintayat,saHacintayat,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'saH' before 'a' becomes 'so' and 'a' is elided.
+saH + acintayat,so'cintayat,so'cintayat‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+saH + kaTayati,sakaTayati,sa kathayati,Panini Engine,needs_review,N,"Sandhi is correct (visarga dropped by 6.1.132), but uses incorrect SLP1 transliteration ('th' instead of 'T' for 'kathayati')."
+saH + kaTayati,sakaTayati,saH kaTayati,sanskrit_parser,no_sandhi_applied,N,Incorrect; the pronoun 'saH' must drop its visarga before a consonant by 'etattadoH sulopo...' (6.1.132).
+saH + kaTayati,sakaTayati,saHkaTayati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; the pronoun 'saH' must drop its visarga before a consonant by 'etattadoH sulopo...' (6.1.132).
+saMvatsaraH + prajApatiH,saMvatsaraHprajApatiH,saMvatsaraVprajApatiH,Samsaadhanii,needs_review,Y,Correct; visarga before 'p' optionally becomes upaDmAnIya (represented by 'V') by 8.3.37.
+saMvatsaraH + prajApatiH,saMvatsaraHprajApatiH,sav~vatsaraH prajApatiH,sanskrit_parser,needs_review,Y,Correct; anusvAra before 'v' internally becomes anunAsika 'v' (represented by 'v~') by 'anusvArasya yayi parasavarRaH' (8.4.58).
+saMvatsaraH + prajApatiH,saMvatsaraHprajApatiH,sav~vatsaraHprajApatiH,sanskrit_parser,needs_review,Y,Correct; anusvAra before 'v' internally becomes anunAsika 'v' (represented by 'v~') by 'anusvArasya yayi parasavarRaH' (8.4.58).
+sadasaspatayaH + UcuH,sadasaspatayaUcuH,sadasaspataya,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+sadasaspatayaH + UcuH,sadasaspatayaUcuH,sadasaspatayaHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+sadasaspatayaH + UcuH,sadasaspatayaUcuH,sadasaspatayayUcuH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+sadasyAH + UcuH,sadasyAUcuH,sadasyA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+sadasyAH + UcuH,sadasyAUcuH,sadasyAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+sadasyAH + UcuH,sadasyAUcuH,sadasyAyUcuH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+samAnIBiH + paridaDyuH,samAnIBiHparidaDyuH,samAnIBiiH paridaDyuH,Samsaadhanii,needs_review,N,Incorrect; 'I' changed to 'ii' which is invalid SLP1.
+samAnIBiH + paridaDyuH,samAnIBiHparidaDyuH,samAnIBiiVparidaDyuH,Samsaadhanii,needs_review,N,Incorrect; 'I' changed to 'ii' which is invalid SLP1.
+samAnIBiH + paridaDyuH,samAnIBiHparidaDyuH,samAnIBiizparidaDyuH,Samsaadhanii,needs_review,N,Incorrect; 'I' changed to 'ii' which is invalid SLP1.
+samiDaH + yajati,samiDoyajati,samiDaHyajati,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'aH' before voiced 'y' becomes 'o' by 'haSi ca' (6.1.114).
+sanatkumAraH + uvAca,sanatkumArauvAca,sanatkumAra,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+sanatkumAraH + uvAca,sanatkumArauvAca,sanatkumAraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+sanatkumAraH + uvAca,sanatkumArauvAca,sanatkumArayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+satI + uvAca,satyuvAca,satIuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'I' before 'u' becomes 'y' by yaR sandhi 'iko yaRaci' (6.1.77).
+satI + uvAca,satyuvAca,sati  uvAca,Samsaadhanii,needs_review,N,Incorrect; 'I' was shortened to 'i' instead of becoming 'y'.
+satyam + dIkzA,satyamdIkzA,satyaM  dIkzA,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+satyam + dIkzA,satyamdIkzA,satyaM dIkzA,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+satyam + dIkzA,satyamdIkzA,satyaMdIkzA,"LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+satyam + dIkzA,satyamdIkzA,satyandIkzA,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; anusvAra optionally becomes dental 'n' before dental 'd' by 'vA padAntasya' (8.4.59).
+savitAram + yajati,savitAramyajati,savitAraM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+savitAram + yajati,savitAramyajati,savitAraM yajati,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+savitAram + yajati,savitAramyajati,savitAraMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+savitAram + yajati,savitAramyajati,savitAray~yajati,sanskrit_parser,needs_review,Y,Correct; anusvAra optionally becomes anunAsika 'y' ('y~') before 'y' by 'vA padAntasya' (8.4.59).
+savitAram + yajati,savitAramyajati,savitAra~yajati,Samsaadhanii,needs_review,Y,Correct; represents anunAsika 'y' using candrabindu ('~').
+sidDAH + UcuH,sidDAUcuH,sidDA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+sidDAH + UcuH,sidDAUcuH,sidDAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+sidDAH + UcuH,sidDAUcuH,sidDAyUcuH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+somam + yajati,somamyajati,somaM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+somam + yajati,somamyajati,somaM yajati,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+somam + yajati,somamyajati,somaMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+somam + yajati,somamyajati,somay~yajati,sanskrit_parser,needs_review,Y,Correct; anusvAra optionally becomes anunAsika 'y' ('y~') before 'y' by 'vA padAntasya' (8.4.59).
+somam + yajati,somamyajati,soma~yajati,Samsaadhanii,needs_review,Y,Correct; represents anunAsika 'y' using candrabindu ('~').
+svizwakftam + yajati,svizwakftamyajati,svizwakftaM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+svizwakftam + yajati,svizwakftamyajati,svizwakftaM yajati,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+svizwakftam + yajati,svizwakftamyajati,svizwakftaMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+svizwakftam + yajati,svizwakftamyajati,svizwakftay~yajati,sanskrit_parser,needs_review,Y,Correct; anusvAra optionally becomes anunAsika 'y' ('y~') before 'y' by 'vA padAntasya' (8.4.59).
+svizwakftam + yajati,svizwakftamyajati,svizwakfta~yajati,Samsaadhanii,needs_review,Y,Correct; represents anunAsika 'y' using candrabindu ('~').
+tAm + utTApayet,tAmutTApayet,tAmutTApayet‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+tAn + utTApayAMcakruH,tAnutTApayAMcakruH,tAnutTApayAYcakruH,"Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; anusvAra before 'c' optionally becomes palatal 'Y' by 'vA padAntasya' (8.4.59) or obligatorily by 8.4.58 depending on padatva.
+tAvAn + saMvatsaraH,tAvAnsaMvatsaraH,tAvAnsav~vatsaraH,sanskrit_parser,needs_review,Y,Correct; internal anusvAra before 'v' becomes anunAsika 'v' (represented by 'v~') by 'anusvArasya yayi parasavarRaH' (8.4.58).
+tAvAn + saMvatsaraH,tAvAnsaMvatsaraH,tAvAntsaMvatsaraH,Samsaadhanii,needs_review,Y,Correct; 't' is optionally inserted between 'n' and 's' by 'si tuk' (8.3.31).
+tO + kaTayataH,tOkaTayataH,taukaTayataH,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('au' instead of 'O')."
+taTA + iti,taTAiti,taTeti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'A' + 'i' yields 'e' by guRa sandhi 'Ad guRaH' (6.1.87).
+tam + Apnot,tamApnot,tamApnot‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+tam + anvavindan,tamanvavindan,tamanvavindan‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+tam + saMjaBruH,tamsaMjaBruH,taM  saMjaBruH,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+tam + saMjaBruH,tamsaMjaBruH,taM saYjaBruH,sanskrit_parser,needs_review,Y,Correct; internal anusvAra before 'j' becomes 'Y' by 8.4.58.
+tam + saMjaBruH,tamsaMjaBruH,taMsaMjaBruH,"Panini Engine, LUT-based",needs_review,Y,Correct; final 'm' becomes anusvAra 'M' before 's' by 8.3.23.
+tam + saMjaBruH,tamsaMjaBruH,taMsaYjaBruH,"Sanskrit Heritage, sanskrit_parser",needs_review,Y,"Correct; final 'm' becomes anusvAra 'M', and internal 'M' becomes 'Y'."
+tam + saMjaBruH,tamsaMjaBruH,tamsaYjaBruH,sanskrit_parser,needs_review,N,Incorrect; final 'm' must become anusvAra 'M' before 's' by 'mo'nusvAraH' (8.3.23).
+tasmAt + nABiH,tasmAtnABiH,tasmAdnABiH,"Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' by 'JalAM jaSo'nte' (8.2.39) (optional anunAsika 'n' by 8.4.45 not applied).
+tasmAt + nABiH,tasmAtnABiH,tasmAnnABiH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'n' by 'yaro'nunAsike 'nunAsiko vA' (8.4.45).
+tasmAt + palAyitaH,tasmAtpalAyitaH,tasmAdpalAyitaH,sanskrit_parser,needs_review,N,Incorrect; 't' before a voiceless consonant 'p' must remain 't' by 'khari ca' (8.4.55).
+tasmAt + venaH,tasmAtvenaH,tasmAdvenaH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' before a voiced consonant 'v' by 'JalAM jaSo'nte' (8.2.39).
+tat + ADipatyam,tatADipatyam,tadADipatyam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' before a vowel by 'JalAM jaSo'nte' (8.2.39).
+tat + ADipatyam,tatADipatyam,tadADipatyam‌,Panini Engine,needs_review,Y,"Correct; 't' becomes 'd' before a vowel, though it contains a trailing ZWNJ."
+tat + AhuH,tatAhuH,tadAhuH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' before a vowel by 'JalAM jaSo'nte' (8.2.39).
+tat + Badram,tadBadram,tadbhadram‌,Panini Engine,needs_review,N,"Sandhi is correct ('t' to 'd'), but uses incorrect SLP1 transliteration ('bh' instead of 'B' for 'bhadram')."
+tat + Badram,tadBadram,tatBadram,sanskrit_parser,no_sandhi_applied,N,Incorrect; 't' must become 'd' before voiced 'B' by 8.2.39.
+tat + aBiDIyatAm,tadaBiDIyatAm,tadaBiDIyatAm‌,Panini Engine,needs_review,Y,"Correct; 't' becomes 'd' before a vowel, though it contains a trailing ZWNJ."
+tat + aBiDIyatAm,tadaBiDIyatAm,tataBiDIyatAm,sanskrit_parser,no_sandhi_applied,N,Incorrect; 't' must become 'd' before a vowel by 8.2.39.
+tat + miTunam,tatmiTunam,tadmiTunam,"Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' by 8.2.39 (optional anunAsika not applied).
+tat + miTunam,tatmiTunam,tanmiTunam,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'n' by 'yaro'nunAsike 'nunAsiko vA' (8.4.45).
+tat + miTunam,tatmiTunam,tanmithunam‌,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('th' instead of 'T' for 'miTunam')."
+tat + puzweH,tatpuzweH,tadpuzweH,sanskrit_parser,needs_review,N,Incorrect; 't' before voiceless 'p' must remain 't' by 'khari ca' (8.4.55).
+tat + svArAjyam,tatsvArAjyam,tadsvArAjyam,sanskrit_parser,needs_review,N,Incorrect; 't' before voiceless 's' must remain 't' by 'khari ca' (8.4.55).
+tat + svArAjyam,tatsvArAjyam,tatsvArAjyam‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+tat + vyamAdyat,tatvyamAdyat,tadvyamAdyat,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' before 'v' by 8.2.39.
+tat + vyamAdyat,tatvyamAdyat,tadvyamAdyat‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+tat + yaTA,tadyaTA,tatyaTA,sanskrit_parser,no_sandhi_applied,N,Incorrect; 't' must become 'd' before 'y' by 8.2.39.
+tatas + ca,tataSca,tataHca,sanskrit_parser,needs_review,N,Incorrect; visarga/s before 'c' must become 'S' by 'stoH ScunA ScuH' (8.4.40).
+tatas + kzamyatAm,tataHkzamyatAm,tataskzamyatAm‌,Panini Engine,needs_review,N,Incorrect; 's' must become visarga (or jihvAmUlIya) before 'k' by 8.3.15 and 8.3.37. It cannot remain 's'.
+tayoH + sADanAni,tayoHsADanAnimantrOzaDimaRimaNgalabalyupahArahomaniyamavrataprAyaScittopavAsasvastyayanapraRipAtagamanAdIni,tayoH  sADanAni,Samsaadhanii,no_sandhi_applied,N,Incorrect double space.
+tayoH + sADanAni,tayoHsADanAnimantrOzaDimaRimaNgalabalyupahArahomaniyamavrataprAyaScittopavAsasvastyayanapraRipAtagamanAdIni,tayoHsADanAni,"Sanskrit Heritage, LUT-based, sanskrit_parser",no_sandhi_applied,Y,Correct; visarga optionally remains before 's' by 'vA Sari' (8.3.36).
+tayoH + sADanAni,tayoHsADanAnimantrOzaDimaRimaNgalabalyupahArahomaniyamavrataprAyaScittopavAsasvastyayanapraRipAtagamanAdIni,tayossADanAni,"Panini Engine, Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; visarga optionally becomes 's' before 's' by 'vA Sari' (8.3.36).
+udAnaH + udayanIyaH,udAnaHudayanIyaH,udAna,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'udayanIyaH' is missing.
+udAnaH + udayanIyaH,udAnaHudayanIyaH,udAna  udayanIyaH,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+udAnaH + udayanIyaH,udAnaHudayanIyaH,udAna udayanIyaH,sanskrit_parser,needs_review,Y,Correct; visarga before a vowel is dropped.
+udAnaH + udayanIyaH,udAnaHudayanIyaH,udAnaudayanIyaH,"Panini Engine, sanskrit_parser",needs_review,Y,Correct; visarga before a vowel is dropped.
+udAnaH + udayanIyaH,udAnaHudayanIyaH,udAnayudayanIyaH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+udDavaH + uvAca,udDavauvAca,udDava,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+udDavaH + uvAca,udDavauvAca,udDavaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+udDavaH + uvAca,udDavauvAca,udDavayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+uktam + ca,uktaMca,uktaYca,"Panini Engine, Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; anusvAra before 'c' optionally (or obligatorily if internal) becomes 'Y' by 8.4.59.
+uktam + ca,uktaMca,uktamca,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before 'c'.
+uttarA + uvAca,uttarovAca,uttarAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; guRa sandhi 'Ad guRaH' (6.1.87) must be applied to yield 'uttarovAca'.
+vArttAm + kaTaya,vArtAMkaTaya,vArttAM  kaTaya,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+vArttAm + kaTaya,vArtAMkaTaya,vArttAM kaTaya,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+vArttAm + kaTaya,vArtAMkaTaya,vArttAMkaTaya,"LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+vArttAm + kaTaya,vArtAMkaTaya,vArttANkaTaya,"Samsaadhanii, Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; anusvAra optionally becomes velar nasal 'N' before 'k' by 'vA padAntasya' (8.4.59).
+vArttAm + kaTaya,vArtAMkaTaya,vArttANkathaya,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('th' instead of 'T' for 'kathaya')."
+vArttAm + kaTaya,vArtAMkaTaya,vArttAmkaTaya,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before 'k'.
+vAyasaH + kaTayati,vAyasaHkaTayati,vAyasaHkathayati,Panini Engine,needs_review,N,"Sandhi is correct (visarga remains before 'k'), but uses incorrect SLP1 transliteration ('th' instead of 'T' for 'kathayati')."
+vAyasaH + kaTayati,vAyasaHkaTayati,vAyasaZkaTayati,Samsaadhanii,needs_review,Y,Correct; visarga before 'k' optionally becomes jihvAmUlIya (represented by 'Z') by 8.3.37.
+vESvadevam + SaMsati,vESvadevaMSaMsati,vESvadevamSaMsati,sanskrit_parser,no_sandhi_applied,N,Incorrect; final 'm' must become anusvAra 'M' before 'S' by 8.3.23.
+vEzRavaH + Bavati,vEzRavaHBavati,vEzRavo Bavati,"Samsaadhanii, sanskrit_parser",needs_review,Y,Correct; 'aH' before a voiced consonant becomes 'o' by 'haSi ca' (6.1.114).
+vEzRavaH + Bavati,vEzRavaHBavati,vEzRavoBavati,"Sanskrit Heritage, sanskrit_parser",needs_review,Y,Correct; 'aH' before a voiced consonant becomes 'o' by 'haSi ca' (6.1.114).
+vEzRavaH + Bavati,vEzRavaHBavati,vEzRavobhavati,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('bh' instead of 'B' for 'bhavati')."
+vanaspatim + yajati,vanaspatimyajati,vanaspatiM  yajati,Samsaadhanii,needs_review,N,"Correct sandhi, but contains incorrect double spaces."
+vanaspatim + yajati,vanaspatimyajati,vanaspatiM yajati,sanskrit_parser,needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+vanaspatim + yajati,vanaspatimyajati,vanaspatiMyajati,"Panini Engine, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'm' before consonant becomes anusvAra 'M' by 8.3.23.
+vanaspatim + yajati,vanaspatimyajati,vanaspatiy~yajati,sanskrit_parser,needs_review,Y,Correct; anusvAra optionally becomes anunAsika 'y' ('y~') before 'y' by 'vA padAntasya' (8.4.59).
+vanaspatim + yajati,vanaspatimyajati,vanaspati~yajati,Samsaadhanii,needs_review,Y,Correct; represents anunAsika 'y' using candrabindu ('~').
+varDayanti + eva,varDayantieva,varDayantyeva,"Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'i' + 'e' yields 'ye' by 'iko yaRaci' (6.1.77).
+varDayanti + eva,varDayantieva,vardhayantyeva,Panini Engine,needs_review,N,"Sandhi is correct, but uses incorrect SLP1 transliteration ('dh' instead of 'D' for 'vardhayantyeva')."
+venaH + uvAca,venauvAca,vena,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+venaH + uvAca,venauvAca,venaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+venaH + uvAca,venauvAca,venayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+vfRIzva + iti,vfRIzvaiti,vfRIzveti,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 'a' + 'i' yields 'e' by 'Ad guRaH' (6.1.87).
+viSezataH + ca,viSezataSca,viSezataHca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before 'c' must become 'S' by 'stoH ScunA ScuH' (8.4.40).
+viduraH + uvAca,vidurauvAca,vidura,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+viduraH + uvAca,vidurauvAca,viduraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+viduraH + uvAca,vidurauvAca,vidurayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+vidyADarAH + UcuH,vidyADarAUcuH,vidyADarA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+vidyADarAH + UcuH,vidyADarAUcuH,vidyADarAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+vidyADarAH + UcuH,vidyADarAUcuH,vidyADarAyUcuH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+vijayaH + brUte,vijayobrUte,vijayaHbrUte,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; 'aH' before voiced 'b' becomes 'o' by 'haSi ca' (6.1.114).
+vizRuSarmA + uvAca,vizRuSarmovAca,vizRuSarmAuvAca,sanskrit_parser,no_sandhi_applied,N,Incorrect; 'A' + 'u' yields 'o' by guRa sandhi 'Ad guRaH' (6.1.87).
+vyAsaH + uvAca,vyAsauvAca,vyAsa,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+vyAsaH + uvAca,vyAsauvAca,vyAsaHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+vyAsaH + uvAca,vyAsauvAca,vyAsayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+vyAyAmAt + UzmaRaH,vyAyAmAdUzmaRastEkzRyAdDitasyAnavacAraRAt,vyAyAmAdUzmaRaH,"Panini Engine, Samsaadhanii, Sanskrit Heritage, LUT-based, sanskrit_parser",needs_review,Y,Correct; 't' becomes 'd' before vowel by 8.2.39.
+vyAyAmAt + UzmaRaH,vyAyAmAdUzmaRastEkzRyAdDitasyAnavacAraRAt,vyAyAmAtUzmaRaH,sanskrit_parser,no_sandhi_applied,N,Incorrect; 't' becomes 'd' before vowel by 8.2.39.
+yaddvAdaSaBiraDyAyErvyAsataH + parikIrtitam,yaddvAdaSaBiraDyAyErvyAsataHparikIrtitam,yaddvAdaSaBiraDyAyErvyAsataHparikIrtitam‌,Panini Engine,needs_review,Y,"Correct, though it contains a trailing ZWNJ."
+yaddvAdaSaBiraDyAyErvyAsataH + parikIrtitam,yaddvAdaSaBiraDyAyErvyAsataHparikIrtitam,yaddvAdaSaBiraDyAyErvyAsataVparikIrtitam,Samsaadhanii,needs_review,Y,Correct; visarga before 'p' optionally becomes upaDmAnIya (represented by 'V') by 8.3.37.
+yogeSvarAH + UcuH,yogeSvarAUcuH,yogeSvarA,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'UcuH' is missing.
+yogeSvarAH + UcuH,yogeSvarAUcuH,yogeSvarAHUcuH,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+yogeSvarAH + UcuH,yogeSvarAUcuH,yogeSvarAyUcuH,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.
+yuDizWiraH + uvAca,yuDizWirauvAca,yuDizWira,Sanskrit Heritage,needs_review,N,Incorrect; the second word 'uvAca' is missing.
+yuDizWiraH + uvAca,yuDizWirauvAca,yuDizWiraHuvAca,"LUT-based, sanskrit_parser",no_sandhi_applied,N,Incorrect; visarga before a vowel must be dropped.
+yuDizWiraH + uvAca,yuDizWirauvAca,yuDizWirayuvAca,Samsaadhanii,needs_review,Y,Correct; visarga becomes 'y' by 8.3.17 and optionally not dropped by 8.3.19.

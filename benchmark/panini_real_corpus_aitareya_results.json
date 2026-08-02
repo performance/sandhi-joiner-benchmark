@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu0",
+    "pre_sandhi": [
+      "azwAkapAlaH",
+      "AgneyaH"
+    ],
+    "gold": "azwAkapAlaHAgneyaH",
+    "panini_engine_result": "azwAkapAlaAgneyaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu1",
+    "pre_sandhi": [
+      "sA",
+      "viBaktiH"
+    ],
+    "gold": "sAviBaktiH",
+    "panini_engine_result": "sAviBaktiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu2",
+    "pre_sandhi": [
+      "tat",
+      "miTunam"
+    ],
+    "gold": "tatmiTunam",
+    "panini_engine_result": "tanmithunam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu3",
+    "pre_sandhi": [
+      "dvAdaSa",
+      "mAsAH"
+    ],
+    "gold": "dvAdaSamAsAH",
+    "panini_engine_result": "dvAdaSamAsAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu4",
+    "pre_sandhi": [
+      "tAvAn",
+      "saMvatsaraH"
+    ],
+    "gold": "tAvAnsaMvatsaraH",
+    "panini_engine_result": "tAvAnsaMvatsaraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0000-AB, 1, 1-10828.conllu5",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0001-AB, 1, 2-10834.conllu6",
+    "pre_sandhi": [
+      "tam",
+      "anvavindan"
+    ],
+    "gold": "tamanvavindan",
+    "panini_engine_result": "tamanvavindan‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0001-AB, 1, 2-10834.conllu7",
+    "pre_sandhi": [
+      "hotA",
+      "Bavati"
+    ],
+    "gold": "hotABavati",
+    "panini_engine_result": "hotAbhavati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu8",
+    "pre_sandhi": [
+      "adBiH",
+      "aBiziYcanti"
+    ],
+    "gold": "adBiHaBiziYcanti",
+    "panini_engine_result": "adBiraBiziYcanti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu9",
+    "pre_sandhi": [
+      "navanItena",
+      "aByaYjanti"
+    ],
+    "gold": "navanItenaaByaYjanti",
+    "panini_engine_result": "navanItenAByaYjanti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu10",
+    "pre_sandhi": [
+      "Ayutam",
+      "pitFRAm"
+    ],
+    "gold": "AyutampitFRAm",
+    "panini_engine_result": "AyutampitFRAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu11",
+    "pre_sandhi": [
+      "navanItam",
+      "garBARAm"
+    ],
+    "gold": "navanItamgarBARAm",
+    "panini_engine_result": "navanItaNgarBARAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu12",
+    "pre_sandhi": [
+      "AYjanti",
+      "enam"
+    ],
+    "gold": "AYjantienam",
+    "panini_engine_result": "AYjantyenam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu13",
+    "pre_sandhi": [
+      "vAsasA",
+      "prorRuvanti"
+    ],
+    "gold": "vAsasAprorRuvanti",
+    "panini_engine_result": "vAsasAprorRuvanti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0002-AB, 1, 3-10835.conllu14",
+    "pre_sandhi": [
+      "muzwI",
+      "kurute"
+    ],
+    "gold": "muzwIkurute",
+    "panini_engine_result": "muzwIkurute",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0005-AB, 1, 6-10844.conllu15",
+    "pre_sandhi": [
+      "satyam",
+      "dIkzA"
+    ],
+    "gold": "satyamdIkzA",
+    "panini_engine_result": "satyandIkzA",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu16",
+    "pre_sandhi": [
+      "udAnaH",
+      "udayanIyaH"
+    ],
+    "gold": "udAnaHudayanIyaH",
+    "panini_engine_result": "udAnaudayanIyaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu17",
+    "pre_sandhi": [
+      "na",
+      "prAjAnan"
+    ],
+    "gold": "naprAjAnan",
+    "panini_engine_result": "naprAjAnan‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu18",
+    "pre_sandhi": [
+      "vfRIzva",
+      "iti"
+    ],
+    "gold": "vfRIzvaiti",
+    "panini_engine_result": "vfRIzveti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu19",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu20",
+    "pre_sandhi": [
+      "paTyAm",
+      "yajati"
+    ],
+    "gold": "paTyAmyajati",
+    "panini_engine_result": "paTyAMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu21",
+    "pre_sandhi": [
+      "agnim",
+      "yajati"
+    ],
+    "gold": "agnimyajati",
+    "panini_engine_result": "agniMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu22",
+    "pre_sandhi": [
+      "somam",
+      "yajati"
+    ],
+    "gold": "somamyajati",
+    "panini_engine_result": "somaMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu23",
+    "pre_sandhi": [
+      "savitAram",
+      "yajati"
+    ],
+    "gold": "savitAramyajati",
+    "panini_engine_result": "savitAraMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0006-AB, 1, 7-10847.conllu24",
+    "pre_sandhi": [
+      "pANktaH",
+      "yajYaH"
+    ],
+    "gold": "pANktaHyajYaH",
+    "panini_engine_result": "pANktoyajYaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu25",
+    "pre_sandhi": [
+      "paTyAm",
+      "yajati"
+    ],
+    "gold": "paTyAmyajati",
+    "panini_engine_result": "paTyAMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu26",
+    "pre_sandhi": [
+      "prasavAya",
+      "savitA"
+    ],
+    "gold": "prasavAyasavitA",
+    "panini_engine_result": "prasavAyasavitA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu27",
+    "pre_sandhi": [
+      "pratizWityE",
+      "aditiH"
+    ],
+    "gold": "pratizWityEaditiH",
+    "panini_engine_result": "pratizWityAyaditiH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu28",
+    "pre_sandhi": [
+      "prasavAya",
+      "savitA"
+    ],
+    "gold": "prasavAyasavitA",
+    "panini_engine_result": "prasavAyasavitA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu29",
+    "pre_sandhi": [
+      "pratizWityE",
+      "aditiH"
+    ],
+    "gold": "pratizWityEaditiH",
+    "panini_engine_result": "pratizWityAyaditiH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0007-AB, 1, 8-10849.conllu30",
+    "pre_sandhi": [
+      "asyAm",
+      "samaBaran"
+    ],
+    "gold": "asyAmsamaBaran",
+    "panini_engine_result": "asyAMsamabharan‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0008-AB, 1, 9-10851.conllu31",
+    "pre_sandhi": [
+      "anu",
+      "anyAni"
+    ],
+    "gold": "anuanyAni",
+    "panini_engine_result": "anvanyAni",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0010-AB, 1, 11-10858.conllu32",
+    "pre_sandhi": [
+      "prajA",
+      "anuyAjAH"
+    ],
+    "gold": "prajAanuyAjAH",
+    "panini_engine_result": "prajAnuyAjAH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0012-AB, 1, 13-10860.conllu33",
+    "pre_sandhi": [
+      "pituzaRiH",
+      "iti"
+    ],
+    "gold": "pituzaRiHiti",
+    "panini_engine_result": "pituzaRiriti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0012-AB, 1, 13-10860.conllu34",
+    "pre_sandhi": [
+      "rAtrayaH",
+      "kzapAH"
+    ],
+    "gold": "rAtrayaHkzapAH",
+    "panini_engine_result": "rAtrayaHkzapAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0012-AB, 1, 13-10860.conllu35",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0013-AB, 1, 14-10863.conllu36",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0014-AB, 1, 15-10865.conllu37",
+    "pre_sandhi": [
+      "vEzRavaH",
+      "Bavati"
+    ],
+    "gold": "vEzRavaHBavati",
+    "panini_engine_result": "vEzRavobhavati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0015-AB, 1, 16-10866.conllu38",
+    "pre_sandhi": [
+      "dvAdaSa",
+      "mAsAH"
+    ],
+    "gold": "dvAdaSamAsAH",
+    "panini_engine_result": "dvAdaSamAsAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0015-AB, 1, 16-10866.conllu39",
+    "pre_sandhi": [
+      "paYca",
+      "ftavaH"
+    ],
+    "gold": "paYcaftavaH",
+    "panini_engine_result": "paYcartavaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0015-AB, 1, 16-10866.conllu40",
+    "pre_sandhi": [
+      "tAvAn",
+      "saMvatsaraH"
+    ],
+    "gold": "tAvAnsaMvatsaraH",
+    "panini_engine_result": "tAvAnsaMvatsaraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0015-AB, 1, 16-10866.conllu41",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0016-AB, 1, 17-10869.conllu42",
+    "pre_sandhi": [
+      "atiriktam",
+      "tat"
+    ],
+    "gold": "atiriktamtat",
+    "panini_engine_result": "atiriktantat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0017-AB, 1, 18-10874.conllu43",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0017-AB, 1, 18-10874.conllu44",
+    "pre_sandhi": [
+      "tam",
+      "saMjaBruH"
+    ],
+    "gold": "tamsaMjaBruH",
+    "panini_engine_result": "taMsaMjaBruH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0018-AB, 1, 19-10885.conllu45",
+    "pre_sandhi": [
+      "AtmA",
+      "ekaviMSaH"
+    ],
+    "gold": "AtmAekaviMSaH",
+    "panini_engine_result": "AtmEkaviMSaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0019-AB, 1, 20-10886.conllu46",
+    "pre_sandhi": [
+      "tasmAt",
+      "venaH"
+    ],
+    "gold": "tasmAtvenaH",
+    "panini_engine_result": "tasmAdvenaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0019-AB, 1, 20-10886.conllu47",
+    "pre_sandhi": [
+      "tasmAt",
+      "nABiH"
+    ],
+    "gold": "tasmAtnABiH",
+    "panini_engine_result": "tasmAnnABiH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0019-AB, 1, 20-10886.conllu48",
+    "pre_sandhi": [
+      "pUtavantaH",
+      "prARAH"
+    ],
+    "gold": "pUtavantaHprARAH",
+    "panini_engine_result": "pUtavantaHprARAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0021-AB, 1, 22-10894.conllu49",
+    "pre_sandhi": [
+      "aTa",
+      "uttaram"
+    ],
+    "gold": "aTauttaram",
+    "panini_engine_result": "athottaram‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0022-AB, 1, 23-10898.conllu50",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0022-AB, 1, 23-10898.conllu51",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0022-AB, 1, 23-10898.conllu52",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0023-AB, 1, 24-10901.conllu53",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0025-AB, 1, 26-10909.conllu54",
+    "pre_sandhi": [
+      "tat",
+      "AhuH"
+    ],
+    "gold": "tatAhuH",
+    "panini_engine_result": "tadAhuH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0025-AB, 1, 26-10909.conllu55",
+    "pre_sandhi": [
+      "varDayanti",
+      "eva"
+    ],
+    "gold": "varDayantieva",
+    "panini_engine_result": "vardhayantyeva",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0026-AB, 1, 27-10912.conllu56",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0027-AB, 1, 28-10916.conllu57",
+    "pre_sandhi": [
+      "jAgatAH",
+      "paSavaH"
+    ],
+    "gold": "jAgatAHpaSavaH",
+    "panini_engine_result": "jAgatAHpaSavaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0027-AB, 1, 28-10916.conllu58",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0028-AB, 1, 29-10928.conllu59",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0029-AB, 1, 30-10938.conllu60",
+    "pre_sandhi": [
+      "dvAdaSa",
+      "mAsAH"
+    ],
+    "gold": "dvAdaSamAsAH",
+    "panini_engine_result": "dvAdaSamAsAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0029-AB, 1, 30-10938.conllu61",
+    "pre_sandhi": [
+      "paYca",
+      "ftavaH"
+    ],
+    "gold": "paYcaftavaH",
+    "panini_engine_result": "paYcartavaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0029-AB, 1, 30-10938.conllu62",
+    "pre_sandhi": [
+      "sA",
+      "SrIH"
+    ],
+    "gold": "sASrIH",
+    "panini_engine_result": "sASrIH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0029-AB, 1, 30-10938.conllu63",
+    "pre_sandhi": [
+      "tat",
+      "ADipatyam"
+    ],
+    "gold": "tatADipatyam",
+    "panini_engine_result": "tadADipatyam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0029-AB, 1, 30-10938.conllu64",
+    "pre_sandhi": [
+      "tat",
+      "svArAjyam"
+    ],
+    "gold": "tatsvArAjyam",
+    "panini_engine_result": "tatsvArAjyam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0030-AB, 2, 1-10950.conllu65",
+    "pre_sandhi": [
+      "tat",
+      "puzweH"
+    ],
+    "gold": "tatpuzweH",
+    "panini_engine_result": "tatpuzweH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0031-AB, 2, 2-10955.conllu66",
+    "pre_sandhi": [
+      "SreyAn",
+      "SreyAn"
+    ],
+    "gold": "SreyAnSreyAn",
+    "panini_engine_result": "SreyAYSreyAn‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0032-AB, 2, 3-10967.conllu67",
+    "pre_sandhi": [
+      "vfRATAm",
+      "iti"
+    ],
+    "gold": "vfRATAmiti",
+    "panini_engine_result": "vfRATAmiti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0033-AB, 2, 4-10968.conllu68",
+    "pre_sandhi": [
+      "AprIBiH",
+      "AprIRAti"
+    ],
+    "gold": "AprIBirAprIRAti",
+    "panini_engine_result": "AprIBirAprIRAti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0033-AB, 2, 4-10968.conllu69",
+    "pre_sandhi": [
+      "samiDaH",
+      "yajati"
+    ],
+    "gold": "samiDoyajati",
+    "panini_engine_result": "samiDoyajati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0035-AB, 2, 6-10984.conllu70",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0038-AB, 2, 9-11076.conllu71",
+    "pre_sandhi": [
+      "vapAyE",
+      "yajati"
+    ],
+    "gold": "vapAyEyajati",
+    "panini_engine_result": "vapAyEyajati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0038-AB, 2, 9-11076.conllu72",
+    "pre_sandhi": [
+      "iﾱAm",
+      "upahvayate"
+    ],
+    "gold": "iﾱAmupahvayate",
+    "panini_engine_result": "iﾱAmupahvayate",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0039-AB, 2, 10-11079.conllu73",
+    "pre_sandhi": [
+      "vanaspatim",
+      "yajati"
+    ],
+    "gold": "vanaspatimyajati",
+    "panini_engine_result": "vanaspatiMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0039-AB, 2, 10-11079.conllu74",
+    "pre_sandhi": [
+      "svizwakftam",
+      "yajati"
+    ],
+    "gold": "svizwakftamyajati",
+    "panini_engine_result": "svizwakftaMyajati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0039-AB, 2, 10-11079.conllu75",
+    "pre_sandhi": [
+      "iﾱAm",
+      "upahvayate"
+    ],
+    "gold": "iﾱAmupahvayate",
+    "panini_engine_result": "iﾱAmupahvayate",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0043-AB, 2, 14-11113.conllu76",
+    "pre_sandhi": [
+      "SuklA",
+      "vapA"
+    ],
+    "gold": "SuklAvapA",
+    "panini_engine_result": "SuklAvapA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0043-AB, 2, 14-11113.conllu77",
+    "pre_sandhi": [
+      "aSarIrA",
+      "vapA"
+    ],
+    "gold": "aSarIrAvapA",
+    "panini_engine_result": "aSarIrAvapA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0043-AB, 2, 14-11113.conllu78",
+    "pre_sandhi": [
+      "Ajyasya",
+      "upastfRAti"
+    ],
+    "gold": "AjyasyaupastfRAti",
+    "panini_engine_result": "AjyasyopastfRAti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0043-AB, 2, 14-11113.conllu79",
+    "pre_sandhi": [
+      "amftam",
+      "hiraRyam"
+    ],
+    "gold": "amftamhiraRyam",
+    "panini_engine_result": "amftaMhiraRyam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0046-AB, 2, 17-11162.conllu80",
+    "pre_sandhi": [
+      "tAvAn",
+      "saMvatsaraH"
+    ],
+    "gold": "tAvAnsaMvatsaraH",
+    "panini_engine_result": "tAvAnsaMvatsaraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0046-AB, 2, 17-11162.conllu81",
+    "pre_sandhi": [
+      "saMvatsaraH",
+      "prajApatiH"
+    ],
+    "gold": "saMvatsaraHprajApatiH",
+    "panini_engine_result": "saMvatsaraHprajApatiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0046-AB, 2, 17-11162.conllu82",
+    "pre_sandhi": [
+      "prajApatiH",
+      "yajYaH"
+    ],
+    "gold": "prajApatiHyajYaH",
+    "panini_engine_result": "prajApatiryajYaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0046-AB, 2, 17-11162.conllu83",
+    "pre_sandhi": [
+      "tAvAn",
+      "saMvatsaraH"
+    ],
+    "gold": "tAvAnsaMvatsaraH",
+    "panini_engine_result": "tAvAnsaMvatsaraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0047-AB, 2, 18-11208.conllu84",
+    "pre_sandhi": [
+      "paSUnAm",
+      "avarudDyE"
+    ],
+    "gold": "paSUnAmavarudDyE",
+    "panini_engine_result": "paSUnAmavaruddhyai",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0047-AB, 2, 18-11208.conllu85",
+    "pre_sandhi": [
+      "catuzpAdAH",
+      "paSavaH"
+    ],
+    "gold": "catuzpAdAHpaSavaH",
+    "panini_engine_result": "catuzpAdAHpaSavaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0048-AB, 2, 19-11253.conllu86",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0048-AB, 2, 19-11253.conllu87",
+    "pre_sandhi": [
+      "tam",
+      "upAhvayanta"
+    ],
+    "gold": "tamupAhvayanta",
+    "panini_engine_result": "tamupAhvayanta",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0049-AB, 2, 20-11257.conllu88",
+    "pre_sandhi": [
+      "vayam",
+      "iti"
+    ],
+    "gold": "vayamiti",
+    "panini_engine_result": "vayamiti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0049-AB, 2, 20-11257.conllu89",
+    "pre_sandhi": [
+      "aDvaryuH",
+      "pratyAha"
+    ],
+    "gold": "aDvaryuHpratyAha",
+    "panini_engine_result": "aDvaryuHpratyAha",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0051-AB, 2, 22-11353.conllu90",
+    "pre_sandhi": [
+      "tat",
+      "vyamAdyat"
+    ],
+    "gold": "tatvyamAdyat",
+    "panini_engine_result": "tadvyamAdyat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0071-AB, 3, 1-11252.conllu91",
+    "pre_sandhi": [
+      "sArasvatam",
+      "SaMsati"
+    ],
+    "gold": "sArasvataMSaMsati",
+    "panini_engine_result": "sArasvataMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0088-AB, 3, 18-11611.conllu92",
+    "pre_sandhi": [
+      "DAyyAH",
+      "SaMsati"
+    ],
+    "gold": "DAyyAHSaMsati",
+    "panini_engine_result": "DAyyASSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0094-AB, 3, 24-11624.conllu93",
+    "pre_sandhi": [
+      "pragATam",
+      "SaMsati"
+    ],
+    "gold": "pragATaMSaMsati",
+    "panini_engine_result": "pragATaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0100-AB, 3, 30-11647.conllu94",
+    "pre_sandhi": [
+      "ArBavam",
+      "SaMsati"
+    ],
+    "gold": "ArBavaMSaMsati",
+    "panini_engine_result": "ArBavaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0101-AB, 3, 31-11649.conllu95",
+    "pre_sandhi": [
+      "vESvadevam",
+      "SaMsati"
+    ],
+    "gold": "vESvadevaMSaMsati",
+    "panini_engine_result": "vESvadevaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0106-AB, 3, 36-11667.conllu96",
+    "pre_sandhi": [
+      "jAtavedasyam",
+      "SaMsati"
+    ],
+    "gold": "jAtavedasyaMSaMsati",
+    "panini_engine_result": "jAtavedasyaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0118-AB, 3, 48-11706.conllu97",
+    "pre_sandhi": [
+      "aTa",
+      "devInAm"
+    ],
+    "gold": "aTadevInAm",
+    "panini_engine_result": "athadevInAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0140-AB, 4, 20-11736.conllu98",
+    "pre_sandhi": [
+      "haMsavatyA",
+      "rohati"
+    ],
+    "gold": "haMsavatyArohati",
+    "panini_engine_result": "haMsavatyArohati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0166-AB, 5, 14-11858.conllu99",
+    "pre_sandhi": [
+      "nABAnedizWam",
+      "SaMsati"
+    ],
+    "gold": "nABAnedizWaMSaMsati",
+    "panini_engine_result": "nABAnedizWaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0174-AB, 5, 22-11927.conllu100",
+    "pre_sandhi": [
+      "te",
+      "mArjayante"
+    ],
+    "gold": "temArjayante",
+    "panini_engine_result": "temArjayante",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0179-AB, 5, 27-11947.conllu101",
+    "pre_sandhi": [
+      "tAm",
+      "utTApayet"
+    ],
+    "gold": "tAmutTApayet",
+    "panini_engine_result": "tAmutTApayet‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0197-AB, 6, 11-12024.conllu102",
+    "pre_sandhi": [
+      "aBitfRRavatIBiH",
+      "eke"
+    ],
+    "gold": "aBitfRRavatIBireke",
+    "panini_engine_result": "aBitfRRavatIBireke",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0208-AB, 6, 22-12054.conllu103",
+    "pre_sandhi": [
+      "samAnIBiH",
+      "paridaDyuH"
+    ],
+    "gold": "samAnIBiHparidaDyuH",
+    "panini_engine_result": "samAnIBiHparidaDyuH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0213-AB, 6, 27-12071.conllu104",
+    "pre_sandhi": [
+      "SilpAni",
+      "SaMsanti"
+    ],
+    "gold": "SilpAniSaMsanti",
+    "panini_engine_result": "SilpAniSaMsanti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0213-AB, 6, 27-12071.conllu105",
+    "pre_sandhi": [
+      "nABAnedizWam",
+      "SaMsati"
+    ],
+    "gold": "nABAnedizWaMSaMsati",
+    "panini_engine_result": "nABAnedizWaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0218-AB, 6, 32-12081.conllu106",
+    "pre_sandhi": [
+      "rEBIH",
+      "SaMsati"
+    ],
+    "gold": "rEBIHSaMsati",
+    "panini_engine_result": "rEBISSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0218-AB, 6, 32-12081.conllu107",
+    "pre_sandhi": [
+      "pArikzitIH",
+      "SaMsati"
+    ],
+    "gold": "pArikzitIHSaMsati",
+    "panini_engine_result": "pArikzitISSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0218-AB, 6, 32-12081.conllu108",
+    "pre_sandhi": [
+      "kAravyAH",
+      "SaMsati"
+    ],
+    "gold": "kAravyAHSaMsati",
+    "panini_engine_result": "kAravyASSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0219-AB, 6, 33-12088.conllu109",
+    "pre_sandhi": [
+      "EtaSapralApam",
+      "SaMsati"
+    ],
+    "gold": "EtaSapralApaMSaMsati",
+    "panini_engine_result": "EtaSapralApaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0220-AB, 6, 34-12090.conllu110",
+    "pre_sandhi": [
+      "deyanITam",
+      "SaMsati"
+    ],
+    "gold": "deyanITaMSaMsati",
+    "panini_engine_result": "deyanITaMSaMsati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0222-AB, 6, 36-12092.conllu111",
+    "pre_sandhi": [
+      "BUteCadaH",
+      "SaMsati"
+    ],
+    "gold": "BUteCadaHSaMsati",
+    "panini_engine_result": "BUteCadaSSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0222-AB, 6, 36-12092.conllu112",
+    "pre_sandhi": [
+      "ahanasyAH",
+      "SaMsati"
+    ],
+    "gold": "ahanasyAHSaMsati",
+    "panini_engine_result": "ahanasyASSaMsati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0223-AB, 7, 1-12095.conllu113",
+    "pre_sandhi": [
+      "ozWaH",
+      "enayoH"
+    ],
+    "gold": "ozWaHenayoH",
+    "panini_engine_result": "ozWaenayoH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0223-AB, 7, 1-12095.conllu114",
+    "pre_sandhi": [
+      "sADAraRaH",
+      "Bavati"
+    ],
+    "gold": "sADAraRaHBavati",
+    "panini_engine_result": "sADAraRobhavati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0223-AB, 7, 1-12095.conllu115",
+    "pre_sandhi": [
+      "SiraH",
+      "subrahmaRyAyE"
+    ],
+    "gold": "SiraHsubrahmaRyAyE",
+    "panini_engine_result": "SirassubrahmaRyAyE",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0233-AB, 7, 11-12117.conllu116",
+    "pre_sandhi": [
+      "tat",
+      "AhuH"
+    ],
+    "gold": "tatAhuH",
+    "panini_engine_result": "tadAhuH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu117",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu118",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu119",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu120",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu121",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu122",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0236-AB, 7, 14-12126.conllu123",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0241-AB, 7, 19-12141.conllu124",
+    "pre_sandhi": [
+      "tam",
+      "Apnot"
+    ],
+    "gold": "tamApnot",
+    "panini_engine_result": "tamApnot‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0241-AB, 7, 19-12141.conllu125",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0249-AB, 7, 27-12161.conllu126",
+    "pre_sandhi": [
+      "taTA",
+      "iti"
+    ],
+    "gold": "taTAiti",
+    "panini_engine_result": "taTeti",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Aitareyabrāhmaṇa-0249-AB, 7, 27-12161.conllu127",
+    "pre_sandhi": [
+      "tAn",
+      "utTApayAMcakruH"
+    ],
+    "gold": "tAnutTApayAMcakruH",
+    "panini_engine_result": "tAnutTApayAMcakruH",
+    "fully_succeeded": true,
+    "match": true
+  }
+]

@@ -1,0 +1,827 @@
+[
+  {
+    "id": "Carakasaṃhitā-0001-Ca, Sū., 2-3424.conllu0",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0002-Ca, Sū., 3-3425.conllu1",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0003-Ca, Sū., 4-3426.conllu2",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0004-Ca, Sū., 5-3427.conllu3",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0005-Ca, Sū., 6-2635.conllu4",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0006-Ca, Sū., 7-3428.conllu5",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0007-Ca, Sū., 8-3429.conllu6",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0008-Ca, Sū., 9-3430.conllu7",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0009-Ca, Sū., 10-3431.conllu8",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0010-Ca, Sū., 11-3432.conllu9",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0012-Ca, Sū., 13-5090.conllu10",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0013-Ca, Sū., 14-5093.conllu11",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0014-Ca, Sū., 15-5098.conllu12",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0015-Ca, Sū., 16-3543.conllu13",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0016-Ca, Sū., 17-3617.conllu14",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0017-Ca, Sū., 18-5106.conllu15",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0018-Ca, Sū., 19-5109.conllu16",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0019-Ca, Sū., 20-2715.conllu17",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0020-Ca, Sū., 21-5111.conllu18",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0021-Ca, Sū., 22-5113.conllu19",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0022-Ca, Sū., 23-5114.conllu20",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0023-Ca, Sū., 24-5115.conllu21",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0024-Ca, Sū., 25-5121.conllu22",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0027-Ca, Sū., 28-2186.conllu23",
+    "pre_sandhi": [
+      "vyAyAmAt",
+      "UzmaRaH"
+    ],
+    "gold": "vyAyAmAdUzmaRastEkzRyAdDitasyAnavacAraRAt",
+    "panini_engine_result": "vyAyAmAdUzmaRaH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0028-Ca, Sū., 29-3523.conllu24",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0029-Ca, Sū., 30-3524.conllu25",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0030-Ca, Nid., 1-3533.conllu26",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0031-Ca, Nid., 2-5158.conllu27",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0032-Ca, Nid., 3-5159.conllu28",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0033-Ca, Nid., 4-5168.conllu29",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0034-Ca, Nid., 5-5188.conllu30",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0035-Ca, Nid., 6-5191.conllu31",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0036-Ca, Nid., 7-286.conllu32",
+    "pre_sandhi": [
+      "tayoH",
+      "sADanAni"
+    ],
+    "gold": "tayoHsADanAnimantrOzaDimaRimaNgalabalyupahArahomaniyamavrataprAyaScittopavAsasvastyayanapraRipAtagamanAdIni",
+    "panini_engine_result": "tayossADanAni",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0036-Ca, Nid., 7-286.conllu33",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0037-Ca, Nid., 8-5237.conllu34",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0039-Ca, Vim., 2-3442.conllu35",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0040-Ca, Vim., 3-3443.conllu36",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0041-Ca, Vim., 4-3444.conllu37",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0042-Ca, Vim., 5-3445.conllu38",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0044-Ca, Vim., 7-3545.conllu39",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0045-Ca, Vim., 8-5267.conllu40",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0045-Ca, Vim., 8-5267.conllu41",
+    "pre_sandhi": [
+      "iti",
+      "vAkyadozAH"
+    ],
+    "gold": "itivAkyadozAH",
+    "panini_engine_result": "itivAkyadozAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0045-Ca, Vim., 8-5267.conllu42",
+    "pre_sandhi": [
+      "etat",
+      "sAmAnyacCalam"
+    ],
+    "gold": "etatsAmAnyacCalam",
+    "panini_engine_result": "etatsAmAnyacCalam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0045-Ca, Vim., 8-5267.conllu43",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0045-Ca, Vim., 8-5267.conllu44",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0047-Ca, Śār., 2-3407.conllu45",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0048-Ca, Śār., 3-3408.conllu46",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0049-Ca, Śār., 4-3410.conllu47",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0050-Ca, Śār., 5-3411.conllu48",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0051-Ca, Śār., 6-3412.conllu49",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0052-Ca, Śār., 7-3441.conllu50",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0053-Ca, Śār., 8-3451.conllu51",
+    "pre_sandhi": [
+      "iti",
+      "puMsavanAni"
+    ],
+    "gold": "itipuMsavanAni",
+    "panini_engine_result": "itipuMsavanAni",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0053-Ca, Śār., 8-3451.conllu52",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0054-Ca, Indr., 1-3527.conllu53",
+    "pre_sandhi": [
+      "iti",
+      "uddeSaH"
+    ],
+    "gold": "ityuddeSaH",
+    "panini_engine_result": "ityuddeSaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0054-Ca, Indr., 1-3527.conllu54",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0055-Ca, Indr., 2-3528.conllu55",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0056-Ca, Indr., 3-3531.conllu56",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0057-Ca, Indr., 4-5331.conllu57",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0058-Ca, Indr., 5-5332.conllu58",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0059-Ca, Indr., 6-5333.conllu59",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0060-Ca, Indr., 7-5334.conllu60",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0061-Ca, Indr., 8-5337.conllu61",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0062-Ca, Indr., 9-5338.conllu62",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0063-Ca, Indr., 10-5339.conllu63",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0064-Ca, Indr., 11-5340.conllu64",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0065-Ca, Indr., 12-5341.conllu65",
+    "pre_sandhi": [
+      "yaddvAdaSaBiraDyAyErvyAsataH",
+      "parikIrtitam"
+    ],
+    "gold": "yaddvAdaSaBiraDyAyErvyAsataHparikIrtitam",
+    "panini_engine_result": "yaddvAdaSaBiraDyAyErvyAsataHparikIrtitam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0068-Ca, Cik., 3-5342.conllu66",
+    "pre_sandhi": [
+      "tatra",
+      "SlokaH"
+    ],
+    "gold": "tatraSlokaH",
+    "panini_engine_result": "tatraSlokaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0069-Ca, Cik., 4-5343.conllu67",
+    "pre_sandhi": [
+      "guruH",
+      "uvAca"
+    ],
+    "gold": "gururuvAca",
+    "panini_engine_result": "gururuvAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0069-Ca, Cik., 4-5343.conllu68",
+    "pre_sandhi": [
+      "iti",
+      "vAsAGftam"
+    ],
+    "gold": "itivAsAGftam",
+    "panini_engine_result": "itivAsAGftam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0069-Ca, Cik., 4-5343.conllu69",
+    "pre_sandhi": [
+      "iti",
+      "SatAvaryAdiGftam"
+    ],
+    "gold": "itiSatAvaryAdiGftam",
+    "panini_engine_result": "itiSatAvaryAdiGftam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0069-Ca, Cik., 4-5343.conllu70",
+    "pre_sandhi": [
+      "tatra",
+      "SlokO"
+    ],
+    "gold": "tatraSlokO",
+    "panini_engine_result": "tatraSlokO",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Carakasaṃhitā-0070-Ca, Cik., 5-5344.conllu71",
+    "pre_sandhi": [
+      "iti",
+      "laSunakzIram"
+    ],
+    "gold": "itilaSunakzIram",
+    "panini_engine_result": "itilaSunakzIram‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0070-Ca, Cik., 5-5344.conllu72",
+    "pre_sandhi": [
+      "iti",
+      "tElapaYcakam"
+    ],
+    "gold": "ititElapaYcakam",
+    "panini_engine_result": "ititElapaYcakam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0070-Ca, Cik., 5-5344.conllu73",
+    "pre_sandhi": [
+      "iti",
+      "vAsAGftam"
+    ],
+    "gold": "itivAsAGftam",
+    "panini_engine_result": "itivAsAGftam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Carakasaṃhitā-0070-Ca, Cik., 5-5344.conllu74",
+    "pre_sandhi": [
+      "tatra",
+      "SlokAH"
+    ],
+    "gold": "tatraSlokAH",
+    "panini_engine_result": "tatraSlokAH",
+    "fully_succeeded": true,
+    "match": true
+  }
+]

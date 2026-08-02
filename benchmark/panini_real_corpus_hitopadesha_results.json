@@ -1,0 +1,3093 @@
+[
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu0",
+    "pre_sandhi": [
+      "aTa",
+      "kaTAmuKam"
+    ],
+    "gold": "aTakaTAmuKam",
+    "panini_engine_result": "athakaTAmuKam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu1",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu2",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu3",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu4",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu5",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu6",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu7",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu8",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu9",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparacca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu10",
+    "pre_sandhi": [
+      "uktam",
+      "ca"
+    ],
+    "gold": "uktaMca",
+    "panini_engine_result": "uktaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu11",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0000-Hitop, 0-2243.conllu12",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu13",
+    "pre_sandhi": [
+      "saH",
+      "abravIt"
+    ],
+    "gold": "so'bravIt",
+    "panini_engine_result": "so'bravIt‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu14",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu15",
+    "pre_sandhi": [
+      "kapotAH",
+      "UcuH"
+    ],
+    "gold": "kapotAUcuH",
+    "panini_engine_result": "kapotAUcuH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu16",
+    "pre_sandhi": [
+      "kaTam",
+      "etat"
+    ],
+    "gold": "kaTametat",
+    "panini_engine_result": "kathametat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu17",
+    "pre_sandhi": [
+      "saH",
+      "abravIt"
+    ],
+    "gold": "so'bravIt",
+    "panini_engine_result": "so'bravIt‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu18",
+    "pre_sandhi": [
+      "prakASam",
+      "brUte"
+    ],
+    "gold": "prakASaMbrUte",
+    "panini_engine_result": "prakASambrUte",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu19",
+    "pre_sandhi": [
+      "uktam",
+      "ca"
+    ],
+    "gold": "uktaMca",
+    "panini_engine_result": "uktaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu20",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu21",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu22",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyatca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu23",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu24",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu25",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu26",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu27",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu28",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu29",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu30",
+    "pre_sandhi": [
+      "citragrIvaH",
+      "uvAca"
+    ],
+    "gold": "citragrIvauvAca",
+    "panini_engine_result": "citragrIvauvAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu31",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu32",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu33",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu34",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu35",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu36",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu37",
+    "pre_sandhi": [
+      "hiraRyakaH",
+      "kaTayati"
+    ],
+    "gold": "hiraRyakaHkaTayati",
+    "panini_engine_result": "hiraRyakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu38",
+    "pre_sandhi": [
+      "kAkaH",
+      "kaTayati"
+    ],
+    "gold": "kAkaHkaTayati",
+    "panini_engine_result": "kAkaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu39",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu40",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu41",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu42",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu43",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu44",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu45",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu46",
+    "pre_sandhi": [
+      "SfRu",
+      "punar"
+    ],
+    "gold": "SfRupunaH",
+    "panini_engine_result": "SfRupunar‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu47",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu48",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu49",
+    "pre_sandhi": [
+      "kAkaH",
+      "brUte"
+    ],
+    "gold": "kAkobrUte",
+    "panini_engine_result": "kAkobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu50",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu51",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu52",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu53",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu54",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu55",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu56",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu57",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu58",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu59",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu60",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu61",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu62",
+    "pre_sandhi": [
+      "hiraRyakaH",
+      "brUte"
+    ],
+    "gold": "hiraRyakobrUte",
+    "panini_engine_result": "hiraRyakobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu63",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu64",
+    "pre_sandhi": [
+      "paSya",
+      "mitra"
+    ],
+    "gold": "paSyamitra",
+    "panini_engine_result": "paSyamitra",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu65",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu66",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu67",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu68",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu69",
+    "pre_sandhi": [
+      "cUqAkarRena",
+      "uktam"
+    ],
+    "gold": "cUqAkarRenoktam",
+    "panini_engine_result": "cUqAkarRenoktam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu70",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu71",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu72",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu73",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu74",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu75",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu76",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu77",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu78",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu79",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu80",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu81",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu82",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu83",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu84",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu85",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu86",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu87",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu88",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu89",
+    "pre_sandhi": [
+      "manTaraH",
+      "uvAca"
+    ],
+    "gold": "manTarauvAca",
+    "panini_engine_result": "manTarauvAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu90",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu91",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu92",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu93",
+    "pre_sandhi": [
+      "uktam",
+      "ca"
+    ],
+    "gold": "uktaMca",
+    "panini_engine_result": "uktaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu94",
+    "pre_sandhi": [
+      "manTaraH",
+      "kaTayati"
+    ],
+    "gold": "manTaraHkaTayati",
+    "panini_engine_result": "manTaraHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu95",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu96",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu97",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu98",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu99",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu100",
+    "pre_sandhi": [
+      "viSezataH",
+      "ca"
+    ],
+    "gold": "viSezataSca",
+    "panini_engine_result": "viSezataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu101",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu102",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu103",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu104",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu105",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu106",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu107",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu108",
+    "pre_sandhi": [
+      "tatas",
+      "ca"
+    ],
+    "gold": "tataSca",
+    "panini_engine_result": "tataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu109",
+    "pre_sandhi": [
+      "tat",
+      "yaTA"
+    ],
+    "gold": "tadyaTA",
+    "panini_engine_result": "tadyaTA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu110",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu111",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu112",
+    "pre_sandhi": [
+      "hastinA",
+      "uktam"
+    ],
+    "gold": "hastinoktam",
+    "panini_engine_result": "hastinoktam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu113",
+    "pre_sandhi": [
+      "parAvftya",
+      "paSya"
+    ],
+    "gold": "parAvftyapaSya",
+    "panini_engine_result": "parAvftyapaSya",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu114",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu115",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu116",
+    "pre_sandhi": [
+      "mama",
+      "asamIkzyakAriRaH"
+    ],
+    "gold": "mamAsamIkzyakAriRaH",
+    "panini_engine_result": "mamAsamIkzyakAriRaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0001-Hitop, 1-2247.conllu117",
+    "pre_sandhi": [
+      "vizRuSarmA",
+      "uvAca"
+    ],
+    "gold": "vizRuSarmovAca",
+    "panini_engine_result": "vizRuSarmovAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu118",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu119",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu120",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu121",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu122",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu123",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu124",
+    "pre_sandhi": [
+      "kim",
+      "tu"
+    ],
+    "gold": "kiMtu",
+    "panini_engine_result": "kintu",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu125",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu126",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu127",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu128",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu129",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu130",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu131",
+    "pre_sandhi": [
+      "viSezataH",
+      "ca"
+    ],
+    "gold": "viSezataSca",
+    "panini_engine_result": "viSezataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu132",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu133",
+    "pre_sandhi": [
+      "karakawaH",
+      "kaTayati"
+    ],
+    "gold": "karakawaHkaTayati",
+    "panini_engine_result": "karakawaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu134",
+    "pre_sandhi": [
+      "karawakaH",
+      "brUte"
+    ],
+    "gold": "karawakobrUte",
+    "panini_engine_result": "karawakobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu135",
+    "pre_sandhi": [
+      "kukkuraH",
+      "brUte"
+    ],
+    "gold": "kukkurobrUte",
+    "panini_engine_result": "kukkurobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu136",
+    "pre_sandhi": [
+      "Bavatu",
+      "tAvat"
+    ],
+    "gold": "BavatutAvat",
+    "panini_engine_result": "bhavatutAvat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu137",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu138",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu139",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu140",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu141",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu142",
+    "pre_sandhi": [
+      "aparam",
+      "api"
+    ],
+    "gold": "aparamapi",
+    "panini_engine_result": "aparamapi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu143",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu144",
+    "pre_sandhi": [
+      "tat",
+      "Badram"
+    ],
+    "gold": "tadBadram",
+    "panini_engine_result": "tadbhadram‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu145",
+    "pre_sandhi": [
+      "karawakaH",
+      "brUte"
+    ],
+    "gold": "karawakobrUte",
+    "panini_engine_result": "karawakobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu146",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu147",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu148",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu149",
+    "pre_sandhi": [
+      "taTA",
+      "vadizyAmi"
+    ],
+    "gold": "taTAvadizyAmi",
+    "panini_engine_result": "taTAvadizyAmi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu150",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu151",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu152",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu153",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu154",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu155",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu156",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu157",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu158",
+    "pre_sandhi": [
+      "kim",
+      "ca"
+    ],
+    "gold": "kiMca",
+    "panini_engine_result": "kiYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu159",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu160",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu161",
+    "pre_sandhi": [
+      "damanakaH",
+      "kaTayati"
+    ],
+    "gold": "damanakaHkaTayati",
+    "panini_engine_result": "damanakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu162",
+    "pre_sandhi": [
+      "tat",
+      "aBiDIyatAm"
+    ],
+    "gold": "tadaBiDIyatAm",
+    "panini_engine_result": "tadaBiDIyatAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu163",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu164",
+    "pre_sandhi": [
+      "damanakaH",
+      "kaTayati"
+    ],
+    "gold": "damanakaHkaTayati",
+    "panini_engine_result": "damanakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu165",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu166",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu167",
+    "pre_sandhi": [
+      "damanakaH",
+      "kaTayati"
+    ],
+    "gold": "damanakaHkaTayati",
+    "panini_engine_result": "damanakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu168",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu169",
+    "pre_sandhi": [
+      "damanakaH",
+      "kaTayati"
+    ],
+    "gold": "damanakaHkaTayati",
+    "panini_engine_result": "damanakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu170",
+    "pre_sandhi": [
+      "vAyasaH",
+      "kaTayati"
+    ],
+    "gold": "vAyasaHkaTayati",
+    "panini_engine_result": "vAyasaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu171",
+    "pre_sandhi": [
+      "saH",
+      "acintayat"
+    ],
+    "gold": "so'cintayat",
+    "panini_engine_result": "so'cintayat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu172",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu173",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu174",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu175",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu176",
+    "pre_sandhi": [
+      "SfRu",
+      "deva"
+    ],
+    "gold": "SfRudeva",
+    "panini_engine_result": "SfRudeva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu177",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu178",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu179",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu180",
+    "pre_sandhi": [
+      "piNgalakaH",
+      "svagatam"
+    ],
+    "gold": "piNgalakaHsvagatam",
+    "panini_engine_result": "piNgalakassvagatam‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu181",
+    "pre_sandhi": [
+      "damanakaH",
+      "kaTayati"
+    ],
+    "gold": "damanakaHkaTayati",
+    "panini_engine_result": "damanakaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu182",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu183",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu184",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu185",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu186",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu187",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu188",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu189",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0002-Hitop, 2-2251.conllu190",
+    "pre_sandhi": [
+      "viSezataH",
+      "ca"
+    ],
+    "gold": "viSezataSca",
+    "panini_engine_result": "viSezataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu191",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu192",
+    "pre_sandhi": [
+      "vArttAm",
+      "kaTaya"
+    ],
+    "gold": "vArtAMkaTaya",
+    "panini_engine_result": "vArttANkathaya",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu193",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu194",
+    "pre_sandhi": [
+      "dIrGamuKaH",
+      "kaTayati"
+    ],
+    "gold": "dIrGamuKaHkaTayati",
+    "panini_engine_result": "dIrGamuKaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu195",
+    "pre_sandhi": [
+      "rAjA",
+      "kaTayati"
+    ],
+    "gold": "rAjAkaTayati",
+    "panini_engine_result": "rAjAkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu196",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu197",
+    "pre_sandhi": [
+      "viSezataH",
+      "ca"
+    ],
+    "gold": "viSezataSca",
+    "panini_engine_result": "viSezataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu198",
+    "pre_sandhi": [
+      "vijayaH",
+      "brUte"
+    ],
+    "gold": "vijayobrUte",
+    "panini_engine_result": "vijayobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu199",
+    "pre_sandhi": [
+      "tatas",
+      "kzamyatAm"
+    ],
+    "gold": "tataHkzamyatAm",
+    "panini_engine_result": "tataskzamyatAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu200",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu201",
+    "pre_sandhi": [
+      "SukaH",
+      "kaTayati"
+    ],
+    "gold": "SukaHkaTayati",
+    "panini_engine_result": "SukaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu202",
+    "pre_sandhi": [
+      "SukaH",
+      "kaTayati"
+    ],
+    "gold": "SukaHkaTayati",
+    "panini_engine_result": "SukaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu203",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu204",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu205",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu206",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu207",
+    "pre_sandhi": [
+      "prastutam",
+      "anusaMDIyatAm"
+    ],
+    "gold": "prastutamanusaMDIyatAm",
+    "panini_engine_result": "prastutamanusaMDIyatAm‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu208",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu209",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu210",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu211",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu212",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu213",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu214",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu215",
+    "pre_sandhi": [
+      "cakravAkaH",
+      "brUte"
+    ],
+    "gold": "cakravAkobrUte",
+    "panini_engine_result": "cakravAkobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu216",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu217",
+    "pre_sandhi": [
+      "tasmAt",
+      "palAyitaH"
+    ],
+    "gold": "tasmAtpalAyitaH",
+    "panini_engine_result": "tasmAtpalAyitaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu218",
+    "pre_sandhi": [
+      "SfRu",
+      "tAvat"
+    ],
+    "gold": "SfRutAvat",
+    "panini_engine_result": "SfRutAvat‌",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu219",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu220",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu221",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu222",
+    "pre_sandhi": [
+      "rAjA",
+      "kaTayati"
+    ],
+    "gold": "rAjAkaTayati",
+    "panini_engine_result": "rAjAkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu223",
+    "pre_sandhi": [
+      "cakravAkaH",
+      "brUte"
+    ],
+    "gold": "cakravAkobrUte",
+    "panini_engine_result": "cakravAkobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu224",
+    "pre_sandhi": [
+      "SfRu",
+      "deva"
+    ],
+    "gold": "SfRudeva",
+    "panini_engine_result": "SfRudeva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu225",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu226",
+    "pre_sandhi": [
+      "rAjA",
+      "Aha"
+    ],
+    "gold": "rAjAha",
+    "panini_engine_result": "rAjAha",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu227",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu228",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu229",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu230",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu231",
+    "pre_sandhi": [
+      "SfRu",
+      "deva"
+    ],
+    "gold": "SfRudeva",
+    "panini_engine_result": "SfRudeva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu232",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu233",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu234",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu235",
+    "pre_sandhi": [
+      "SfRu",
+      "deva"
+    ],
+    "gold": "SfRudeva",
+    "panini_engine_result": "SfRudeva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu236",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu237",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0003-Hitop, 3-8303.conllu238",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu239",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu240",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu241",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu242",
+    "pre_sandhi": [
+      "kUrmaH",
+      "kaTayati"
+    ],
+    "gold": "kUrmaHkaTayati",
+    "panini_engine_result": "kUrmaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu243",
+    "pre_sandhi": [
+      "pratyutpannamatiH",
+      "kaTayati"
+    ],
+    "gold": "pratyutpannamatiHkaTayati",
+    "panini_engine_result": "pratyutpannamatiHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu244",
+    "pre_sandhi": [
+      "tO",
+      "kaTayataH"
+    ],
+    "gold": "tOkaTayataH",
+    "panini_engine_result": "taukaTayataH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu245",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu246",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu247",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu248",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu249",
+    "pre_sandhi": [
+      "gfDraH",
+      "brUte"
+    ],
+    "gold": "gfDrobrUte",
+    "panini_engine_result": "gfDrobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu250",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu251",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu252",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu253",
+    "pre_sandhi": [
+      "mantrI",
+      "kaTayati"
+    ],
+    "gold": "mantrIkaTayati",
+    "panini_engine_result": "mantrIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu254",
+    "pre_sandhi": [
+      "brAhmaRaH",
+      "brUte"
+    ],
+    "gold": "brAhmaRobrUte",
+    "panini_engine_result": "brAhmaRobrUte",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu255",
+    "pre_sandhi": [
+      "punar",
+      "Agamizyasi"
+    ],
+    "gold": "punarAgamizyasi",
+    "panini_engine_result": "punarAgamizyasi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu256",
+    "pre_sandhi": [
+      "deSaka",
+      "aviBAgaH"
+    ],
+    "gold": "deSakAviBAgaH",
+    "panini_engine_result": "deSakAviBAgaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu257",
+    "pre_sandhi": [
+      "vinipAta",
+      "pratIkAraH"
+    ],
+    "gold": "vinipAtapratIkAraH",
+    "panini_engine_result": "vinipAtapratIkAraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu258",
+    "pre_sandhi": [
+      "meGavarRaH",
+      "kaTayati"
+    ],
+    "gold": "meGavarRaHkaTayati",
+    "panini_engine_result": "meGavarRaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu259",
+    "pre_sandhi": [
+      "saH",
+      "kaTayati"
+    ],
+    "gold": "sakaTayati",
+    "panini_engine_result": "sa kathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu260",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu261",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu262",
+    "pre_sandhi": [
+      "meGavarRaH",
+      "kaTayati"
+    ],
+    "gold": "meGavarRaHkaTayati",
+    "panini_engine_result": "meGavarRaHkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu263",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu264",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu265",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu266",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu267",
+    "pre_sandhi": [
+      "api",
+      "ca"
+    ],
+    "gold": "apica",
+    "panini_engine_result": "apica",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu268",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu269",
+    "pre_sandhi": [
+      "uktam",
+      "ca"
+    ],
+    "gold": "uktaMca",
+    "panini_engine_result": "uktaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu270",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu271",
+    "pre_sandhi": [
+      "viSezataH",
+      "ca"
+    ],
+    "gold": "viSezataSca",
+    "panini_engine_result": "viSezataSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu272",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu273",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu274",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu275",
+    "pre_sandhi": [
+      "dUradarSI",
+      "kaTayati"
+    ],
+    "gold": "dUradarSIkaTayati",
+    "panini_engine_result": "dUradarSIkathayati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu276",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu277",
+    "pre_sandhi": [
+      "taTA",
+      "ca"
+    ],
+    "gold": "taTAca",
+    "panini_engine_result": "taTAca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu278",
+    "pre_sandhi": [
+      "taTA",
+      "hi"
+    ],
+    "gold": "taTAhi",
+    "panini_engine_result": "taTAhi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu279",
+    "pre_sandhi": [
+      "anyat",
+      "ca"
+    ],
+    "gold": "anyacca",
+    "panini_engine_result": "anyacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "Hitopadeśa-0004-Hitop, 4-8311.conllu280",
+    "pre_sandhi": [
+      "aparam",
+      "ca"
+    ],
+    "gold": "aparaMca",
+    "panini_engine_result": "aparaYca",
+    "fully_succeeded": true,
+    "match": false
+  }
+]

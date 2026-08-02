@@ -1,0 +1,881 @@
+[
+  {
+    "id": "LSK001",
+    "pre_sandhi": [
+      "rAma",
+      "aBAti"
+    ],
+    "gold": "rAmABAti",
+    "panini_engine_result": "rAmABAti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK002",
+    "pre_sandhi": [
+      "muni",
+      "indraH"
+    ],
+    "gold": "munIndraH",
+    "panini_engine_result": "munIndraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK003",
+    "pre_sandhi": [
+      "guru",
+      "upadeSaH"
+    ],
+    "gold": "gurUpadeSaH",
+    "panini_engine_result": "gurUpadeSaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK004",
+    "pre_sandhi": [
+      "pitf",
+      "fRam"
+    ],
+    "gold": "pitFRam",
+    "panini_engine_result": "pitFRam",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK005",
+    "pre_sandhi": [
+      "mahA",
+      "AtmA"
+    ],
+    "gold": "mahAtmA",
+    "panini_engine_result": "mahAtmA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK006",
+    "pre_sandhi": [
+      "upa",
+      "indraH"
+    ],
+    "gold": "upendraH",
+    "panini_engine_result": "upendraH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK007",
+    "pre_sandhi": [
+      "rAma",
+      "iSaH"
+    ],
+    "gold": "rAmeSaH",
+    "panini_engine_result": "rAmeSaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK008",
+    "pre_sandhi": [
+      "gaNgA",
+      "udakam"
+    ],
+    "gold": "gaNgodakam",
+    "panini_engine_result": "gaNgodakam",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK009",
+    "pre_sandhi": [
+      "mahA",
+      "fziH"
+    ],
+    "gold": "maharziH",
+    "panini_engine_result": "maharziH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK010",
+    "pre_sandhi": [
+      "tava",
+      "eva"
+    ],
+    "gold": "tavEva",
+    "panini_engine_result": "tavEva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK011",
+    "pre_sandhi": [
+      "mahA",
+      "oSaDiH"
+    ],
+    "gold": "mahOSaDiH",
+    "panini_engine_result": "mahOSaDiH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK012",
+    "pre_sandhi": [
+      "sA",
+      "eSA"
+    ],
+    "gold": "sESA",
+    "panini_engine_result": "sESA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK013",
+    "pre_sandhi": [
+      "suDI",
+      "upAsyaH"
+    ],
+    "gold": "suDyupAsyaH",
+    "panini_engine_result": "suDyupAsyaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK014",
+    "pre_sandhi": [
+      "prati",
+      "aham"
+    ],
+    "gold": "pratyaham",
+    "panini_engine_result": "pratyaham",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK015",
+    "pre_sandhi": [
+      "maDu",
+      "ariH"
+    ],
+    "gold": "maDvariH",
+    "panini_engine_result": "maDvariH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK016",
+    "pre_sandhi": [
+      "pitf",
+      "arTam"
+    ],
+    "gold": "pitrarTam",
+    "panini_engine_result": "pitrarTam",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK017",
+    "pre_sandhi": [
+      "hare",
+      "e"
+    ],
+    "gold": "haraye",
+    "panini_engine_result": "haraye",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK018",
+    "pre_sandhi": [
+      "viSRo",
+      "e"
+    ],
+    "gold": "viSRave",
+    "panini_engine_result": "viSRave",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK019",
+    "pre_sandhi": [
+      "nE",
+      "akaH"
+    ],
+    "gold": "nAyakaH",
+    "panini_engine_result": "nAyakaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK020",
+    "pre_sandhi": [
+      "pO",
+      "akaH"
+    ],
+    "gold": "pAvakaH",
+    "panini_engine_result": "pAvakaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK021",
+    "pre_sandhi": [
+      "hare",
+      "api"
+    ],
+    "gold": "hare'pi",
+    "panini_engine_result": "hare'pi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK022",
+    "pre_sandhi": [
+      "te",
+      "api"
+    ],
+    "gold": "te'pi",
+    "panini_engine_result": "te'pi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK023",
+    "pre_sandhi": [
+      "praBo",
+      "atra"
+    ],
+    "gold": "praBo'tra",
+    "panini_engine_result": "praBo'tra",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK024",
+    "pre_sandhi": [
+      "upa",
+      "eti"
+    ],
+    "gold": "upEti",
+    "panini_engine_result": "upEti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK025",
+    "pre_sandhi": [
+      "pra",
+      "eDate"
+    ],
+    "gold": "prEDate",
+    "panini_engine_result": "prEDate",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK026",
+    "pre_sandhi": [
+      "pra",
+      "UQa"
+    ],
+    "gold": "prOQa",
+    "panini_engine_result": "proQa",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK027",
+    "pre_sandhi": [
+      "akza",
+      "UhinI"
+    ],
+    "gold": "akzOhiRI",
+    "panini_engine_result": "akzohinI",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK028",
+    "pre_sandhi": [
+      "pra",
+      "fcCati"
+    ],
+    "gold": "prArcCati",
+    "panini_engine_result": "prarcCati",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK029",
+    "pre_sandhi": [
+      "pra",
+      "eraya"
+    ],
+    "gold": "preraya",
+    "panini_engine_result": "prEraya",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK030",
+    "pre_sandhi": [
+      "Siva",
+      "Om"
+    ],
+    "gold": "SivOm",
+    "panini_engine_result": "SivOm",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK031",
+    "pre_sandhi": [
+      "kavI",
+      "etO"
+    ],
+    "gold": "kavI etO",
+    "panini_engine_result": "kavyetO",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK032",
+    "pre_sandhi": [
+      "sADU",
+      "imO"
+    ],
+    "gold": "sADU imO",
+    "panini_engine_result": "sADvimO",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK033",
+    "pre_sandhi": [
+      "nadI",
+      "iva"
+    ],
+    "gold": "nadIva",
+    "panini_engine_result": "nadIva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK034",
+    "pre_sandhi": [
+      "agni",
+      "Iyate"
+    ],
+    "gold": "agnIyate",
+    "panini_engine_result": "agnIyate",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK035",
+    "pre_sandhi": [
+      "rAmaH",
+      "gacCati"
+    ],
+    "gold": "rAmo gacCati",
+    "panini_engine_result": "rAmogacCati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK036",
+    "pre_sandhi": [
+      "saH",
+      "gajaH"
+    ],
+    "gold": "sa gajaH",
+    "panini_engine_result": "sa gajaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK037",
+    "pre_sandhi": [
+      "rAmaH",
+      "vadati"
+    ],
+    "gold": "rAmo vadati",
+    "panini_engine_result": "rAmovadati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK038",
+    "pre_sandhi": [
+      "rAmaH",
+      "yAti"
+    ],
+    "gold": "rAmo yAti",
+    "panini_engine_result": "rAmoyAti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK039",
+    "pre_sandhi": [
+      "saH",
+      "atra"
+    ],
+    "gold": "so'tra",
+    "panini_engine_result": "so'tra",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK040",
+    "pre_sandhi": [
+      "rAmaH",
+      "karoti"
+    ],
+    "gold": "rAmaH karoti",
+    "panini_engine_result": "rAmaHkaroti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK041",
+    "pre_sandhi": [
+      "rAmaH",
+      "pibati"
+    ],
+    "gold": "rAmaH pibati",
+    "panini_engine_result": "rAmaHpibati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK042",
+    "pre_sandhi": [
+      "devAH",
+      "gacCanti"
+    ],
+    "gold": "devA gacCanti",
+    "panini_engine_result": "devAgacCanti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK043",
+    "pre_sandhi": [
+      "BoH",
+      "rAjan"
+    ],
+    "gold": "Bo rAjan",
+    "panini_engine_result": "BorAjan",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK044",
+    "pre_sandhi": [
+      "hariH",
+      "ramate"
+    ],
+    "gold": "harIramate",
+    "panini_engine_result": "harIramate",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK045",
+    "pre_sandhi": [
+      "rAmaH",
+      "tu"
+    ],
+    "gold": "rAmastu",
+    "panini_engine_result": "rAmastu",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK046",
+    "pre_sandhi": [
+      "rAmaH",
+      "ca"
+    ],
+    "gold": "rAmaSca",
+    "panini_engine_result": "rAmaSca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK047",
+    "pre_sandhi": [
+      "rAmaH",
+      "wIkA"
+    ],
+    "gold": "rAmazwIkA",
+    "panini_engine_result": "rAmazwIkA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK048",
+    "pre_sandhi": [
+      "rAmaH",
+      "SatrUn"
+    ],
+    "gold": "rAmaSSatrUn",
+    "panini_engine_result": "rAmaSSatrUn",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK049",
+    "pre_sandhi": [
+      "rAmaH",
+      "SatrUn"
+    ],
+    "gold": "rAmaH SatrUn",
+    "panini_engine_result": "rAmaSSatrUn",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK050",
+    "pre_sandhi": [
+      "saH",
+      "gacCati"
+    ],
+    "gold": "sa gacCati",
+    "panini_engine_result": "sa gacCati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK051",
+    "pre_sandhi": [
+      "ezaH",
+      "pAti"
+    ],
+    "gold": "eza pAti",
+    "panini_engine_result": "eza pAti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK052",
+    "pre_sandhi": [
+      "vAk",
+      "atra"
+    ],
+    "gold": "vAgatra",
+    "panini_engine_result": "vAgatra",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK053",
+    "pre_sandhi": [
+      "tat",
+      "gacCati"
+    ],
+    "gold": "tad gacCati",
+    "panini_engine_result": "tadgacCati",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK054",
+    "pre_sandhi": [
+      "vAk",
+      "ISaH"
+    ],
+    "gold": "vAgISaH",
+    "panini_engine_result": "vAgISaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK055",
+    "pre_sandhi": [
+      "tad",
+      "puruzaH"
+    ],
+    "gold": "tatpuruzaH",
+    "panini_engine_result": "tatpuruzaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK056",
+    "pre_sandhi": [
+      "tat",
+      "ca"
+    ],
+    "gold": "tacca",
+    "panini_engine_result": "tacca",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK057",
+    "pre_sandhi": [
+      "tat",
+      "jalam"
+    ],
+    "gold": "tajjalam",
+    "panini_engine_result": "tajjalam",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK058",
+    "pre_sandhi": [
+      "tad",
+      "wIkA"
+    ],
+    "gold": "tawwIkA",
+    "panini_engine_result": "tawwIkA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK059",
+    "pre_sandhi": [
+      "tat",
+      "lInam"
+    ],
+    "gold": "tallInam",
+    "panini_engine_result": "tallInam",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK060",
+    "pre_sandhi": [
+      "tat",
+      "hitam"
+    ],
+    "gold": "tadDitam",
+    "panini_engine_result": "tadhitam",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK061",
+    "pre_sandhi": [
+      "tat",
+      "SrutvA"
+    ],
+    "gold": "tacCrutvA",
+    "panini_engine_result": "tacCrutvA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK062",
+    "pre_sandhi": [
+      "Siva",
+      "CAyA"
+    ],
+    "gold": "SivacCAyA",
+    "panini_engine_result": "SivacCAyA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK063",
+    "pre_sandhi": [
+      "SivA",
+      "CAyA"
+    ],
+    "gold": "SivAcCAyA",
+    "panini_engine_result": "SivAcCAyA",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK064",
+    "pre_sandhi": [
+      "rAmam",
+      "vande"
+    ],
+    "gold": "rAmaM vande",
+    "panini_engine_result": "rAmaMvande",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK065",
+    "pre_sandhi": [
+      "aham",
+      "gacCAmi"
+    ],
+    "gold": "ahaM gacCAmi",
+    "panini_engine_result": "ahaNgacCAmi",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK066",
+    "pre_sandhi": [
+      "hasan",
+      "AyAti"
+    ],
+    "gold": "hasannAyAti",
+    "panini_engine_result": "hasannAyAti",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK067",
+    "pre_sandhi": [
+      "pratyaN",
+      "AtmA"
+    ],
+    "gold": "pratyaNNAtmA",
+    "panini_engine_result": "pratyaNAtmA",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK068",
+    "pre_sandhi": [
+      "bAlAn",
+      "ca"
+    ],
+    "gold": "bAlAMSca",
+    "panini_engine_result": "bAlAYca",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK069",
+    "pre_sandhi": [
+      "tAn",
+      "tatra"
+    ],
+    "gold": "tAMstatra",
+    "panini_engine_result": "tAntatra",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK070",
+    "pre_sandhi": [
+      "jagat",
+      "nATaH"
+    ],
+    "gold": "jagannATaH",
+    "panini_engine_result": "jagannATaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK071",
+    "pre_sandhi": [
+      "vAk",
+      "maya"
+    ],
+    "gold": "vANmaya",
+    "panini_engine_result": "vANmaya",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK072",
+    "pre_sandhi": [
+      "vAc",
+      "patiH"
+    ],
+    "gold": "vAkpatiH",
+    "panini_engine_result": "vAcpatiH",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK073",
+    "pre_sandhi": [
+      "agni",
+      "gaRaH"
+    ],
+    "gold": "agnigaRaH",
+    "panini_engine_result": "agnigaRaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK074",
+    "pre_sandhi": [
+      "te",
+      "api"
+    ],
+    "gold": "tepi",
+    "panini_engine_result": "te'pi",
+    "fully_succeeded": true,
+    "match": false
+  },
+  {
+    "id": "LSK075",
+    "pre_sandhi": [
+      "rAmaH"
+    ],
+    "gold": "rAmaH",
+    "panini_engine_result": "rAmaH",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK076",
+    "pre_sandhi": [
+      "daDi",
+      "IS"
+    ],
+    "gold": "daDIS",
+    "panini_engine_result": "daDIS",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK077",
+    "pre_sandhi": [
+      "tava",
+      "fzi"
+    ],
+    "gold": "tavarzi",
+    "panini_engine_result": "tavarzi",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK078",
+    "pre_sandhi": [
+      "go",
+      "iva"
+    ],
+    "gold": "gaviva",
+    "panini_engine_result": "gaviva",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK079",
+    "pre_sandhi": [
+      "ap",
+      "ja"
+    ],
+    "gold": "abja",
+    "panini_engine_result": "abja",
+    "fully_succeeded": true,
+    "match": true
+  },
+  {
+    "id": "LSK080",
+    "pre_sandhi": [
+      "SArNgin",
+      "jaya"
+    ],
+    "gold": "SArNgiYjaya",
+    "panini_engine_result": "SArNgiYjaya",
+    "fully_succeeded": true,
+    "match": true
+  }
+]
